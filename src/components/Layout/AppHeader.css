@@ -1,0 +1,119 @@
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: var(--bg-felt);
+  color: var(--ink-on-dark);
+  border-bottom: 2px solid var(--border-ink);
+  box-shadow: 0 3px 0 rgba(29, 26, 22, 0.18);
+}
+
+.app-header__inner {
+  max-width: var(--container-max);
+  min-height: var(--header-height);
+  margin: 0 auto;
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+@media (min-width: 768px) {
+  .app-header__inner {
+    padding: var(--space-3) var(--space-6);
+  }
+}
+
+.app-header__brand-group {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.app-header__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: transparent;
+  border: none;
+  padding: 0;
+  color: var(--ink-on-dark);
+  text-align: left;
+}
+
+.app-header__logo {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-canvas);
+  color: var(--accent-primary);
+  border: 2px solid var(--border-ink);
+  box-shadow: 0 2px 0 var(--border-ink);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+
+.app-header__titles {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.app-header__name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.1;
+  color: var(--ink-on-dark);
+}
+
+.app-header__tagline {
+  font-size: 0.78rem;
+  color: var(--ink-on-dark-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.app-header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-shrink: 0;
+}
+
+.app-header__icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: 38px;
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-sm);
+  border: 1.5px solid rgba(250, 246, 238, 0.28);
+  background-color: rgba(250, 246, 238, 0.08);
+  color: var(--ink-on-dark);
+  font-size: 0.86rem;
+  font-weight: 600;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.app-header__icon-btn:hover {
+  background-color: rgba(250, 246, 238, 0.18);
+  border-color: rgba(250, 246, 238, 0.5);
+}
+
+.app-header__btn-label {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .app-header__btn-label {
+    display: inline;
+  }
+}

@@ -1,0 +1,5247 @@
+{
+  "code": "por",
+  "name": "Portugal",
+  "continent": "europe",
+  "flag": "🇵🇹",
+  "tier1": {
+    "id": "por-t1",
+    "name": "Primeira Liga",
+    "tier": 1,
+    "relegationDirect": 2,
+    "continentalSpots": 4,
+    "clubs": [
+      {
+        "id": "por-benfica",
+        "name": "Benfica",
+        "shortName": "SLB",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+        "colors": [
+          "#CA281D",
+          "#1A1A1A"
+        ],
+        "stadium": "Estádio da Luz",
+        "budget": 70,
+        "prestige": 85,
+        "baseOvr": 81,
+        "players": [
+          {
+            "name": "Vangelis Pavlidis",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "GRE",
+            "ovr": 82,
+            "pot": 82,
+            "role": "DC"
+          },
+          {
+            "name": "Andreas Schjelderup",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "NOR",
+            "ovr": 82,
+            "pot": 84,
+            "role": "EI"
+          },
+          {
+            "name": "Clément Lenglet",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "FRA",
+            "ovr": 81,
+            "pot": 81,
+            "role": "DFC"
+          },
+          {
+            "name": "Rafa Silva",
+            "pos": "MID",
+            "age": 33,
+            "nat": "POR",
+            "ovr": 81,
+            "pot": 81,
+            "role": "MCD"
+          },
+          {
+            "name": "Samuel Soares",
+            "pos": "GK",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 81,
+            "pot": 81,
+            "role": "POR"
+          },
+          {
+            "name": "Georgiy Sudakov",
+            "pos": "MID",
+            "age": 24,
+            "nat": "UKR",
+            "ovr": 81,
+            "pot": 81,
+            "role": "MC"
+          },
+          {
+            "name": "Samuel Dahl",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "SWE",
+            "ovr": 80,
+            "pot": 84,
+            "role": "DFC"
+          },
+          {
+            "name": "Tomás Araújo",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 80,
+            "pot": 80,
+            "role": "LI"
+          },
+          {
+            "name": "Gianluca Prestianni",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "ARG",
+            "ovr": 80,
+            "pot": 85,
+            "role": "ED"
+          },
+          {
+            "name": "Alexander Bah",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "DEN",
+            "ovr": 80,
+            "pot": 80,
+            "role": "LD"
+          },
+          {
+            "name": "João Palhinha",
+            "pos": "MID",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 79,
+            "pot": 79,
+            "role": "MCO"
+          },
+          {
+            "name": "Leandro Barreiro",
+            "pos": "MID",
+            "age": 26,
+            "nat": "LUX",
+            "ovr": 78,
+            "pot": 78,
+            "role": "MC"
+          },
+          {
+            "name": "Jhon Durán",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 78,
+            "pot": 83,
+            "role": "DC"
+          },
+          {
+            "name": "Enzo Barrenechea",
+            "pos": "MID",
+            "age": 25,
+            "nat": "ARG",
+            "ovr": 78,
+            "pot": 78,
+            "role": "MI"
+          },
+          {
+            "name": "Fredrik Aursnes",
+            "pos": "MID",
+            "age": 30,
+            "nat": "NOR",
+            "ovr": 77,
+            "pot": 77,
+            "role": "MD"
+          },
+          {
+            "name": "Dodi Lukébakio",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "BEL",
+            "ovr": 77,
+            "pot": 77,
+            "role": "EI"
+          },
+          {
+            "name": "Alessandro Circati",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "AUS",
+            "ovr": 77,
+            "pot": 82,
+            "role": "DFC"
+          },
+          {
+            "name": "Manu Silva",
+            "pos": "MID",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 77,
+            "pot": 77,
+            "role": "MCD"
+          },
+          {
+            "name": "Jakub Kaminski",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POL",
+            "ovr": 77,
+            "pot": 77,
+            "role": "ED"
+          },
+          {
+            "name": "Anatoliy Trubin",
+            "pos": "GK",
+            "age": 25,
+            "nat": "UKR",
+            "ovr": 75,
+            "pot": 75,
+            "role": "POR"
+          },
+          {
+            "name": "Claudio Echeverri",
+            "pos": "MID",
+            "age": 20,
+            "nat": "ARG",
+            "ovr": 74,
+            "pot": 85,
+            "role": "MC"
+          },
+          {
+            "name": "Souffian El Karouani",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "MOR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Gabriel Índio",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 78,
+            "role": "LD"
+          },
+          {
+            "name": "Daniel Banjaqui",
+            "pos": "DEF",
+            "age": 18,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 83,
+            "role": "DFC"
+          },
+          {
+            "name": "Gonçalo Moreira",
+            "pos": "MID",
+            "age": 20,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 82,
+            "role": "MCD"
+          },
+          {
+            "name": "Diogo Ferreira",
+            "pos": "GK",
+            "age": 19,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 81,
+            "role": "POR"
+          },
+          {
+            "name": "João Fonseca",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 80,
+            "role": "DFC"
+          },
+          {
+            "name": "Miguel Figueiredo",
+            "pos": "MID",
+            "age": 18,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 79,
+            "role": "MC"
+          }
+        ]
+      },
+      {
+        "id": "por-sporting-cp",
+        "name": "Sporting CP",
+        "shortName": "SCP",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+        "colors": [
+          "#008127",
+          "#FFFFFF"
+        ],
+        "stadium": "José Alvalade",
+        "budget": 65,
+        "prestige": 85,
+        "baseOvr": 81,
+        "players": [
+          {
+            "name": "Iván Fresneda",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "SPA",
+            "ovr": 80,
+            "pot": 84,
+            "role": "DFC"
+          },
+          {
+            "name": "Maxi Araújo",
+            "pos": "MID",
+            "age": 26,
+            "nat": "URU",
+            "ovr": 80,
+            "pot": 80,
+            "role": "MCD"
+          },
+          {
+            "name": "Geny Catamo",
+            "pos": "MID",
+            "age": 25,
+            "nat": "MOZ",
+            "ovr": 80,
+            "pot": 80,
+            "role": "MC"
+          },
+          {
+            "name": "Gonçalo Inácio",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 80,
+            "pot": 80,
+            "role": "DFC"
+          },
+          {
+            "name": "Flávio Gonçalves",
+            "pos": "FWD",
+            "age": 19,
+            "nat": "POR",
+            "ovr": 80,
+            "pot": 85,
+            "role": "DC"
+          },
+          {
+            "name": "Rui Silva",
+            "pos": "GK",
+            "age": 32,
+            "nat": "POR",
+            "ovr": 80,
+            "pot": 80,
+            "role": "POR"
+          },
+          {
+            "name": "Sergi Altimira",
+            "pos": "MID",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 79,
+            "pot": 79,
+            "role": "MCO"
+          },
+          {
+            "name": "Issa Doumbia",
+            "pos": "MID",
+            "age": 23,
+            "nat": "ITA",
+            "ovr": 79,
+            "pot": 84,
+            "role": "MC"
+          },
+          {
+            "name": "Luis Guilherme",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "BRA",
+            "ovr": 79,
+            "pot": 85,
+            "role": "EI"
+          },
+          {
+            "name": "Luis Suárez",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 78,
+            "pot": 78,
+            "role": "DC"
+          },
+          {
+            "name": "Rodrigo Zalazar",
+            "pos": "MID",
+            "age": 27,
+            "nat": "URU",
+            "ovr": 77,
+            "pot": 77,
+            "role": "MI"
+          },
+          {
+            "name": "Fotis Ioannidis",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "GRE",
+            "ovr": 77,
+            "pot": 77,
+            "role": "ED"
+          },
+          {
+            "name": "Nestory Irankunda",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "AUS",
+            "ovr": 77,
+            "pot": 85,
+            "role": "DC"
+          },
+          {
+            "name": "Silas Andersen",
+            "pos": "MID",
+            "age": 22,
+            "nat": "DEN",
+            "ovr": 77,
+            "pot": 82,
+            "role": "MD"
+          },
+          {
+            "name": "Eduardo Quaresma",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 77,
+            "pot": 77,
+            "role": "LI"
+          },
+          {
+            "name": "Kaique",
+            "pos": "GK",
+            "age": 23,
+            "nat": "BRA",
+            "ovr": 77,
+            "pot": 82,
+            "role": "POR"
+          },
+          {
+            "name": "Georgios Vagiannidis",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "GRE",
+            "ovr": 77,
+            "pot": 77,
+            "role": "LD"
+          },
+          {
+            "name": "Zeno Debast",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "BEL",
+            "ovr": 76,
+            "pot": 81,
+            "role": "DFC"
+          },
+          {
+            "name": "Ibrahima Ba",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "SEN",
+            "ovr": 76,
+            "pot": 80,
+            "role": "LI"
+          },
+          {
+            "name": "Pedro Lima",
+            "pos": "MID",
+            "age": 23,
+            "nat": "BRA",
+            "ovr": 76,
+            "pot": 80,
+            "role": "MCD"
+          },
+          {
+            "name": "Rodrigo Dias",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 75,
+            "pot": 80,
+            "role": "LD"
+          },
+          {
+            "name": "Francisco Silva",
+            "pos": "GK",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 75,
+            "pot": 79,
+            "role": "POR"
+          },
+          {
+            "name": "Mateo Tanlongo",
+            "pos": "MID",
+            "age": 23,
+            "nat": "ARG",
+            "ovr": 75,
+            "pot": 80,
+            "role": "MC"
+          },
+          {
+            "name": "Diego Callai",
+            "pos": "GK",
+            "age": 22,
+            "nat": "BRA",
+            "ovr": 74,
+            "pot": 77,
+            "role": "POR"
+          },
+          {
+            "name": "Nuno Santos",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Samuel Justo",
+            "pos": "MID",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 79,
+            "role": "MCD"
+          },
+          {
+            "name": "Rafael Nel",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 79,
+            "role": "EI"
+          },
+          {
+            "name": "Mauro Couto",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 77,
+            "role": "ED"
+          }
+        ]
+      },
+      {
+        "id": "por-fc-porto",
+        "name": "FC Porto",
+        "shortName": "FCP",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
+        "colors": [
+          "#0000DD",
+          "#FFA000"
+        ],
+        "stadium": "Estádio do Dragão",
+        "budget": 60,
+        "prestige": 84,
+        "baseOvr": 80,
+        "players": [
+          {
+            "name": "Diogo Costa",
+            "pos": "GK",
+            "age": 27,
+            "nat": "POR",
+            "ovr": 85,
+            "pot": 89,
+            "role": "POR"
+          },
+          {
+            "name": "Gabri Veiga",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SPA",
+            "ovr": 81,
+            "pot": 81,
+            "role": "MCD"
+          },
+          {
+            "name": "André Silva",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 81,
+            "pot": 81,
+            "role": "DC"
+          },
+          {
+            "name": "Borja Sainz",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 81,
+            "pot": 81,
+            "role": "EI"
+          },
+          {
+            "name": "Jakub Kiwior",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "POL",
+            "ovr": 80,
+            "pot": 80,
+            "role": "DFC"
+          },
+          {
+            "name": "Pepê",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "BRA",
+            "ovr": 79,
+            "pot": 79,
+            "role": "ED"
+          },
+          {
+            "name": "William Gomes",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "BRA",
+            "ovr": 79,
+            "pot": 84,
+            "role": "DC"
+          },
+          {
+            "name": "Jan Bednarek",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "POL",
+            "ovr": 78,
+            "pot": 78,
+            "role": "DFC"
+          },
+          {
+            "name": "Victor Froholdt",
+            "pos": "MID",
+            "age": 20,
+            "nat": "DEN",
+            "ovr": 78,
+            "pot": 84,
+            "role": "MC"
+          },
+          {
+            "name": "Pablo Rosario",
+            "pos": "MID",
+            "age": 29,
+            "nat": "DOM",
+            "ovr": 78,
+            "pot": 78,
+            "role": "MCO"
+          },
+          {
+            "name": "Alberto Costa",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 78,
+            "pot": 83,
+            "role": "LI"
+          },
+          {
+            "name": "Zaidu Sanusi",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "NIG",
+            "ovr": 78,
+            "pot": 78,
+            "role": "LD"
+          },
+          {
+            "name": "Hwang In-Beom",
+            "pos": "MID",
+            "age": 30,
+            "nat": "SOU",
+            "ovr": 77,
+            "pot": 77,
+            "role": "MC"
+          },
+          {
+            "name": "Samu Aghehowa",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "SPA",
+            "ovr": 77,
+            "pot": 83,
+            "role": "EI"
+          },
+          {
+            "name": "Alan Varela",
+            "pos": "MID",
+            "age": 25,
+            "nat": "ARG",
+            "ovr": 77,
+            "pot": 77,
+            "role": "MCD"
+          },
+          {
+            "name": "Nehuén Pérez",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "ARG",
+            "ovr": 77,
+            "pot": 77,
+            "role": "DFC"
+          },
+          {
+            "name": "Seko Fofana",
+            "pos": "MID",
+            "age": 31,
+            "nat": "IVO",
+            "ovr": 77,
+            "pot": 77,
+            "role": "MI"
+          },
+          {
+            "name": "Cláudio Ramos",
+            "pos": "GK",
+            "age": 35,
+            "nat": "POR",
+            "ovr": 76,
+            "pot": 76,
+            "role": "POR"
+          },
+          {
+            "name": "Chris Smalling",
+            "pos": "DEF",
+            "age": 37,
+            "nat": "ENG",
+            "ovr": 76,
+            "pot": 76,
+            "role": "LI"
+          },
+          {
+            "name": "Moura",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "POR",
+            "ovr": 75,
+            "pot": 75,
+            "role": "LD"
+          },
+          {
+            "name": "Santiago Gimenez",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "MEX",
+            "ovr": 75,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Dominik Prpic",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "CRO",
+            "ovr": 74,
+            "pot": 77,
+            "role": "DFC"
+          },
+          {
+            "name": "João Costa",
+            "pos": "GK",
+            "age": 30,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "POR"
+          },
+          {
+            "name": "Martim Fernandes",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 84,
+            "role": "DFC"
+          },
+          {
+            "name": "Luís Gomes",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 77,
+            "role": "DFC"
+          },
+          {
+            "name": "Vasco Sousa",
+            "pos": "MID",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 77,
+            "role": "MD"
+          },
+          {
+            "name": "Eduardo Ferreira",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Oskar Pietuszewski",
+            "pos": "FWD",
+            "age": 18,
+            "nat": "POL",
+            "ovr": 70,
+            "pot": 79,
+            "role": "EI"
+          }
+        ]
+      },
+      {
+        "id": "por-c-d-nacional",
+        "name": "C.D. Nacional",
+        "shortName": "CDN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3472.png",
+        "colors": [
+          "#000000",
+          "#000099"
+        ],
+        "stadium": "Estadio C.D. Nacional",
+        "budget": 17.6,
+        "prestige": 80,
+        "baseOvr": 76,
+        "players": [
+          {
+            "name": "Miguel Baeza",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SPA",
+            "ovr": 76,
+            "pot": 76,
+            "role": "MCD"
+          },
+          {
+            "name": "Francisco Gonçalves",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 76,
+            "pot": 79,
+            "role": "DFC"
+          },
+          {
+            "name": "Zé Vitor",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 75,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Markus Jensen",
+            "pos": "MID",
+            "age": 21,
+            "nat": "DEN",
+            "ovr": 75,
+            "pot": 79,
+            "role": "MC"
+          },
+          {
+            "name": "Renato Marin",
+            "pos": "GK",
+            "age": 20,
+            "nat": "ITA",
+            "ovr": 74,
+            "pot": 80,
+            "role": "POR"
+          },
+          {
+            "name": "Matheus Dias Moreira Salgado",
+            "pos": "MID",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MCO"
+          },
+          {
+            "name": "Pablo Ruan",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "BRA",
+            "ovr": 74,
+            "pot": 78,
+            "role": "DC"
+          },
+          {
+            "name": "William Kokolo",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "FRA",
+            "ovr": 74,
+            "pot": 74,
+            "role": "LI"
+          },
+          {
+            "name": "Stavros Gavriel",
+            "pos": "MID",
+            "age": 24,
+            "nat": "CYP",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "Daniel Júnior",
+            "pos": "MID",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MI"
+          },
+          {
+            "name": "Matchoi Djoló",
+            "pos": "MID",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 79,
+            "role": "MD"
+          },
+          {
+            "name": "Daniel de La Cruz",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "ECU",
+            "ovr": 73,
+            "pot": 76,
+            "role": "LD"
+          },
+          {
+            "name": "Danel Dongmo",
+            "pos": "MID",
+            "age": 25,
+            "nat": "CAM",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Joel Silva",
+            "pos": "MID",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 77,
+            "role": "MC"
+          },
+          {
+            "name": "Song Min-Kyu",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "SOU",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Wesley Gasolina",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "BRA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Léo Santos",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "BRA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "Liziero",
+            "pos": "MID",
+            "age": 28,
+            "nat": "BRA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Filipe Soares",
+            "pos": "MID",
+            "age": 27,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Chiheb Labidi",
+            "pos": "MID",
+            "age": 25,
+            "nat": "TUN",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCO"
+          },
+          {
+            "name": "Njoya Kader",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "CAM",
+            "ovr": 71,
+            "pot": 77,
+            "role": "ED"
+          },
+          {
+            "name": "José Gomes",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LD"
+          },
+          {
+            "name": "Ivanildo Fernandes",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Kevyn",
+            "pos": "GK",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 76,
+            "role": "POR"
+          },
+          {
+            "name": "Ulisses",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Deivison",
+            "pos": "MID",
+            "age": 20,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 80,
+            "role": "MC"
+          },
+          {
+            "name": "Matias Silva",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Allen Obando",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "ECU",
+            "ovr": 68,
+            "pot": 80,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "por-estrela",
+        "name": "Estrela",
+        "shortName": "EST",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
+        "colors": [
+          "#3B8132",
+          "#DE0A26"
+        ],
+        "stadium": "Estadio Estrela",
+        "budget": 17.6,
+        "prestige": 80,
+        "baseOvr": 76,
+        "players": [
+          {
+            "name": "Leandro Antonetti",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "PUE",
+            "ovr": 77,
+            "pot": 79,
+            "role": "DC"
+          },
+          {
+            "name": "Stefan Lekovic",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "SER",
+            "ovr": 76,
+            "pot": 79,
+            "role": "DFC"
+          },
+          {
+            "name": "Leo Linck",
+            "pos": "GK",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 75,
+            "pot": 75,
+            "role": "POR"
+          },
+          {
+            "name": "Lovro Zvonarek",
+            "pos": "MID",
+            "age": 21,
+            "nat": "CRO",
+            "ovr": 75,
+            "pot": 79,
+            "role": "MCD"
+          },
+          {
+            "name": "Ianis Stoica",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "ROM",
+            "ovr": 75,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Abraham Marcus",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "NIG",
+            "ovr": 75,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Max Scholze",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "GER",
+            "ovr": 75,
+            "pot": 79,
+            "role": "DFC"
+          },
+          {
+            "name": "Rafa Soares",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "LI"
+          },
+          {
+            "name": "Luan Patrick",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 74,
+            "pot": 74,
+            "role": "LD"
+          },
+          {
+            "name": "Eddy Doué",
+            "pos": "MID",
+            "age": 20,
+            "nat": "FRA",
+            "ovr": 73,
+            "pot": 80,
+            "role": "MC"
+          },
+          {
+            "name": "Santiago Serra",
+            "pos": "MID",
+            "age": 19,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 80,
+            "role": "MCO"
+          },
+          {
+            "name": "Kevin Höög Jansson",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SWE",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Joan Jordán",
+            "pos": "MID",
+            "age": 32,
+            "nat": "SPA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MI"
+          },
+          {
+            "name": "Jefferson Encada",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "GUI",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Lucas Mincarelli",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "FRA",
+            "ovr": 72,
+            "pot": 78,
+            "role": "LI"
+          },
+          {
+            "name": "Robinho",
+            "pos": "MID",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MD"
+          },
+          {
+            "name": "Tom Moustier",
+            "pos": "MID",
+            "age": 24,
+            "nat": "FRA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Bernardo Schappo",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LD"
+          },
+          {
+            "name": "Bénito",
+            "pos": "MID",
+            "age": 23,
+            "nat": "FRA",
+            "ovr": 71,
+            "pot": 77,
+            "role": "MC"
+          },
+          {
+            "name": "Alisson Souza",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 74,
+            "role": "DC"
+          },
+          {
+            "name": "David Grilo",
+            "pos": "GK",
+            "age": 30,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Vuk Pavićević",
+            "pos": "MID",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Jeremy Arévalo",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "ECU",
+            "ovr": 70,
+            "pot": 74,
+            "role": "EI"
+          },
+          {
+            "name": "Atanas Chernev",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "BUL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Diogo Pinto",
+            "pos": "GK",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Si-Woo Yang",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "René Mitongo",
+            "pos": "FWD",
+            "age": 18,
+            "nat": "BEL",
+            "ovr": 67,
+            "pot": 76,
+            "role": "DC"
+          },
+          {
+            "name": "Rafael Monteiro",
+            "pos": "GK",
+            "age": 19,
+            "nat": "BRA",
+            "ovr": 66,
+            "pot": 75,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "por-rio-ave",
+        "name": "Rio Ave",
+        "shortName": "RAFC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
+        "colors": [
+          "#3B8649",
+          "#FF621A"
+        ],
+        "stadium": "Estadio Rio Ave",
+        "budget": 17.6,
+        "prestige": 80,
+        "baseOvr": 76,
+        "players": [
+          {
+            "name": "Diogo Bezerra",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 77,
+            "pot": 77,
+            "role": "DC"
+          },
+          {
+            "name": "Francisco Petrasso",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "ARG",
+            "ovr": 76,
+            "pot": 76,
+            "role": "DFC"
+          },
+          {
+            "name": "Andreas Ntoi",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "GRE",
+            "ovr": 76,
+            "pot": 79,
+            "role": "DFC"
+          },
+          {
+            "name": "Jalen Blesa",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 75,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Georgios Liavas",
+            "pos": "MID",
+            "age": 25,
+            "nat": "GRE",
+            "ovr": 75,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "Tamble",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "GUI",
+            "ovr": 75,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Ennio van der Gouw",
+            "pos": "GK",
+            "age": 26,
+            "nat": "NET",
+            "ovr": 75,
+            "pot": 75,
+            "role": "POR"
+          },
+          {
+            "name": "Diogo Nascimento",
+            "pos": "MID",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "João Tomé",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 77,
+            "role": "LI"
+          },
+          {
+            "name": "Julien Lomboto",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "FRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LD"
+          },
+          {
+            "name": "Pedro Amaral",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Zé Carlos",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Miguel Patrício",
+            "pos": "MID",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCO"
+          },
+          {
+            "name": "Sebastian Clemmensen",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "DEN",
+            "ovr": 72,
+            "pot": 75,
+            "role": "DC"
+          },
+          {
+            "name": "Tamás Nikitscher",
+            "pos": "MID",
+            "age": 27,
+            "nat": "HUN",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Dario Spikic",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "CRO",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Jakub Brabec",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "CZE",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Roland Galcik",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SLO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Gustavo Mancha",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 76,
+            "role": "DFC"
+          },
+          {
+            "name": "Marios Vrousai",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "GRE",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Nelson Abbey",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 71,
+            "pot": 77,
+            "role": "DFC"
+          },
+          {
+            "name": "Ryan Guilherme ",
+            "pos": "MID",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MI"
+          },
+          {
+            "name": "Malik Sellouki",
+            "pos": "MID",
+            "age": 26,
+            "nat": "FRA",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MD"
+          },
+          {
+            "name": "Vitor Hugo ",
+            "pos": "GK",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Brandon Aguilera",
+            "pos": "MID",
+            "age": 23,
+            "nat": "COS",
+            "ovr": 70,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "Antoine Wenck",
+            "pos": "MID",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Tobias Medina",
+            "pos": "MID",
+            "age": 22,
+            "nat": "ARG",
+            "ovr": 70,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Cezary Miszta",
+            "pos": "GK",
+            "age": 25,
+            "nat": "POL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "por-academico-de-viseu",
+        "name": "Académico de Viseu",
+        "shortName": "ACV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
+        "colors": [
+          "#000000",
+          "#C60000"
+        ],
+        "stadium": "Estadio Académico de Viseu",
+        "budget": 15.5,
+        "prestige": 79,
+        "baseOvr": 75,
+        "players": [
+          {
+            "name": "Ewerton",
+            "pos": "GK",
+            "age": 28,
+            "nat": "BRA",
+            "ovr": 75,
+            "pot": 75,
+            "role": "POR"
+          },
+          {
+            "name": "Soufiane Messeguem",
+            "pos": "MID",
+            "age": 25,
+            "nat": "GER",
+            "ovr": 75,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "João Guilherme",
+            "pos": "MID",
+            "age": 26,
+            "nat": "BRA",
+            "ovr": 75,
+            "pot": 75,
+            "role": "MC"
+          },
+          {
+            "name": "André Clóvis",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "BRA",
+            "ovr": 75,
+            "pot": 75,
+            "role": "DC"
+          },
+          {
+            "name": "Robinho",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "POR",
+            "ovr": 75,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Lorougnon Gohi",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 75,
+            "pot": 78,
+            "role": "ED"
+          },
+          {
+            "name": "Cihan Kahraman",
+            "pos": "MID",
+            "age": 28,
+            "nat": "TÜR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MCO"
+          },
+          {
+            "name": "Luís Silva",
+            "pos": "MID",
+            "age": 34,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "Anthony Correia",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "FRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Niklaos Michelis",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "GRE",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Alejandro Mestanza",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SPA",
+            "ovr": 73,
+            "pot": 77,
+            "role": "MI"
+          },
+          {
+            "name": "Nils Mortimer",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Gu Costa",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 78,
+            "role": "LI"
+          },
+          {
+            "name": "Álvaro Zamora",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COS",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Paulinho",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "André Ceitil",
+            "pos": "MID",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MD"
+          },
+          {
+            "name": "Tomás Domingos",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Mohamed Bouldini",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "MOR",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Miguel Ángel Brau",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SPA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Pedro Barcelos",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "Hugo Gambor",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "CEN",
+            "ovr": 70,
+            "pot": 73,
+            "role": "LD"
+          },
+          {
+            "name": "Cristian Ferreira",
+            "pos": "MID",
+            "age": 27,
+            "nat": "ARG",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Valery Fernández",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "SPA",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Rúben Pereira",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Juan Soriano",
+            "pos": "GK",
+            "age": 29,
+            "nat": "SPA",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Marcos Lavín",
+            "pos": "GK",
+            "age": 30,
+            "nat": "SPA",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Matheus Sampaio",
+            "pos": "GK",
+            "age": 22,
+            "nat": "BRA",
+            "ovr": 68,
+            "pot": 74,
+            "role": "POR"
+          },
+          {
+            "name": "Daniel Sarmento Carrasco",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          }
+        ]
+      },
+      {
+        "id": "por-arouca",
+        "name": "Arouca",
+        "shortName": "FCA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
+        "colors": [
+          "#FFEA01",
+          "#293DC2"
+        ],
+        "stadium": "Estadio Arouca",
+        "budget": 15.5,
+        "prestige": 79,
+        "baseOvr": 75,
+        "players": [
+          {
+            "name": "Näis Djouahra",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "FRA",
+            "ovr": 76,
+            "pot": 76,
+            "role": "DC"
+          },
+          {
+            "name": "Orest Lebedenko",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "UKR",
+            "ovr": 75,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Espen Van Ee",
+            "pos": "MID",
+            "age": 23,
+            "nat": "NET",
+            "ovr": 74,
+            "pot": 78,
+            "role": "MCD"
+          },
+          {
+            "name": "Alfonso Trezza",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "URU",
+            "ovr": 74,
+            "pot": 74,
+            "role": "EI"
+          },
+          {
+            "name": "Barbero",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "ED"
+          },
+          {
+            "name": "Javi Sánchez",
+            "pos": "MID",
+            "age": 29,
+            "nat": "SPA",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "Dylan Nandín",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "URU",
+            "ovr": 74,
+            "pot": 74,
+            "role": "DC"
+          },
+          {
+            "name": "Ignacio De Arruabarrena",
+            "pos": "GK",
+            "age": 29,
+            "nat": "URU",
+            "ovr": 73,
+            "pot": 73,
+            "role": "POR"
+          },
+          {
+            "name": "Tiago Esgaio",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "José Fontán",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SPA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Taichi Fukui",
+            "pos": "MID",
+            "age": 22,
+            "nat": "JAP",
+            "ovr": 73,
+            "pot": 78,
+            "role": "MCO"
+          },
+          {
+            "name": "Pedro Santos",
+            "pos": "MID",
+            "age": 26,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Mateo Flores",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SPA",
+            "ovr": 71,
+            "pot": 77,
+            "role": "MI"
+          },
+          {
+            "name": "Brian Mansilla",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "URU",
+            "ovr": 71,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Fally Mayulu",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "FRA",
+            "ovr": 71,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Pablo Gozálbez",
+            "pos": "MID",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MD"
+          },
+          {
+            "name": "Lee Hyun-Ju",
+            "pos": "MID",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Gabrijel Rukavina",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "CRO",
+            "ovr": 70,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Martim Duarte",
+            "pos": "GK",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Miguel Puche",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Costinha",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Boris Popovic",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SER",
+            "ovr": 68,
+            "pot": 68,
+            "role": "LD"
+          },
+          {
+            "name": "Jakub Vinarcik",
+            "pos": "GK",
+            "age": 21,
+            "nat": "SLO",
+            "ovr": 68,
+            "pot": 73,
+            "role": "POR"
+          },
+          {
+            "name": "Mamadu Balde",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Si-Hoo Park",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Diogo Monteiro",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "Mario Climent",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SPA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Leo Shahar",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "ENG",
+            "ovr": 64,
+            "pot": 74,
+            "role": "DFC"
+          }
+        ]
+      },
+      {
+        "id": "por-estoril",
+        "name": "Estoril",
+        "shortName": "EPF",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12216.png",
+        "colors": [
+          "#FFEA01",
+          "#293DC2"
+        ],
+        "stadium": "Estadio Estoril",
+        "budget": 15.5,
+        "prestige": 79,
+        "baseOvr": 75,
+        "players": [
+          {
+            "name": "João Carvalho",
+            "pos": "MID",
+            "age": 29,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MCD"
+          },
+          {
+            "name": "Ricard Sánchez",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SPA",
+            "ovr": 74,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Antef Tsoungui",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "BEL",
+            "ovr": 74,
+            "pot": 78,
+            "role": "DFC"
+          },
+          {
+            "name": "Ferro",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "LI"
+          },
+          {
+            "name": "Rafik Guitane",
+            "pos": "MID",
+            "age": 27,
+            "nat": "ALG",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "Yanis Begraoui",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "MOR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "André Lacximicant",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Joel Robles",
+            "pos": "GK",
+            "age": 36,
+            "nat": "SPA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "POR"
+          },
+          {
+            "name": "Isma Sierra",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "SPA",
+            "ovr": 72,
+            "pot": 76,
+            "role": "LD"
+          },
+          {
+            "name": "Fernando Medrano",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SPA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Milan Robin",
+            "pos": "MID",
+            "age": 27,
+            "nat": "FRA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCO"
+          },
+          {
+            "name": "Nail Omerovic",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "BOS",
+            "ovr": 72,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Fabrício Andrade",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Jordan Arnolin",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "Tiago Parente",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 77,
+            "role": "LD"
+          },
+          {
+            "name": "Jordan Holsgrove",
+            "pos": "MID",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Stelios Andreou",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "CYP",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Axel Camblan",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "FRA",
+            "ovr": 71,
+            "pot": 77,
+            "role": "EI"
+          },
+          {
+            "name": "Martin Turk",
+            "pos": "GK",
+            "age": 23,
+            "nat": "SLO",
+            "ovr": 71,
+            "pot": 77,
+            "role": "POR"
+          },
+          {
+            "name": "Pedro Carvalho",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Peixinho",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 74,
+            "role": "ED"
+          },
+          {
+            "name": "Roko Jurišic",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "CRO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Xavier Sintes",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "Xeka",
+            "pos": "MID",
+            "age": 32,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Tiago Brito",
+            "pos": "MID",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 75,
+            "role": "MD"
+          },
+          {
+            "name": "Kazim",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 68,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Luís Gomes",
+            "pos": "MID",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Israel Salazar",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "SPA",
+            "ovr": 68,
+            "pot": 72,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "por-santa-clara",
+        "name": "Santa Clara",
+        "shortName": "CDSC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+        "colors": [
+          "#C60000",
+          "#DDBF64"
+        ],
+        "stadium": "Estadio Santa Clara",
+        "budget": 15.5,
+        "prestige": 79,
+        "baseOvr": 75,
+        "players": [
+          {
+            "name": "Djé",
+            "pos": "MID",
+            "age": 23,
+            "nat": "CAP",
+            "ovr": 75,
+            "pot": 78,
+            "role": "MCD"
+          },
+          {
+            "name": "Vinícius Lopes",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "BRA",
+            "ovr": 75,
+            "pot": 75,
+            "role": "DC"
+          },
+          {
+            "name": "Brenner",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 75,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Gonçalo Paciência",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "ED"
+          },
+          {
+            "name": "Pedro Ferreira",
+            "pos": "MID",
+            "age": 28,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "Fernando",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 74,
+            "pot": 78,
+            "role": "DC"
+          },
+          {
+            "name": "Pedro Pacheco",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Guilherme Romão",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Emanuel Moreira",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Lucas França",
+            "pos": "GK",
+            "age": 30,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "POR"
+          },
+          {
+            "name": "Lucas Soares",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LD"
+          },
+          {
+            "name": "Daniel Borges",
+            "pos": "MID",
+            "age": 23,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 77,
+            "role": "MCO"
+          },
+          {
+            "name": "Tiago Ribeiro",
+            "pos": "MID",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "João Gonçalves",
+            "pos": "MID",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 76,
+            "role": "MI"
+          },
+          {
+            "name": "Vitinho",
+            "pos": "MID",
+            "age": 22,
+            "nat": "BRA",
+            "ovr": 72,
+            "pot": 76,
+            "role": "MD"
+          },
+          {
+            "name": "Henrique Silva",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Welinton Torrão",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Leo Jacó",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Sorriso",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 79,
+            "role": "DC"
+          },
+          {
+            "name": "Ythallo",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 74,
+            "role": "LI"
+          },
+          {
+            "name": "Afonso Duarte",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Kamika",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Tiago Duarte",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "MT",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Doqué Seydou Fofana",
+            "pos": "MID",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Neneca",
+            "pos": "GK",
+            "age": 23,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 72,
+            "role": "POR"
+          },
+          {
+            "name": "Rodrigo Tomás Dias",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Frederico Silva",
+            "pos": "MID",
+            "age": 20,
+            "nat": "POR",
+            "ovr": 65,
+            "pot": 74,
+            "role": "MC"
+          }
+        ]
+      },
+      {
+        "id": "por-maritimo",
+        "name": "Maritimo",
+        "shortName": "MAR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/552.png",
+        "colors": [
+          "#008222",
+          "#01E5DB"
+        ],
+        "stadium": "Estadio Maritimo",
+        "budget": 13.7,
+        "prestige": 78,
+        "baseOvr": 74,
+        "players": [
+          {
+            "name": "Paulo Henrique",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Adrián Butzke",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "SPA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Igor Julião",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Romain Correia",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Raphael Guzzo",
+            "pos": "MID",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Rodrigo Andrade",
+            "pos": "MID",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Maurice Boakye",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 76,
+            "role": "EI"
+          },
+          {
+            "name": "Martín Tejón",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SPA",
+            "ovr": 72,
+            "pot": 77,
+            "role": "MCO"
+          },
+          {
+            "name": "Vladan Danilovic",
+            "pos": "MID",
+            "age": 27,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Gábor Szalai",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "HUN",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LD"
+          },
+          {
+            "name": "Simo",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "MOR",
+            "ovr": 71,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Fran Vieites",
+            "pos": "GK",
+            "age": 27,
+            "nat": "SPA",
+            "ovr": 71,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Israel Ayuma",
+            "pos": "MID",
+            "age": 21,
+            "nat": "NIG",
+            "ovr": 71,
+            "pot": 75,
+            "role": "MI"
+          },
+          {
+            "name": "Tomas Tavares",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Mons Bassouamina",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "CON",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Bryan Limbombe",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "BEL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Rafael Fernandes",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Alfonso Pastor",
+            "pos": "GK",
+            "age": 26,
+            "nat": "SPA",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Maxime Dominguez",
+            "pos": "MID",
+            "age": 30,
+            "nat": "SWI",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MD"
+          },
+          {
+            "name": "Samuel Bamba",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "GER",
+            "ovr": 69,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Nilton",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Kimiss",
+            "pos": "GK",
+            "age": 22,
+            "nat": "MOZ",
+            "ovr": 67,
+            "pot": 72,
+            "role": "POR"
+          },
+          {
+            "name": "Gonçalo Tabuaço",
+            "pos": "GK",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 67,
+            "role": "POR"
+          },
+          {
+            "name": "Nathanael Ogbeta",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Ibrahim Alani",
+            "pos": "MID",
+            "age": 20,
+            "nat": "NIG",
+            "ovr": 66,
+            "pot": 78,
+            "role": "MCD"
+          },
+          {
+            "name": "Yellu Santiago",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SPA",
+            "ovr": 66,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Nélio Batista",
+            "pos": "MID",
+            "age": 17,
+            "nat": "POR",
+            "ovr": 64,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Francisco Silva",
+            "pos": "MID",
+            "age": 19,
+            "nat": "POR",
+            "ovr": 62,
+            "pot": 71,
+            "role": "MC"
+          }
+        ]
+      },
+      {
+        "id": "por-moreirense",
+        "name": "Moreirense",
+        "shortName": "MFC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3696.png",
+        "colors": [
+          "#288A00",
+          "#000000"
+        ],
+        "stadium": "Estadio Moreirense",
+        "budget": 13.7,
+        "prestige": 78,
+        "baseOvr": 74,
+        "players": [
+          {
+            "name": "Dinis Pinto",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Kiko",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 74,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Leonardo Vonic",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "CRO",
+            "ovr": 74,
+            "pot": 77,
+            "role": "DC"
+          },
+          {
+            "name": "André Ferreira",
+            "pos": "GK",
+            "age": 30,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "POR"
+          },
+          {
+            "name": "Nile John",
+            "pos": "MID",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 73,
+            "pot": 77,
+            "role": "MCD"
+          },
+          {
+            "name": "Guilherme Liberato",
+            "pos": "MID",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Rodri Alonso",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SPA",
+            "ovr": 73,
+            "pot": 76,
+            "role": "MCO"
+          },
+          {
+            "name": "Manuel Mendonça",
+            "pos": "MID",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 77,
+            "role": "MC"
+          },
+          {
+            "name": "Gilberto Batista",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "GUI",
+            "ovr": 72,
+            "pot": 77,
+            "role": "LI"
+          },
+          {
+            "name": "Jóbson Maracás",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "BRA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Kevyn",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 72,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Tiago Andrade",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 74,
+            "role": "EI"
+          },
+          {
+            "name": "Landerson",
+            "pos": "FWD",
+            "age": 19,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 78,
+            "role": "ED"
+          },
+          {
+            "name": "João Veloso",
+            "pos": "MID",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 75,
+            "role": "MI"
+          },
+          {
+            "name": "Leandro Santos",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 76,
+            "role": "LI"
+          },
+          {
+            "name": "Álvaro Martínez",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SPA",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LD"
+          },
+          {
+            "name": "Songa Chipyoka",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "ZAM",
+            "ovr": 71,
+            "pot": 77,
+            "role": "DC"
+          },
+          {
+            "name": "Alexandre Parsemain",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "FRA",
+            "ovr": 70,
+            "pot": 74,
+            "role": "EI"
+          },
+          {
+            "name": "Kiko Bondoso",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "ED"
+          },
+          {
+            "name": "Mateja Stjepanovic",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SER",
+            "ovr": 69,
+            "pot": 74,
+            "role": "MD"
+          },
+          {
+            "name": "Yan Maranhão",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DC"
+          },
+          {
+            "name": "Aranha",
+            "pos": "GK",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 68,
+            "pot": 74,
+            "role": "POR"
+          },
+          {
+            "name": "Dante Dias De Brito",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "EI"
+          },
+          {
+            "name": "Michael Dacosta Gonzalez",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "SPA",
+            "ovr": 67,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Janderson",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Jimi Gower",
+            "pos": "MID",
+            "age": 22,
+            "nat": "ENG",
+            "ovr": 67,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Rodrigo Bernardino Soares",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DC"
+          },
+          {
+            "name": "Francisco Barbosa Sampaio",
+            "pos": "GK",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 66,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "por-casa-pia",
+        "name": "Casa Pia",
+        "shortName": "CPAC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+        "colors": [
+          "#000000",
+          "#C60000"
+        ],
+        "stadium": "Estadio Casa Pia",
+        "budget": 12,
+        "prestige": 77,
+        "baseOvr": 73,
+        "players": [
+          {
+            "name": "David Sousa",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "André Geraldes",
+            "pos": "DEF",
+            "age": 35,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Lawrence Ofori",
+            "pos": "MID",
+            "age": 28,
+            "nat": "GHA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Silvi Clua",
+            "pos": "MID",
+            "age": 21,
+            "nat": "SPA",
+            "ovr": 72,
+            "pot": 75,
+            "role": "MC"
+          },
+          {
+            "name": "Sebastián Pérez",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCO"
+          },
+          {
+            "name": "Henrique Araújo",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Pedro Rosas",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Kaly",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "ANG",
+            "ovr": 71,
+            "pot": 74,
+            "role": "LD"
+          },
+          {
+            "name": "João Rêgo",
+            "pos": "MID",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "Patrick Sequeira",
+            "pos": "GK",
+            "age": 27,
+            "nat": "COS",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Alassana Jatta",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "GAM",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Gabi Pereira",
+            "pos": "MID",
+            "age": 26,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Joao Goulart",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "André Gomes",
+            "pos": "GK",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 75,
+            "role": "POR"
+          },
+          {
+            "name": "Rochinha",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Cassiano",
+            "pos": "FWD",
+            "age": 37,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DC"
+          },
+          {
+            "name": "Abdu Conté",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "JP",
+            "pos": "MID",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 72,
+            "role": "MD"
+          },
+          {
+            "name": "Mohamed Salah El Boukammiri",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "BEL",
+            "ovr": 68,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Benjamin Pauwels",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "BEL",
+            "ovr": 68,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Jeremy Livolant",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "FRA",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Kevin Prieto",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "URU",
+            "ovr": 68,
+            "pot": 74,
+            "role": "EI"
+          },
+          {
+            "name": "Ivan Mandic",
+            "pos": "GK",
+            "age": 23,
+            "nat": "CRO",
+            "ovr": 68,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Evans Maurin",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "FRA",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Aymen Zouin",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Felipe Florencio Da Silva",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Daniel Azevedo",
+            "pos": "GK",
+            "age": 28,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 66,
+            "role": "POR"
+          },
+          {
+            "name": "Kaique Rocha",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          }
+        ]
+      },
+      {
+        "id": "por-gil-vicente",
+        "name": "Gil Vicente",
+        "shortName": "GVFC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
+        "colors": [
+          "#DE1F26",
+          "#FFFFFF"
+        ],
+        "stadium": "Estadio Gil Vicente",
+        "budget": 12,
+        "prestige": 77,
+        "baseOvr": 73,
+        "players": [
+          {
+            "name": "Lucão",
+            "pos": "GK",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "POR"
+          },
+          {
+            "name": "Murilo",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Santi García",
+            "pos": "MID",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Ricardo Esgaio",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Gil Martins",
+            "pos": "MID",
+            "age": 20,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 77,
+            "role": "MC"
+          },
+          {
+            "name": "Diogo Prioste",
+            "pos": "MID",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 76,
+            "role": "MCO"
+          },
+          {
+            "name": "David Moreira",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "CAP",
+            "ovr": 72,
+            "pot": 76,
+            "role": "DFC"
+          },
+          {
+            "name": "Buatu",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "ANG",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Andreas Lausen",
+            "pos": "MID",
+            "age": 24,
+            "nat": "DEN",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Marvin Elimbi",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "FRA",
+            "ovr": 71,
+            "pot": 74,
+            "role": "LD"
+          },
+          {
+            "name": "Zé Carlos",
+            "pos": "MID",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Weverson",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Mohamed Kaba",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "FRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Tidjany Touré",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "FRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "ED"
+          },
+          {
+            "name": "José Silva",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 74,
+            "role": "LI"
+          },
+          {
+            "name": "Agustín Moreira",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "URU",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Hector Hernández",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "SPA",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Walace França",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Antonio Espigares",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "SPA",
+            "ovr": 69,
+            "pot": 74,
+            "role": "LD"
+          },
+          {
+            "name": "Joelson Mendes",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 74,
+            "role": "DC"
+          },
+          {
+            "name": "Martín Fernández",
+            "pos": "MID",
+            "age": 23,
+            "nat": "URU",
+            "ovr": 68,
+            "pot": 71,
+            "role": "MD"
+          },
+          {
+            "name": "Samuel Portugal",
+            "pos": "GK",
+            "age": 32,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "POR"
+          },
+          {
+            "name": "Gonçalo Maia",
+            "pos": "MID",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Manuel Maria Torres Teixeira",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Malick Gning",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Mohamed Bamba",
+            "pos": "MID",
+            "age": 22,
+            "nat": "FRA",
+            "ovr": 66,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "André Picornell",
+            "pos": "GK",
+            "age": 22,
+            "nat": "SWE",
+            "ovr": 65,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Tiago Ferreira",
+            "pos": "GK",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "por-alverca",
+        "name": "Alverca",
+        "shortName": "ALV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
+        "colors": [
+          "#0047AB",
+          "#C60000"
+        ],
+        "stadium": "Estadio Alverca",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Chiquinho",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Isaac James",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "NIG",
+            "ovr": 72,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Dawda Camara",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "MAU",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Ian Luccas",
+            "pos": "MID",
+            "age": 23,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "Yahya Bojang",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "GAM",
+            "ovr": 71,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Rayan Lucas",
+            "pos": "MID",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 75,
+            "role": "MC"
+          },
+          {
+            "name": "Matheus Mendes",
+            "pos": "GK",
+            "age": 27,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Lucas Figueiredo",
+            "pos": "MID",
+            "age": 23,
+            "nat": "LUX",
+            "ovr": 70,
+            "pot": 74,
+            "role": "MCO"
+          },
+          {
+            "name": "Davy Gui",
+            "pos": "MID",
+            "age": 20,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 76,
+            "role": "MC"
+          },
+          {
+            "name": "Chissumba",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 75,
+            "role": "LI"
+          },
+          {
+            "name": "Steven Baseya",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "FRA",
+            "ovr": 70,
+            "pot": 75,
+            "role": "LD"
+          },
+          {
+            "name": "Sergi Gómez",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "SPA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Vivaldo Semedo",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Diogo Spencer",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "André Vidigal",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "ANG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DC"
+          },
+          {
+            "name": "Matheus França",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Nabili Touaizi",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "MOR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Vasco Moreira",
+            "pos": "MID",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MI"
+          },
+          {
+            "name": "Zé Rafael",
+            "pos": "MID",
+            "age": 33,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MD"
+          },
+          {
+            "name": "Jhonatan",
+            "pos": "GK",
+            "age": 35,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "POR"
+          },
+          {
+            "name": "Julián Martinez",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "HON",
+            "ovr": 66,
+            "pot": 71,
+            "role": "LD"
+          },
+          {
+            "name": "Noah Raveyre",
+            "pos": "GK",
+            "age": 21,
+            "nat": "FRA",
+            "ovr": 65,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Óscar Torrellas Durán",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Toni Tamarit",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "SPA",
+            "ovr": 64,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "André Paulo",
+            "pos": "GK",
+            "age": 29,
+            "nat": "POR",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Ikker Julian",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "BEL",
+            "ovr": 64,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Sabit Abdulai",
+            "pos": "MID",
+            "age": 27,
+            "nat": "GHA",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCD"
+          },
+          {
+            "name": "Bastien Meupiyou",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "FRA",
+            "ovr": 63,
+            "pot": 74,
+            "role": "DFC"
+          }
+        ]
+      },
+      {
+        "id": "por-braga",
+        "name": "Braga",
+        "shortName": "SCB",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+        "colors": [
+          "#DE1F26",
+          "#2B6A36"
+        ],
+        "stadium": "Estadio Braga",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Pau Víctor",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "João Moutinho",
+            "pos": "MID",
+            "age": 40,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Bernardo",
+            "pos": "GK",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Víctor Gómez",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SPA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Ricardo Horta",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Gustaf Lagerbielke",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SWE",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Vítor Carvalho",
+            "pos": "MID",
+            "age": 29,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Gorby",
+            "pos": "MID",
+            "age": 24,
+            "nat": "FRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCO"
+          },
+          {
+            "name": "Mario Dorgeles",
+            "pos": "MID",
+            "age": 22,
+            "nat": "IVO",
+            "ovr": 69,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Adrian Leon Barisic",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "BOS",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Adrian Bajrami",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SWI",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Jovan Milosevic",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "SER",
+            "ovr": 69,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Bright Arrey-Mbi",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "GER",
+            "ovr": 69,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Gabri Martínez",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "SPA",
+            "ovr": 68,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Diogo Travassos",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 74,
+            "role": "LI"
+          },
+          {
+            "name": "Demir Ege Tiknaz",
+            "pos": "MID",
+            "age": 22,
+            "nat": "TÜR",
+            "ovr": 68,
+            "pot": 72,
+            "role": "MI"
+          },
+          {
+            "name": "Diego Rodrigues",
+            "pos": "MID",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 71,
+            "role": "MD"
+          },
+          {
+            "name": "Denis Huseinbasic",
+            "pos": "MID",
+            "age": 25,
+            "nat": "BOS",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Fran Navarro",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "SPA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "EI"
+          },
+          {
+            "name": "Gabriel Silva",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "ED"
+          },
+          {
+            "name": "Sergio Barcia",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "SPA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Jonas Wind",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "DEN",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DC"
+          },
+          {
+            "name": "Flinto Augusto Patrão Da Costa",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 66,
+            "role": "EI"
+          },
+          {
+            "name": "Tiago Sá",
+            "pos": "GK",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 66,
+            "role": "POR"
+          },
+          {
+            "name": "Sikou Niakate",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "MAL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Diogo Antunes Lobo",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "João Carvalho",
+            "pos": "GK",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 65,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Rúben Furtado",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 65,
+            "pot": 69,
+            "role": "ED"
+          }
+        ]
+      },
+      {
+        "id": "por-fc-famalicao",
+        "name": "FC Famalicao",
+        "shortName": "FCF",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
+        "colors": [
+          "#FFFFFF",
+          "#183760"
+        ],
+        "stadium": "Estadio FC Famalicao",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Georgios Koutsias",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "GRE",
+            "ovr": 73,
+            "pot": 75,
+            "role": "DC"
+          },
+          {
+            "name": "Sorriso",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Gil Dias",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Víctor Rofino",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "GUI",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Lazar Carevic",
+            "pos": "GK",
+            "age": 27,
+            "nat": "MON",
+            "ovr": 71,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Mathias De Amorim",
+            "pos": "MID",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "Finn van Breemen",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "NET",
+            "ovr": 71,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Tom van de Looi",
+            "pos": "MID",
+            "age": 27,
+            "nat": "NET",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Rodrigo Pinheiro",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "Pedro Bondo",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "ANG",
+            "ovr": 70,
+            "pot": 74,
+            "role": "LD"
+          },
+          {
+            "name": "Óscar Aranda",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SPA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Roméo Beney",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "SWI",
+            "ovr": 69,
+            "pot": 74,
+            "role": "EI"
+          },
+          {
+            "name": "Marcos Peña",
+            "pos": "MID",
+            "age": 21,
+            "nat": "SPA",
+            "ovr": 69,
+            "pot": 72,
+            "role": "MCO"
+          },
+          {
+            "name": "Leny Meyer",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "SWI",
+            "ovr": 69,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Pedro Santos",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 74,
+            "role": "ED"
+          },
+          {
+            "name": "Léo Realpe",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "ECU",
+            "ovr": 68,
+            "pot": 68,
+            "role": "LI"
+          },
+          {
+            "name": "Tamás Szücs",
+            "pos": "MID",
+            "age": 21,
+            "nat": "HUN",
+            "ovr": 67,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Paulo Moreira",
+            "pos": "MID",
+            "age": 26,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MI"
+          },
+          {
+            "name": "Gustavo Garcia",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Patricio Salas",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "MEX",
+            "ovr": 67,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Umar Abubakar",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "NIG",
+            "ovr": 66,
+            "pot": 76,
+            "role": "EI"
+          },
+          {
+            "name": "Ivan Zlobin",
+            "pos": "GK",
+            "age": 29,
+            "nat": "RUS",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          },
+          {
+            "name": "Gabriel Cabral",
+            "pos": "GK",
+            "age": 23,
+            "nat": "BRA",
+            "ovr": 65,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Vojin Serafimovic",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "SER",
+            "ovr": 65,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Juvenal Augusto Gomes Correia",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DFC"
+          },
+          {
+            "name": "Mathis Jangeal",
+            "pos": "MID",
+            "age": 18,
+            "nat": "FRA",
+            "ovr": 63,
+            "pot": 71,
+            "role": "MD"
+          },
+          {
+            "name": "Matheus Mattara",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "BRA",
+            "ovr": 61,
+            "pot": 71,
+            "role": "DFC"
+          }
+        ]
+      },
+      {
+        "id": "por-vitoria-de-guimaraes",
+        "name": "Vitória de Guimaraes",
+        "shortName": "VSC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
+        "colors": [
+          "#FFFFFF",
+          "#000000"
+        ],
+        "stadium": "Estadio Vitória de Guimaraes",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Gonçalo Nogueira",
+            "pos": "MID",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "João Mendes",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "POR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Samu",
+            "pos": "MID",
+            "age": 30,
+            "nat": "POR",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Gustavo da Silva",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Oliwier Zych",
+            "pos": "GK",
+            "age": 22,
+            "nat": "POL",
+            "ovr": 71,
+            "pot": 75,
+            "role": "POR"
+          },
+          {
+            "name": "Thiago Balieiro",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "BRA",
+            "ovr": 71,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Beni Mukendi",
+            "pos": "MID",
+            "age": 24,
+            "nat": "ANG",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCO"
+          },
+          {
+            "name": "Lohann Doucet",
+            "pos": "MID",
+            "age": 24,
+            "nat": "FRA",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Tony Strata",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "ROM",
+            "ovr": 70,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Oumar Camara",
+            "pos": "FWD",
+            "age": 19,
+            "nat": "FRA",
+            "ovr": 70,
+            "pot": 76,
+            "role": "EI"
+          },
+          {
+            "name": "Alioune Ndoye",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SEN",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Toni Borevkovic",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "CRO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Óscar Rivas",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SPA",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Miguel Maga",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Telmo Arcanjo",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "CAP",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DC"
+          },
+          {
+            "name": "Patrick Ouotro",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "IVO",
+            "ovr": 69,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Arnel Jakupovic",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "AUS",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Lucas Furtado",
+            "pos": "GK",
+            "age": 21,
+            "nat": "BRA",
+            "ovr": 68,
+            "pot": 72,
+            "role": "POR"
+          },
+          {
+            "name": "Miguel Nogueira",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Ahmed Sidibé",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "FRA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Alan",
+            "pos": "MID",
+            "age": 26,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MI"
+          },
+          {
+            "name": "Matija Mitrovic",
+            "pos": "MID",
+            "age": 21,
+            "nat": "SER",
+            "ovr": 67,
+            "pot": 71,
+            "role": "MD"
+          },
+          {
+            "name": "Victor Andersson",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "SWE",
+            "ovr": 67,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Macedo",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Francisco Dias",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Tomás Ferreira Rodrigues",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DFC"
+          },
+          {
+            "name": "Yeimar Mosquera",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Juan Castillo",
+            "pos": "GK",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 70,
+            "role": "POR"
+          }
+        ]
+      }
+    ]
+  },
+  "tier2": {
+    "id": "por-t2",
+    "name": "Liga Portugal 2",
+    "tier": 2,
+    "promotionDirect": 1,
+    "promotionPlayoff": 4,
+    "clubs": [
+      {
+        "id": "por-tondela",
+        "name": "CD Tondela",
+        "shortName": "TON",
+        "colors": [
+          "#F4C300",
+          "#006633"
+        ],
+        "stadium": "João Cardoso",
+        "budget": 6,
+        "prestige": 67,
+        "baseOvr": 67,
+        "players": [
+          {
+            "name": "Bernardo Fontes",
+            "pos": "GK",
+            "age": 22,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 74,
+            "role": "POR"
+          },
+          {
+            "name": "Ricardo Alves",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Hélder Tavares",
+            "pos": "MID",
+            "age": 35,
+            "nat": "CPV",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Roberto",
+            "pos": "FWD",
+            "age": 36,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "por-penafiel",
+        "name": "FC Penafiel",
+        "shortName": "PEN",
+        "colors": [
+          "#D91E2A",
+          "#1A1A1A"
+        ],
+        "stadium": "Municipal 25 de Abril",
+        "budget": 5.5,
+        "prestige": 66,
+        "baseOvr": 67,
+        "players": [
+          {
+            "name": "Manuel Baldé",
+            "pos": "GK",
+            "age": 22,
+            "nat": "GNB",
+            "ovr": 67,
+            "pot": 74,
+            "role": "POR"
+          },
+          {
+            "name": "João Miguel",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Diogo Batista",
+            "pos": "MID",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Gabriel Barbosa",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "BRA",
+            "ovr": 68,
+            "pot": 72,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "por-vizela",
+        "name": "FC Vizela",
+        "shortName": "VIZ",
+        "colors": [
+          "#0047AB",
+          "#FFFFFF"
+        ],
+        "stadium": "Estádio do FC Vizela",
+        "budget": 6.5,
+        "prestige": 67,
+        "baseOvr": 68,
+        "players": [
+          {
+            "name": "Rúben Rulli",
+            "pos": "GK",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 73,
+            "role": "POR"
+          },
+          {
+            "name": "Jota Gonçalves",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Diogo Nascimento",
+            "pos": "MID",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 69,
+            "pot": 77,
+            "role": "MCD"
+          },
+          {
+            "name": "Heinz Mörschel",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "DOM",
+            "ovr": 69,
+            "pot": 72,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "por-chaves",
+        "name": "GD Chaves",
+        "shortName": "GDC",
+        "colors": [
+          "#D91E2A",
+          "#00338D"
+        ],
+        "stadium": "Municipal Eng. Manuel Branco Teixeira",
+        "budget": 6,
+        "prestige": 67,
+        "baseOvr": 67,
+        "players": [
+          {
+            "name": "Rodrigo Moura",
+            "pos": "GK",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 73,
+            "role": "POR"
+          },
+          {
+            "name": "Vasco Fernandes",
+            "pos": "DEF",
+            "age": 38,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Pedro Pinho",
+            "pos": "MID",
+            "age": 24,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Platiny",
+            "pos": "FWD",
+            "age": 34,
+            "nat": "BRA",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "por-maritimo",
+        "name": "CS Marítimo",
+        "shortName": "MAR",
+        "colors": [
+          "#006633",
+          "#D91E2A"
+        ],
+        "stadium": "Estádio do Marítimo",
+        "budget": 6.5,
+        "prestige": 68,
+        "baseOvr": 67,
+        "players": [
+          {
+            "name": "Samú Silva",
+            "pos": "GK",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 73,
+            "role": "POR"
+          },
+          {
+            "name": "Romain Correia",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Ibrahima Guirassy",
+            "pos": "MID",
+            "age": 26,
+            "nat": "FRA",
+            "ovr": 67,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Alexandre Guedes",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "por-pacos",
+        "name": "Paços de Ferreira",
+        "shortName": "PDF",
+        "colors": [
+          "#F4C300",
+          "#006633"
+        ],
+        "stadium": "Capital do Móvel",
+        "budget": 5.5,
+        "prestige": 67,
+        "baseOvr": 66,
+        "players": [
+          {
+            "name": "Marafona",
+            "pos": "GK",
+            "age": 37,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Ícaro",
+            "pos": "DEF",
+            "age": 35,
+            "nat": "BRA",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Marcos Paulo",
+            "pos": "MID",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Rui Fonte",
+            "pos": "FWD",
+            "age": 34,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "por-academico",
+        "name": "Académico de Viseu",
+        "shortName": "ACV",
+        "colors": [
+          "#1A1A1A",
+          "#FFFFFF"
+        ],
+        "stadium": "Estádio do Fontelo",
+        "budget": 5.5,
+        "prestige": 66,
+        "baseOvr": 67,
+        "players": [
+          {
+            "name": "Domen Gril",
+            "pos": "GK",
+            "age": 23,
+            "nat": "SVN",
+            "ovr": 67,
+            "pot": 74,
+            "role": "POR"
+          },
+          {
+            "name": "Henrique Gomes",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "POR",
+            "ovr": 67,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Samba Koné",
+            "pos": "MID",
+            "age": 22,
+            "nat": "MLI",
+            "ovr": 68,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "André Clóvis",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 71,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "por-alverca",
+        "name": "FC Alverca",
+        "shortName": "ALV",
+        "colors": [
+          "#0047AB",
+          "#D91E2A"
+        ],
+        "stadium": "Complexo Desportivo de Alverca",
+        "budget": 5,
+        "prestige": 65,
+        "baseOvr": 66,
+        "players": [
+          {
+            "name": "João Bravim",
+            "pos": "GK",
+            "age": 26,
+            "nat": "BRA",
+            "ovr": 66,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Sandro Lima",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "POR",
+            "ovr": 66,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Ageu",
+            "pos": "MID",
+            "age": 22,
+            "nat": "BRA",
+            "ovr": 67,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "Anthony Carter",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "AUS",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DC"
+          }
+        ]
+      }
+    ]
+  }
+}

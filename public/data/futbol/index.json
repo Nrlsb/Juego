@@ -1,0 +1,267 @@
+{
+  "version": 3,
+  "source": "espn-2026-27-clean",
+  "updatedAt": "2026-12-08",
+  "countries": [
+    {
+      "code": "arg",
+      "name": "Argentina",
+      "continent": "america",
+      "flag": "🇦🇷",
+      "tier1": {
+        "id": "arg-t1",
+        "name": "Liga Profesional",
+        "clubCount": 30,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "arg-t2",
+        "name": "Primera Nacional",
+        "clubCount": 36,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "bra",
+      "name": "Brasil",
+      "continent": "america",
+      "flag": "🇧🇷",
+      "tier1": {
+        "id": "bra-t1",
+        "name": "Brasileirão Série A",
+        "clubCount": 20,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "bra-t2",
+        "name": "Brasileirão Série B",
+        "clubCount": 20,
+        "promotionDirect": 2,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "mex",
+      "name": "México",
+      "continent": "america",
+      "flag": "🇲🇽",
+      "tier1": {
+        "id": "mex-t1",
+        "name": "Liga MX",
+        "clubCount": 18,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "mex-t2",
+        "name": "Liga de Expansión MX",
+        "clubCount": 16,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "col",
+      "name": "Colombia",
+      "continent": "america",
+      "flag": "🇨🇴",
+      "tier1": {
+        "id": "col-t1",
+        "name": "Liga BetPlay",
+        "clubCount": 20,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "col-t2",
+        "name": "Torneo BetPlay",
+        "clubCount": 6,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "chi",
+      "name": "Chile",
+      "continent": "america",
+      "flag": "🇨🇱",
+      "tier1": {
+        "id": "chi-t1",
+        "name": "Campeonato Nacional",
+        "clubCount": 16,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "chi-t2",
+        "name": "Primera B Chile",
+        "clubCount": 8,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "usa",
+      "name": "EE. UU. / Canadá",
+      "continent": "america",
+      "flag": "🇺🇸",
+      "tier1": {
+        "id": "usa-t1",
+        "name": "MLS",
+        "clubCount": 32,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "usa-t2",
+        "name": "USL Championship",
+        "clubCount": 25,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "eng",
+      "name": "Inglaterra",
+      "continent": "europe",
+      "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "tier1": {
+        "id": "eng-t1",
+        "name": "Premier League",
+        "clubCount": 20,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "eng-t2",
+        "name": "EFL Championship",
+        "clubCount": 24,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "esp",
+      "name": "España",
+      "continent": "europe",
+      "flag": "🇪🇸",
+      "tier1": {
+        "id": "esp-t1",
+        "name": "LaLiga EA Sports",
+        "clubCount": 20,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "esp-t2",
+        "name": "LaLiga Hypermotion",
+        "clubCount": 22,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "ita",
+      "name": "Italia",
+      "continent": "europe",
+      "flag": "🇮🇹",
+      "tier1": {
+        "id": "ita-t1",
+        "name": "Serie A",
+        "clubCount": 20,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "ita-t2",
+        "name": "Serie B",
+        "clubCount": 20,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "ger",
+      "name": "Alemania",
+      "continent": "europe",
+      "flag": "🇩🇪",
+      "tier1": {
+        "id": "ger-t1",
+        "name": "Bundesliga",
+        "clubCount": 18,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "ger-t2",
+        "name": "2. Bundesliga",
+        "clubCount": 18,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "fra",
+      "name": "Francia",
+      "continent": "europe",
+      "flag": "🇫🇷",
+      "tier1": {
+        "id": "fra-t1",
+        "name": "Ligue 1",
+        "clubCount": 18,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "fra-t2",
+        "name": "Ligue 2",
+        "clubCount": 18,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "ned",
+      "name": "Países Bajos",
+      "continent": "europe",
+      "flag": "🇳🇱",
+      "tier1": {
+        "id": "ned-t1",
+        "name": "Eredivisie",
+        "clubCount": 18,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "ned-t2",
+        "name": "Eerste Divisie",
+        "clubCount": 20,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    },
+    {
+      "code": "sco",
+      "name": "Escocia",
+      "continent": "europe",
+      "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+      "tier1": {
+        "id": "sco-t1",
+        "name": "Scottish Premiership",
+        "clubCount": 12,
+        "relegationDirect": 2,
+        "continentalSpots": 4
+      },
+      "tier2": {
+        "id": "sco-t2",
+        "name": "Scottish Championship",
+        "clubCount": 10,
+        "promotionDirect": 1,
+        "promotionPlayoff": 4
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/rooms.js": {
+      "includeFiles": "public/data/futbol/countries/*.json"
+    }
+  }
+}

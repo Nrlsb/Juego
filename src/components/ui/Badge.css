@@ -1,0 +1,47 @@
+.ui-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-ink);
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+
+.ui-badge--default {
+  background-color: var(--bg-subtle);
+  color: var(--ink-primary);
+}
+
+.ui-badge--gold {
+  background-color: var(--accent-gold-soft);
+  border-color: #9A6A08;
+  color: #6B4702;
+}
+
+.ui-badge--success {
+  background-color: var(--state-success-soft);
+  border-color: var(--state-success);
+  color: #164734;
+}
+
+.ui-badge--warn {
+  background-color: var(--state-warn-soft);
+  border-color: var(--state-warn);
+  color: #6E4003;
+}
+
+.ui-badge--danger {
+  background-color: var(--state-danger-soft);
+  border-color: var(--state-danger);
+  color: #841D14;
+}
+
+.ui-badge--felt {
+  background-color: var(--bg-felt);
+  border-color: var(--bg-felt-deep);
+  color: var(--ink-on-dark);
+}

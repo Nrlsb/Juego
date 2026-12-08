@@ -1,0 +1,108 @@
+.odt-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.odt-clubs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: var(--space-3);
+}
+
+.odt-club-pick {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border: 2px solid var(--border-ink);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  text-align: left;
+  box-shadow: var(--shadow-token-sm);
+}
+
+.odt-club-pick.is-mine {
+  background: var(--state-success-soft);
+}
+
+.odt-club-pick.is-taken {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.odt-club-pick__info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.odt-club-pick__info span {
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+}
+
+.odt-center-action {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-2);
+}
+
+.odt-ready-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-2);
+}
+
+.odt-ready-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.odt-featured-score {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.odt-featured-team {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+}
+
+.odt-featured-num {
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.odt-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.odt-result-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  font-size: 0.9rem;
+}
+
+.odt-result-row.is-human {
+  background: var(--accent-gold-soft);
+  border: 1.5px solid var(--border-ink);
+}
+
+.odt-result-row span:first-child {
+  text-align: right;
+}

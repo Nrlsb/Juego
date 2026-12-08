@@ -1,0 +1,51 @@
+.pass-screen {
+  max-width: 540px;
+  margin: var(--space-6) auto 0;
+}
+
+.pass-screen__card {
+  text-align: center;
+  padding: var(--space-8) var(--space-6);
+}
+
+.pass-screen__shield {
+  width: 68px;
+  height: 68px;
+  margin: 0 auto var(--space-4);
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-pill);
+  background-color: var(--accent-gold-soft);
+  border: 2px solid var(--border-ink);
+  box-shadow: var(--shadow-token-sm);
+  color: var(--ink-primary);
+}
+
+.pass-screen__meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-4);
+}
+
+.pass-screen__eyebrow {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-secondary);
+}
+
+.pass-screen__player {
+  margin-top: var(--space-2);
+  font-size: clamp(1.9rem, 5vw, 2.5rem);
+  color: var(--ink-primary);
+}
+
+.pass-screen__hint {
+  margin: var(--space-3) auto var(--space-6);
+  max-width: 38ch;
+  color: var(--ink-secondary);
+}

@@ -1,0 +1,5650 @@
+{
+  "code": "sco",
+  "name": "Escocia",
+  "continent": "europe",
+  "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
+  "tier1": {
+    "id": "sco-t1",
+    "name": "Scottish Premiership",
+    "tier": 1,
+    "relegationDirect": 2,
+    "continentalSpots": 4,
+    "clubs": [
+      {
+        "id": "sco-celtic",
+        "name": "Celtic",
+        "shortName": "CEL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+        "colors": [
+          "#009921",
+          "#F9E900"
+        ],
+        "stadium": "Celtic Park",
+        "budget": 42,
+        "prestige": 80,
+        "baseOvr": 76,
+        "players": [
+          {
+            "name": "Kieran Tierney",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 77,
+            "pot": 77,
+            "role": "DFC"
+          },
+          {
+            "name": "Liam Scales",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "REP",
+            "ovr": 77,
+            "pot": 77,
+            "role": "DFC"
+          },
+          {
+            "name": "Benjamin Nygren",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SWE",
+            "ovr": 77,
+            "pot": 77,
+            "role": "DC"
+          },
+          {
+            "name": "Colby Donovan",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 76,
+            "pot": 80,
+            "role": "LI"
+          },
+          {
+            "name": "Camilo Durán",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 76,
+            "pot": 76,
+            "role": "EI"
+          },
+          {
+            "name": "Yang Hyun-Jun",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SOU",
+            "ovr": 76,
+            "pot": 76,
+            "role": "ED"
+          },
+          {
+            "name": "Callum McGregor",
+            "pos": "MID",
+            "age": 33,
+            "nat": "SCO",
+            "ovr": 75,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "Cameron Carter-Vickers",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "USA",
+            "ovr": 75,
+            "pot": 75,
+            "role": "LD"
+          },
+          {
+            "name": "James Forrest",
+            "pos": "MID",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 75,
+            "pot": 75,
+            "role": "MC"
+          },
+          {
+            "name": "Mika Baur",
+            "pos": "MID",
+            "age": 22,
+            "nat": "GER",
+            "ovr": 74,
+            "pot": 77,
+            "role": "MCO"
+          },
+          {
+            "name": "Sam Johnstone",
+            "pos": "GK",
+            "age": 33,
+            "nat": "ENG",
+            "ovr": 74,
+            "pot": 74,
+            "role": "POR"
+          },
+          {
+            "name": "Viljami Sinisalo",
+            "pos": "GK",
+            "age": 25,
+            "nat": "FIN",
+            "ovr": 74,
+            "pot": 74,
+            "role": "POR"
+          },
+          {
+            "name": "Luke McCowan",
+            "pos": "MID",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Alex Oxlade-Chamberlain",
+            "pos": "MID",
+            "age": 33,
+            "nat": "ENG",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MI"
+          },
+          {
+            "name": "Haissem Hassan",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "EGY",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Auston Trusty",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "USA",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Jota",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Anthony Ralston",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Kasper Høgh",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "DEN",
+            "ovr": 72,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Dane Murray",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 72,
+            "pot": 78,
+            "role": "LD"
+          },
+          {
+            "name": "Callum Osmand",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "WAL",
+            "ovr": 72,
+            "pot": 78,
+            "role": "DC"
+          },
+          {
+            "name": "Sebastian Tounekti",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "TUN",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Oliver Sørensen",
+            "pos": "MID",
+            "age": 24,
+            "nat": "DEN",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MD"
+          },
+          {
+            "name": "Alistair Johnston",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "CAN",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Ross Doohan",
+            "pos": "GK",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Lucas Clearie",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "ED"
+          },
+          {
+            "name": "Jordan Lotomba",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "SWI",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Liam Kennedy",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCD"
+          }
+        ]
+      },
+      {
+        "id": "sco-rangers",
+        "name": "Rangers",
+        "shortName": "RAN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+        "colors": [
+          "#0046FF",
+          "#FFFFFF"
+        ],
+        "stadium": "Ibrox Stadium",
+        "budget": 38,
+        "prestige": 79,
+        "baseOvr": 75,
+        "players": [
+          {
+            "name": "Ryan Naderi",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "GER",
+            "ovr": 76,
+            "pot": 78,
+            "role": "DC"
+          },
+          {
+            "name": "Ivor Pandur",
+            "pos": "GK",
+            "age": 26,
+            "nat": "CRO",
+            "ovr": 75,
+            "pot": 75,
+            "role": "POR"
+          },
+          {
+            "name": "Dujon Sterling",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "ENG",
+            "ovr": 75,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Daniel Neil",
+            "pos": "MID",
+            "age": 24,
+            "nat": "ENG",
+            "ovr": 75,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "Djeidi Gassama",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "MAU",
+            "ovr": 75,
+            "pot": 78,
+            "role": "EI"
+          },
+          {
+            "name": "Kim Min-Su",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 75,
+            "pot": 79,
+            "role": "ED"
+          },
+          {
+            "name": "James Penrice",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 74,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Nicolas Raskin",
+            "pos": "MID",
+            "age": 25,
+            "nat": "BEL",
+            "ovr": 74,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "Kevin Kelsy",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "VEN",
+            "ovr": 74,
+            "pot": 78,
+            "role": "DC"
+          },
+          {
+            "name": "Badredine Bouanani",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "ALG",
+            "ovr": 74,
+            "pot": 77,
+            "role": "EI"
+          },
+          {
+            "name": "Emmanuel Fernandez",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "NIG",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Olwethu Makhanya",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "SOU",
+            "ovr": 73,
+            "pot": 77,
+            "role": "LD"
+          },
+          {
+            "name": "Findlay Curtis",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 72,
+            "pot": 79,
+            "role": "ED"
+          },
+          {
+            "name": "Tuur Rommens",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "BEL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Bojan Miovski",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "NOR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Lawrence Shankland",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Tochi Phil Chukwuani",
+            "pos": "MID",
+            "age": 23,
+            "nat": "DEN",
+            "ovr": 71,
+            "pot": 77,
+            "role": "MCO"
+          },
+          {
+            "name": "Cameron Devlin",
+            "pos": "MID",
+            "age": 28,
+            "nat": "AUS",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Ross McCrorie",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Ben Godfrey",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "ENG",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LD"
+          },
+          {
+            "name": "Daisuke Yokota",
+            "pos": "MID",
+            "age": 26,
+            "nat": "JAP",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Liam Kelly",
+            "pos": "GK",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Youssef Chermiti",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "POR",
+            "ovr": 68,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Kyle Glasgow",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "John Souttar",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Ross McCausland",
+            "pos": "MID",
+            "age": 23,
+            "nat": "NOR",
+            "ovr": 67,
+            "pot": 72,
+            "role": "MD"
+          },
+          {
+            "name": "Kosta Nedeljkovic",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "SER",
+            "ovr": 66,
+            "pot": 76,
+            "role": "DFC"
+          },
+          {
+            "name": "Vanja Dragojevic",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SER",
+            "ovr": 66,
+            "pot": 75,
+            "role": "MCD"
+          }
+        ]
+      },
+      {
+        "id": "sco-dundee",
+        "name": "Dundee",
+        "shortName": "DUN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+        "colors": [
+          "#000040",
+          "#FFFFFF"
+        ],
+        "stadium": "Estadio Dundee",
+        "budget": 12,
+        "prestige": 77,
+        "baseOvr": 73,
+        "players": [
+          {
+            "name": "Joe Westley",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "ENG",
+            "ovr": 74,
+            "pot": 76,
+            "role": "DC"
+          },
+          {
+            "name": "Drey Wright",
+            "pos": "MID",
+            "age": 31,
+            "nat": "ENG",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Joe Bevan",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 73,
+            "pot": 76,
+            "role": "MC"
+          },
+          {
+            "name": "Alan Forrest",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 73,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Charlie Reilly",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 73,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Owen Bevan",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "WAL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Bradley Fink",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "SWI",
+            "ovr": 72,
+            "pot": 75,
+            "role": "DC"
+          },
+          {
+            "name": "Owen Goodman",
+            "pos": "GK",
+            "age": 23,
+            "nat": "CAN",
+            "ovr": 71,
+            "pot": 74,
+            "role": "POR"
+          },
+          {
+            "name": "Ryan Astley",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "WAL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Ethan Hamilton",
+            "pos": "MID",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCO"
+          },
+          {
+            "name": "Imari Samuels",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 71,
+            "pot": 75,
+            "role": "LI"
+          },
+          {
+            "name": "Ashley Hay",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 71,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Ryan Finnigan",
+            "pos": "MID",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 71,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "Brad Halliday",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "ENG",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LD"
+          },
+          {
+            "name": "Bobby Wales",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Zan Besir",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SLO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MI"
+          },
+          {
+            "name": "Alfie Harrison",
+            "pos": "MID",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 69,
+            "pot": 73,
+            "role": "MD"
+          },
+          {
+            "name": "Callum Jones",
+            "pos": "MID",
+            "age": 25,
+            "nat": "WAL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Idris Odutayo",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Joe Wright",
+            "pos": "GK",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Finlay Robertson",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Simon Murray",
+            "pos": "FWD",
+            "age": 34,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Kieran O'Hara",
+            "pos": "GK",
+            "age": 30,
+            "nat": "REP",
+            "ovr": 67,
+            "pot": 67,
+            "role": "POR"
+          },
+          {
+            "name": "Rory Hughes",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Charley Oosenbrugh",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "LI"
+          },
+          {
+            "name": "Harrison Sharp",
+            "pos": "GK",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          },
+          {
+            "name": "Ryan Bland",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MC"
+          },
+          {
+            "name": "Matai Akinmboni",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "USA",
+            "ovr": 64,
+            "pot": 75,
+            "role": "LD"
+          }
+        ]
+      },
+      {
+        "id": "sco-kilmarnock",
+        "name": "Kilmarnock",
+        "shortName": "KIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+        "colors": [
+          "#0046FF",
+          "#BABBBF"
+        ],
+        "stadium": "Estadio Kilmarnock",
+        "budget": 12,
+        "prestige": 77,
+        "baseOvr": 73,
+        "players": [
+          {
+            "name": "Greg Kiltie",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 74,
+            "pot": 74,
+            "role": "DC"
+          },
+          {
+            "name": "Joe Hugill",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 74,
+            "pot": 76,
+            "role": "EI"
+          },
+          {
+            "name": "George Stanger",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "NEW",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Michael Schjonning-Larsen",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "EST",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Cathal McCarthy",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "REP",
+            "ovr": 73,
+            "pot": 77,
+            "role": "LI"
+          },
+          {
+            "name": "Aaron Tshibola",
+            "pos": "MID",
+            "age": 31,
+            "nat": "CON",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Tyreece John-Jules",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 72,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Erik Ring",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SWE",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Jamie Brandon",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LD"
+          },
+          {
+            "name": "Tom Lowery",
+            "pos": "MID",
+            "age": 28,
+            "nat": "WAL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCO"
+          },
+          {
+            "name": "Nico Mantl",
+            "pos": "GK",
+            "age": 26,
+            "nat": "GER",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Djenario Daniels",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SUR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Rory McKenzie",
+            "pos": "MID",
+            "age": 33,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Max Stryjek",
+            "pos": "GK",
+            "age": 30,
+            "nat": "POL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Robbie Deas",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Ieuan Owen",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "WAL",
+            "ovr": 69,
+            "pot": 74,
+            "role": "EI"
+          },
+          {
+            "name": "Calum Ferie",
+            "pos": "GK",
+            "age": 28,
+            "nat": "ENG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Jonathan Meier",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "GER",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Mark O'Hara",
+            "pos": "MID",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MI"
+          },
+          {
+            "name": "Nicky Clescenco",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "MOL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Mitchell Spence",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Johnly Levi Yfeko",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 66,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Roshaun Mathurin",
+            "pos": "MID",
+            "age": 22,
+            "nat": "ENG",
+            "ovr": 66,
+            "pot": 69,
+            "role": "MD"
+          },
+          {
+            "name": "Dave Richards",
+            "pos": "GK",
+            "age": 32,
+            "nat": "WAL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "POR"
+          },
+          {
+            "name": "Bailey Rice",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 76,
+            "role": "MCD"
+          },
+          {
+            "name": "Cole Coughlin",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MC"
+          },
+          {
+            "name": "Mj Kamara",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "ENG",
+            "ovr": 64,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Cole Burke",
+            "pos": "FWD",
+            "age": 18,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 71,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "sco-st-johnstone",
+        "name": "St Johnstone",
+        "shortName": "STJ",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+        "colors": [
+          "#0046FF",
+          "#9E0000"
+        ],
+        "stadium": "Estadio St Johnstone",
+        "budget": 12,
+        "prestige": 77,
+        "baseOvr": 73,
+        "players": [
+          {
+            "name": "Enes Alic",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 74,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Liam Smith",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "ENG",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Cheick Diabaté",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "ENG",
+            "ovr": 73,
+            "pot": 76,
+            "role": "LI"
+          },
+          {
+            "name": "Jason Holt",
+            "pos": "MID",
+            "age": 33,
+            "nat": "SCO",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Josh Fowler",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Kai Fotheringham",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 73,
+            "pot": 76,
+            "role": "EI"
+          },
+          {
+            "name": "Daniel Finlayson",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "NOR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "LD"
+          },
+          {
+            "name": "Josh Campbell",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Joel Cotterill",
+            "pos": "MID",
+            "age": 22,
+            "nat": "WAL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "MCO"
+          },
+          {
+            "name": "Toby Steward",
+            "pos": "GK",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 71,
+            "pot": 76,
+            "role": "POR"
+          },
+          {
+            "name": "Reece McAlear",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Taylor Steven",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Samuel Stanton",
+            "pos": "MID",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MI"
+          },
+          {
+            "name": "Zach Mitchell",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 71,
+            "pot": 76,
+            "role": "DFC"
+          },
+          {
+            "name": "James Gullan",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Ruari Paton",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Logan Chalmers",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MD"
+          },
+          {
+            "name": "Bozo Mikulic",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "CRO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "Danny Schmidt",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "GER",
+            "ovr": 69,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Matthew Todd",
+            "pos": "MID",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCD"
+          },
+          {
+            "name": "Matty Foulds",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "ENG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Macauley Tait",
+            "pos": "MID",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Ross Sinclair",
+            "pos": "GK",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 67,
+            "role": "POR"
+          },
+          {
+            "name": "Morgan Boyes",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "WAL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Arran Brookfield",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Unax Álvarez",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SPA",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DC"
+          },
+          {
+            "name": "Kyle Thomson",
+            "pos": "GK",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 72,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "sco-falkirk",
+        "name": "Falkirk",
+        "shortName": "FALK",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+        "colors": [
+          "#000099",
+          "#C60000"
+        ],
+        "stadium": "Estadio Falkirk",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Scott Bain",
+            "pos": "GK",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 72,
+            "pot": 72,
+            "role": "POR"
+          },
+          {
+            "name": "Ryan Strain",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "NOR",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Lewis Neilson",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 72,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Finley Barbrook",
+            "pos": "MID",
+            "age": 22,
+            "nat": "ENG",
+            "ovr": 72,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "Jacob Murrell",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "USA",
+            "ovr": 72,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Ben Parkinson",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 72,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Ethan Ross",
+            "pos": "GK",
+            "age": 29,
+            "nat": "ENG",
+            "ovr": 71,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Deniss Melniks",
+            "pos": "MID",
+            "age": 24,
+            "nat": "LAT",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Brad Spencer",
+            "pos": "MID",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCO"
+          },
+          {
+            "name": "CJ Fodrey",
+            "pos": "MID",
+            "age": 22,
+            "nat": "USA",
+            "ovr": 71,
+            "pot": 74,
+            "role": "MC"
+          },
+          {
+            "name": "Liam Henderson",
+            "pos": "MID",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Owen Eames",
+            "pos": "MID",
+            "age": 20,
+            "nat": "ENG",
+            "ovr": 70,
+            "pot": 76,
+            "role": "MD"
+          },
+          {
+            "name": "Ben Krauhaus",
+            "pos": "MID",
+            "age": 22,
+            "nat": "ENG",
+            "ovr": 70,
+            "pot": 74,
+            "role": "MCD"
+          },
+          {
+            "name": "Leon Mccann",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Jack Mcmillan",
+            "pos": "MID",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Ethan Laidlaw",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Craig Sibbald",
+            "pos": "MID",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Ross Maciver",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "EI"
+          },
+          {
+            "name": "Joe Gardner",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Connor Allan",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Keelan Adams",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "LD"
+          },
+          {
+            "name": "Scott Tanser",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "ENG",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Finn Yeats",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Paul Mcgovern",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DC"
+          },
+          {
+            "name": "Coll Donaldson",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "LI"
+          },
+          {
+            "name": "Aidan Nesbitt",
+            "pos": "MID",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "MCO"
+          },
+          {
+            "name": "Connor Mcleod",
+            "pos": "MID",
+            "age": 19,
+            "nat": "ENG",
+            "ovr": 65,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Nicky Hogarth",
+            "pos": "GK",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "sco-heart-of-midlothian",
+        "name": "Heart of Midlothian",
+        "shortName": "HOM",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+        "colors": [
+          "#8E003B",
+          "#EAD6B7"
+        ],
+        "stadium": "Estadio Heart of Midlothian",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Joshua McPake",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Cláudio Braga",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "POR",
+            "ovr": 73,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Jordi Altena",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "NET",
+            "ovr": 72,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Laurent Mendy",
+            "pos": "MID",
+            "age": 29,
+            "nat": "FRA",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Sabah Kerjota",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "ALB",
+            "ovr": 72,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Stuart Findlay",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Jamie McCart",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Calvin Miller",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Beau Reus",
+            "pos": "GK",
+            "age": 25,
+            "nat": "NET",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Severin Sabri Guendouz",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "FRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "James Wilson",
+            "pos": "FWD",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 76,
+            "role": "ED"
+          },
+          {
+            "name": "Pierre Landry Kabore",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "BUR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DC"
+          },
+          {
+            "name": "Oisin McEntee",
+            "pos": "MID",
+            "age": 25,
+            "nat": "REP",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Christian Borchgrevink",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "NOR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Blair Spittal",
+            "pos": "MID",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCO"
+          },
+          {
+            "name": "Ageu",
+            "pos": "MID",
+            "age": 24,
+            "nat": "BRA",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Tómas Magnússon",
+            "pos": "MID",
+            "age": 24,
+            "nat": "ICE",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MI"
+          },
+          {
+            "name": "Rogers Mato",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "UGA",
+            "ovr": 68,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Stephen Kingsley",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Jerome Williams",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "USA",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Zander Clark",
+            "pos": "GK",
+            "age": 34,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Malachi Walcott",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "ENG",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LI"
+          },
+          {
+            "name": "Harry Milne",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Yan Dhanda",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "ENG",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DC"
+          },
+          {
+            "name": "Amadou Ba-Sy",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "FRA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "EI"
+          },
+          {
+            "name": "Tom Renaud",
+            "pos": "MID",
+            "age": 26,
+            "nat": "FRA",
+            "ovr": 66,
+            "pot": 66,
+            "role": "MD"
+          },
+          {
+            "name": "Ryan Fulton",
+            "pos": "GK",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "POR"
+          },
+          {
+            "name": "Finlay Pollock",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 71,
+            "role": "MCD"
+          }
+        ]
+      },
+      {
+        "id": "sco-hibernian",
+        "name": "Hibernian",
+        "shortName": "HIBS",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+        "colors": [
+          "#009F00",
+          "#FFFFFF"
+        ],
+        "stadium": "Estadio Hibernian",
+        "budget": 9.3,
+        "prestige": 75,
+        "baseOvr": 71,
+        "players": [
+          {
+            "name": "Martin Boyle",
+            "pos": "FWD",
+            "age": 33,
+            "nat": "AUS",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Felix Passlack",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "GER",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Callum Wright",
+            "pos": "MID",
+            "age": 26,
+            "nat": "ENG",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Raphael Sallinger",
+            "pos": "GK",
+            "age": 31,
+            "nat": "AUS",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Josh Mulligan",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Marko Ivezic",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "SER",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Jason Kerr",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Jamie McGrath",
+            "pos": "MID",
+            "age": 30,
+            "nat": "REP",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCO"
+          },
+          {
+            "name": "Miguel Chaiwa",
+            "pos": "MID",
+            "age": 22,
+            "nat": "ZAM",
+            "ovr": 69,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Thibault Klidje",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "TOG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Owen Elding",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Adam Major",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 74,
+            "role": "DC"
+          },
+          {
+            "name": "Rabbi Matondo",
+            "pos": "MID",
+            "age": 26,
+            "nat": "WAL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MI"
+          },
+          {
+            "name": "K. Megwa",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Nicky Cadden",
+            "pos": "MID",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MD"
+          },
+          {
+            "name": "Jordan Obita",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "UGA",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Jacob Devaney",
+            "pos": "MID",
+            "age": 19,
+            "nat": "ENG",
+            "ovr": 67,
+            "pot": 75,
+            "role": "MCD"
+          },
+          {
+            "name": "Jack Iredale",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "AUS",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LI"
+          },
+          {
+            "name": "Ante Suto",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "AUS",
+            "ovr": 67,
+            "pot": 67,
+            "role": "EI"
+          },
+          {
+            "name": "Alex Williams",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "WAL",
+            "ovr": 67,
+            "pot": 73,
+            "role": "LD"
+          },
+          {
+            "name": "Joe Newell",
+            "pos": "MID",
+            "age": 33,
+            "nat": "ENG",
+            "ovr": 66,
+            "pot": 66,
+            "role": "MC"
+          },
+          {
+            "name": "Nathan Lowe",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 66,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Grant Hanley",
+            "pos": "DEF",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Azeem Abdulai",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Jackson Thomson",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MC"
+          },
+          {
+            "name": "Jordan Smith",
+            "pos": "GK",
+            "age": 32,
+            "nat": "ENG",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Freddie Owens",
+            "pos": "GK",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Rocky Bushiri",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "CON",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          }
+        ]
+      },
+      {
+        "id": "sco-aberdeen",
+        "name": "Aberdeen",
+        "shortName": "ABE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
+        "colors": [
+          "#C8142F",
+          "#F9E900"
+        ],
+        "stadium": "Estadio Aberdeen",
+        "budget": 8,
+        "prestige": 73,
+        "baseOvr": 69,
+        "players": [
+          {
+            "name": "Kevin Nisbet",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Ayoub Mouloua",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "MOR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Stuart Armstrong",
+            "pos": "MID",
+            "age": 34,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCD"
+          },
+          {
+            "name": "Marius Müller",
+            "pos": "GK",
+            "age": 33,
+            "nat": "GER",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Nesta Guinness-Walker",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Aremu Afeez",
+            "pos": "MID",
+            "age": 27,
+            "nat": "NIG",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Gavin Molloy",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Brad Lyons",
+            "pos": "MID",
+            "age": 29,
+            "nat": "NOR",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCO"
+          },
+          {
+            "name": "Jack Milne",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "Connor Ronan",
+            "pos": "MID",
+            "age": 28,
+            "nat": "REP",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Lewis Smith",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Christopher Cadden",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Findlay Marshall",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 73,
+            "role": "MI"
+          },
+          {
+            "name": "Hicham Mahou",
+            "pos": "MID",
+            "age": 27,
+            "nat": "FRA",
+            "ovr": 66,
+            "pot": 66,
+            "role": "MD"
+          },
+          {
+            "name": "Nicky Devlin",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Mitchy Ntelo",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "BEL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DC"
+          },
+          {
+            "name": "Alexander Briedl",
+            "pos": "MID",
+            "age": 24,
+            "nat": "AUS",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MCD"
+          },
+          {
+            "name": "Tony Yogane",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 65,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Mats Knoester",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "NET",
+            "ovr": 65,
+            "pot": 65,
+            "role": "LI"
+          },
+          {
+            "name": "Andrew Fasanya",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "ED"
+          },
+          {
+            "name": "Toyosi Olusanya",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "ENG",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DC"
+          },
+          {
+            "name": "Lewis Mayo",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "LD"
+          },
+          {
+            "name": "Daniel Happe",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "ENG",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DFC"
+          },
+          {
+            "name": "Ante Palaversa",
+            "pos": "MID",
+            "age": 26,
+            "nat": "CRO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Emmanuel Gyamfi",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "GER",
+            "ovr": 62,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Daniel Klein",
+            "pos": "GK",
+            "age": 25,
+            "nat": "GER",
+            "ovr": 61,
+            "pot": 61,
+            "role": "POR"
+          },
+          {
+            "name": "Kristers Tobers",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "LAT",
+            "ovr": 61,
+            "pot": 61,
+            "role": "DFC"
+          },
+          {
+            "name": "Cooper Masson",
+            "pos": "MID",
+            "age": 18,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 67,
+            "role": "MCD"
+          }
+        ]
+      },
+      {
+        "id": "sco-dundee-united",
+        "name": "Dundee United",
+        "shortName": "DUN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+        "colors": [
+          "#FF621A",
+          "#009F00"
+        ],
+        "stadium": "Estadio Dundee United",
+        "budget": 8,
+        "prestige": 73,
+        "baseOvr": 69,
+        "players": [
+          {
+            "name": "Dylan Tait",
+            "pos": "MID",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Lyall Cameron",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Jack Walton",
+            "pos": "GK",
+            "age": 28,
+            "nat": "ENG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Joshua Rawlins",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "AUS",
+            "ovr": 69,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Michael Forbes",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "NOR",
+            "ovr": 69,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Bert Esselink",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "NET",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Zachary Sapsford",
+            "pos": "MID",
+            "age": 24,
+            "nat": "AUS",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCO"
+          },
+          {
+            "name": "Jesse Randall",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "NEW",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Zidane Iqbal",
+            "pos": "MID",
+            "age": 23,
+            "nat": "IRA",
+            "ovr": 68,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Daniel Bennie",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "AUS",
+            "ovr": 67,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Kevin Ciubotaru",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "ROM",
+            "ovr": 67,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Panutche Camara",
+            "pos": "MID",
+            "age": 29,
+            "nat": "GUI",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MI"
+          },
+          {
+            "name": "Lachlan Rose",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "AUS",
+            "ovr": 67,
+            "pot": 67,
+            "role": "ED"
+          },
+          {
+            "name": "Mehdi Merghem",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "ALG",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DC"
+          },
+          {
+            "name": "Emmanuel Agyei",
+            "pos": "MID",
+            "age": 22,
+            "nat": "GHA",
+            "ovr": 66,
+            "pot": 72,
+            "role": "MD"
+          },
+          {
+            "name": "Idjessi Metoko",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "FRA",
+            "ovr": 65,
+            "pot": 65,
+            "role": "EI"
+          },
+          {
+            "name": "Will Ferry",
+            "pos": "MID",
+            "age": 26,
+            "nat": "ENG",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCD"
+          },
+          {
+            "name": "Neil Farrugia",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "ED"
+          },
+          {
+            "name": "Dario Naamo",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "IRA",
+            "ovr": 64,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Ross Graham",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "LI"
+          },
+          {
+            "name": "Cohen Leiper",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MC"
+          },
+          {
+            "name": "Scott Hamilton",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 66,
+            "role": "DC"
+          },
+          {
+            "name": "Abdoulaye Yoro",
+            "pos": "MID",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Iurie Iovu",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "MOL",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LD"
+          },
+          {
+            "name": "Jordan Amissah",
+            "pos": "GK",
+            "age": 25,
+            "nat": "GHA",
+            "ovr": 62,
+            "pot": 62,
+            "role": "POR"
+          },
+          {
+            "name": "Lorenzo Sassetti",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 61,
+            "role": "EI"
+          }
+        ]
+      },
+      {
+        "id": "sco-motherwell",
+        "name": "Motherwell",
+        "shortName": "MOT",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+        "colors": [
+          "#F7AA25",
+          "#535E64"
+        ],
+        "stadium": "Estadio Motherwell",
+        "budget": 8,
+        "prestige": 73,
+        "baseOvr": 69,
+        "players": [
+          {
+            "name": "Emmanuel Longelo",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Lukas Fadinger",
+            "pos": "MID",
+            "age": 26,
+            "nat": "AUS",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCD"
+          },
+          {
+            "name": "Ibrahim Sa'Id",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "NIG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DC"
+          },
+          {
+            "name": "Eythor Bjørgolfsson",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "NOR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Martin Moormann",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "AUS",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Joseph Hodge",
+            "pos": "MID",
+            "age": 24,
+            "nat": "REP",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Tom Sparrow",
+            "pos": "MID",
+            "age": 24,
+            "nat": "WAL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCO"
+          },
+          {
+            "name": "Tawanda Maswanhise",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "ZIM",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Regan Charles-Cook",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "GRE",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Alex Paulsen",
+            "pos": "GK",
+            "age": 24,
+            "nat": "NEW",
+            "ovr": 67,
+            "pot": 67,
+            "role": "POR"
+          },
+          {
+            "name": "Jake Girdwood-Reich",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "AUS",
+            "ovr": 67,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "Seb Palmer-Houlden",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "ENG",
+            "ovr": 67,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Willy Gabriel Vogt Veigantes",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "ED"
+          },
+          {
+            "name": "Jordan McGhee",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "LD"
+          },
+          {
+            "name": "Jardell Kanga",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SWE",
+            "ovr": 65,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Oscar Priestman",
+            "pos": "MID",
+            "age": 23,
+            "nat": "AUS",
+            "ovr": 65,
+            "pot": 69,
+            "role": "MI"
+          },
+          {
+            "name": "Jamie Knight-Lebel",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "CAN",
+            "ovr": 65,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Stephen O'Donnell",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "LI"
+          },
+          {
+            "name": "Callum Hendry",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DC"
+          },
+          {
+            "name": "Alexander Lowry",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 68,
+            "role": "MD"
+          },
+          {
+            "name": "Dylan Levitt",
+            "pos": "MID",
+            "age": 26,
+            "nat": "WAL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCD"
+          },
+          {
+            "name": "Paul McGinn",
+            "pos": "DEF",
+            "age": 36,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "LD"
+          },
+          {
+            "name": "Johnny Koutroumbis",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "AUS",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          },
+          {
+            "name": "Samuel Ngandu",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DFC"
+          },
+          {
+            "name": "Ewan Wilson",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 64,
+            "role": "DFC"
+          },
+          {
+            "name": "Matty Connolly",
+            "pos": "GK",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 65,
+            "role": "POR"
+          },
+          {
+            "name": "Dylan Williams",
+            "pos": "MID",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Mikey Booth",
+            "pos": "MID",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 69,
+            "role": "MCD"
+          }
+        ]
+      },
+      {
+        "id": "sco-st-mirren",
+        "name": "St Mirren",
+        "shortName": "STM",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+        "colors": [
+          "#000000",
+          "#10D5F8"
+        ],
+        "stadium": "Estadio St Mirren",
+        "budget": 8,
+        "prestige": 73,
+        "baseOvr": 69,
+        "players": [
+          {
+            "name": "Ryan Carr",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Killian Phillips",
+            "pos": "MID",
+            "age": 24,
+            "nat": "REP",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Fraser Taylor",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 69,
+            "pot": 72,
+            "role": "MCO"
+          },
+          {
+            "name": "Jacob Chapman",
+            "pos": "GK",
+            "age": 26,
+            "nat": "AUS",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Calvin Ramsay",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Paul Nsio",
+            "pos": "MID",
+            "age": 20,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Ismeal Kabia",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "NET",
+            "ovr": 68,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Eseosa Sule",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Henry Fieldson",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Luke Thomas",
+            "pos": "MID",
+            "age": 27,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MI"
+          },
+          {
+            "name": "Marcus Fraser",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 68,
+            "pot": 68,
+            "role": "LI"
+          },
+          {
+            "name": "Jake Young",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Declan John",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "WAL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Alexander Gogic",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "CYP",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Chris Mochrie",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 67,
+            "pot": 72,
+            "role": "MD"
+          },
+          {
+            "name": "Samuel Ramos",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SPA",
+            "ovr": 66,
+            "pot": 66,
+            "role": "MCD"
+          },
+          {
+            "name": "Nikolas Agrafiotis",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "NET",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DC"
+          },
+          {
+            "name": "Jayden Richardson",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "ENG",
+            "ovr": 66,
+            "pot": 66,
+            "role": "LI"
+          },
+          {
+            "name": "Liam Donnelly",
+            "pos": "MID",
+            "age": 30,
+            "nat": "NOR",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MC"
+          },
+          {
+            "name": "Luke Douglas",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "EI"
+          },
+          {
+            "name": "Louis Jackson",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Marcello De Barros",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          },
+          {
+            "name": "Keanu Baccus",
+            "pos": "MID",
+            "age": 28,
+            "nat": "AUS",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MCD"
+          },
+          {
+            "name": "Jonah Ayunga",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "KEN",
+            "ovr": 63,
+            "pot": 63,
+            "role": "ED"
+          },
+          {
+            "name": "Ryan Mullen",
+            "pos": "GK",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "POR"
+          },
+          {
+            "name": "Richard King",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "JAM",
+            "ovr": 61,
+            "pot": 61,
+            "role": "DFC"
+          },
+          {
+            "name": "Malik Dijksteel",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "NET",
+            "ovr": 61,
+            "pot": 61,
+            "role": "DC"
+          },
+          {
+            "name": "Carrick Mcevoy",
+            "pos": "MID",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 72,
+            "role": "MC"
+          }
+        ]
+      }
+    ]
+  },
+  "tier2": {
+    "id": "sco-t2",
+    "name": "Scottish Championship",
+    "tier": 2,
+    "promotionDirect": 1,
+    "promotionPlayoff": 4,
+    "clubs": [
+      {
+        "id": "sco-greenock-morton",
+        "name": "Greenock Morton",
+        "shortName": "MORT",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
+        "colors": [
+          "#000099",
+          "#C60000"
+        ],
+        "stadium": "Estadio Greenock Morton",
+        "budget": 3,
+        "prestige": 70,
+        "baseOvr": 66,
+        "players": [
+          {
+            "name": "Elyh Harrison",
+            "pos": "GK",
+            "age": 20,
+            "nat": "ENG",
+            "ovr": 66,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Grant Gillespie",
+            "pos": "MID",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "MCD"
+          },
+          {
+            "name": "Michael Garrity",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DC"
+          },
+          {
+            "name": "Cameron Ballantyne",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Iain Wilson",
+            "pos": "MID",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MC"
+          },
+          {
+            "name": "Jackson Longridge",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Dylan Borso",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "USA",
+            "ovr": 65,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Callum Sandilands",
+            "pos": "MID",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 69,
+            "role": "MCO"
+          },
+          {
+            "name": "Eamonn Brophy",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "ED"
+          },
+          {
+            "name": "Harry Cochrane",
+            "pos": "MID",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Calvin Okike",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "NIG",
+            "ovr": 64,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "Kerr Robertson",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Christopher Cupps",
+            "pos": "DEF",
+            "age": 18,
+            "nat": "USA",
+            "ovr": 64,
+            "pot": 70,
+            "role": "LD"
+          },
+          {
+            "name": "Phil Croker",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "ENG",
+            "ovr": 63,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Laiith Fairnie",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 63,
+            "pot": 66,
+            "role": "LI"
+          },
+          {
+            "name": "Dean Black",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LD"
+          },
+          {
+            "name": "Zach Robinson",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "ENG",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DC"
+          },
+          {
+            "name": "Grant Savoury",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "MD"
+          },
+          {
+            "name": "Joey O'Toole",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "MCD"
+          },
+          {
+            "name": "Calan Burgess",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "MC"
+          },
+          {
+            "name": "Brian Kinnear",
+            "pos": "GK",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "POR"
+          },
+          {
+            "name": "Aaron Greenock",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "MCD"
+          },
+          {
+            "name": "Haiden Lang",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "MC"
+          },
+          {
+            "name": "Sol Carroll",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "MCO"
+          },
+          {
+            "name": "Jayden Gorman",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "AUS",
+            "ovr": 59,
+            "pot": 64,
+            "role": "EI"
+          },
+          {
+            "name": "Mackenzie Carse",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Olivet Okunzuwa",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "MI"
+          },
+          {
+            "name": "Louie Murphy",
+            "pos": "DEF",
+            "age": 18,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 65,
+            "role": "DFC"
+          }
+        ]
+      },
+      {
+        "id": "sco-stenhousemuir",
+        "name": "Stenhousemuir",
+        "shortName": "STE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
+        "colors": [
+          "#8E003B",
+          "#C60000"
+        ],
+        "stadium": "Estadio Stenhousemuir",
+        "budget": 3,
+        "prestige": 69,
+        "baseOvr": 65,
+        "players": [
+          {
+            "name": "Scott Bright",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Andrew Shinnie",
+            "pos": "MID",
+            "age": 37,
+            "nat": "SCO",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MCD"
+          },
+          {
+            "name": "Darren Jamieson",
+            "pos": "GK",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Sam Youngs",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Finn Robson",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 68,
+            "role": "MCO"
+          },
+          {
+            "name": "Ewan O'Reilly",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Ross Meechan",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DFC"
+          },
+          {
+            "name": "Dale Carrick",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DC"
+          },
+          {
+            "name": "Michael Anderson",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MI"
+          },
+          {
+            "name": "Leyton Grant",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Callum Penman",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Kinlay Bilham",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          },
+          {
+            "name": "Lewis O'Donnell",
+            "pos": "MID",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 67,
+            "role": "MD"
+          },
+          {
+            "name": "Gus Stevenson",
+            "pos": "MID",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 69,
+            "role": "MCD"
+          },
+          {
+            "name": "Lewis Hodgkiss",
+            "pos": "MID",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Matthew Gillies",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Louis Lloyd",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "WAL",
+            "ovr": 62,
+            "pot": 68,
+            "role": "EI"
+          },
+          {
+            "name": "Greg Buchan",
+            "pos": "MID",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 61,
+            "role": "MCD"
+          },
+          {
+            "name": "Oscar Macintyre",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 66,
+            "role": "LD"
+          },
+          {
+            "name": "Nicky Jamieson",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "DFC"
+          },
+          {
+            "name": "Oliver Watson",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "MC"
+          },
+          {
+            "name": "Hamzad Kargbo",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "ENG",
+            "ovr": 58,
+            "pot": 58,
+            "role": "ED"
+          },
+          {
+            "name": "Shea Scally",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "MCO"
+          },
+          {
+            "name": "Miller Thomson",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 61,
+            "role": "DC"
+          },
+          {
+            "name": "Robbie Hemfrey",
+            "pos": "GK",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 57,
+            "role": "POR"
+          },
+          {
+            "name": "Matty Wallace",
+            "pos": "GK",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 62,
+            "role": "POR"
+          },
+          {
+            "name": "Rudi O'Donovan ",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 57,
+            "role": "MC"
+          }
+        ]
+      },
+      {
+        "id": "sco-arbroath",
+        "name": "Arbroath",
+        "shortName": "ARB",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
+        "colors": [
+          "#873041",
+          "#C60000"
+        ],
+        "stadium": "Estadio Arbroath",
+        "budget": 3,
+        "prestige": 68,
+        "baseOvr": 64,
+        "players": [
+          {
+            "name": "Aidan McAdams",
+            "pos": "GK",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Thomas O'Brien",
+            "pos": "DEF",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DFC"
+          },
+          {
+            "name": "Charlie Dewar",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "ENG",
+            "ovr": 64,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Michael McKenna",
+            "pos": "MID",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCD"
+          },
+          {
+            "name": "Gavin Reilly",
+            "pos": "FWD",
+            "age": 33,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DC"
+          },
+          {
+            "name": "Scott Stewart",
+            "pos": "MID",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Brody Paterson",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "LI"
+          },
+          {
+            "name": "Ryan Dow",
+            "pos": "MID",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MCO"
+          },
+          {
+            "name": "Ryan Flynn",
+            "pos": "MID",
+            "age": 38,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MC"
+          },
+          {
+            "name": "Dylan Reid",
+            "pos": "MID",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 66,
+            "role": "MI"
+          },
+          {
+            "name": "Jude Bonnar",
+            "pos": "MID",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 67,
+            "role": "MD"
+          },
+          {
+            "name": "Craig Watson",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LD"
+          },
+          {
+            "name": "Scott Constable",
+            "pos": "MID",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Sean Mackie",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DFC"
+          },
+          {
+            "name": "J. MacIntyre",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Andy Winter",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "EI"
+          },
+          {
+            "name": "Tom Beadling",
+            "pos": "MID",
+            "age": 30,
+            "nat": "AUS",
+            "ovr": 60,
+            "pot": 60,
+            "role": "MCD"
+          },
+          {
+            "name": "Scott McGill",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "MC"
+          },
+          {
+            "name": "Kyle Magennis",
+            "pos": "MID",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "MCO"
+          },
+          {
+            "name": "Stuart Morrison",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "LI"
+          },
+          {
+            "name": "Jordan Pettigrew",
+            "pos": "GK",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 56,
+            "role": "POR"
+          },
+          {
+            "name": "Rudi Molotnikov",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 54,
+            "pot": 65,
+            "role": "MC"
+          },
+          {
+            "name": "Cormac Daly",
+            "pos": "MID",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 54,
+            "pot": 63,
+            "role": "MI"
+          }
+        ]
+      },
+      {
+        "id": "sco-ayr-united",
+        "name": "Ayr United",
+        "shortName": "AYR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
+        "colors": [
+          "#000099",
+          "#C60000"
+        ],
+        "stadium": "Estadio Ayr United",
+        "budget": 3,
+        "prestige": 68,
+        "baseOvr": 64,
+        "players": [
+          {
+            "name": "Harry Stone",
+            "pos": "GK",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Dylan Watret",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Luke Mcbeth",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DFC"
+          },
+          {
+            "name": "Ross Taylor",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Reece Lyon",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Olly Whyte",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 68,
+            "role": "MCO"
+          },
+          {
+            "name": "Kevin Holt",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LI"
+          },
+          {
+            "name": "Scott McMann",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LD"
+          },
+          {
+            "name": "Ben Summers",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 67,
+            "role": "MC"
+          },
+          {
+            "name": "Leon Thomson King",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Owen Stirton",
+            "pos": "FWD",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Marco Rus",
+            "pos": "MID",
+            "age": 23,
+            "nat": "ROM",
+            "ovr": 61,
+            "pot": 64,
+            "role": "MI"
+          },
+          {
+            "name": "Ethan Walker",
+            "pos": "MID",
+            "age": 24,
+            "nat": "ENG",
+            "ovr": 61,
+            "pot": 61,
+            "role": "MD"
+          },
+          {
+            "name": "Mark McKenzie",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 61,
+            "role": "EI"
+          },
+          {
+            "name": "Kieran Shanks",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "ED"
+          },
+          {
+            "name": "Liam Dick",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "LI"
+          },
+          {
+            "name": "Nicholas Mcallister",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "LD"
+          },
+          {
+            "name": "Jamie Murphy",
+            "pos": "MID",
+            "age": 37,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "MCD"
+          },
+          {
+            "name": "Jamie Douglas",
+            "pos": "MID",
+            "age": 34,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "MC"
+          },
+          {
+            "name": "Liam Russell",
+            "pos": "GK",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 63,
+            "role": "POR"
+          },
+          {
+            "name": "Josh Landers",
+            "pos": "FWD",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 65,
+            "role": "DC"
+          },
+          {
+            "name": "Thomas Hatton",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 65,
+            "role": "MCD"
+          },
+          {
+            "name": "Jack Simpson",
+            "pos": "MID",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 56,
+            "role": "MC"
+          },
+          {
+            "name": "Matthew Warbrick",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "NEW",
+            "ovr": 56,
+            "pot": 56,
+            "role": "EI"
+          },
+          {
+            "name": "Joshua Carson",
+            "pos": "MID",
+            "age": 17,
+            "nat": "SCO",
+            "ovr": 54,
+            "pot": 62,
+            "role": "MCO"
+          }
+        ]
+      },
+      {
+        "id": "sco-livingston",
+        "name": "Livingston",
+        "shortName": "LIV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
+        "colors": [
+          "#FFD200",
+          "#000000"
+        ],
+        "stadium": "Estadio Livingston",
+        "budget": 3,
+        "prestige": 68,
+        "baseOvr": 64,
+        "players": [
+          {
+            "name": "Jordan Doherty",
+            "pos": "MID",
+            "age": 26,
+            "nat": "REP",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCD"
+          },
+          {
+            "name": "Robbie Muirhead",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DC"
+          },
+          {
+            "name": "Scott Pittman",
+            "pos": "FWD",
+            "age": 34,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "EI"
+          },
+          {
+            "name": "Brooklyn Kabongolo",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "FRA",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          },
+          {
+            "name": "Liam Polworth",
+            "pos": "MID",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MC"
+          },
+          {
+            "name": "Cristian Montano",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          },
+          {
+            "name": "Jérôme Prior",
+            "pos": "GK",
+            "age": 31,
+            "nat": "FRA",
+            "ovr": 62,
+            "pot": 62,
+            "role": "POR"
+          },
+          {
+            "name": "Ryan McGowan",
+            "pos": "DEF",
+            "age": 37,
+            "nat": "AUS",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LI"
+          },
+          {
+            "name": "Emmanuel Danso",
+            "pos": "MID",
+            "age": 26,
+            "nat": "GHA",
+            "ovr": 62,
+            "pot": 62,
+            "role": "MCO"
+          },
+          {
+            "name": "Bradly van Hoeven",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "NET",
+            "ovr": 62,
+            "pot": 62,
+            "role": "ED"
+          },
+          {
+            "name": "Tyrese Sinclair",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DC"
+          },
+          {
+            "name": "Bruce Anderson",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "EI"
+          },
+          {
+            "name": "Cameron Palmer",
+            "pos": "MID",
+            "age": 26,
+            "nat": "NOR",
+            "ovr": 60,
+            "pot": 60,
+            "role": "MC"
+          },
+          {
+            "name": "Jack Wilkie",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 66,
+            "role": "LD"
+          },
+          {
+            "name": "Stevie May",
+            "pos": "FWD",
+            "age": 34,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "ED"
+          },
+          {
+            "name": "Graham Carey",
+            "pos": "FWD",
+            "age": 37,
+            "nat": "REP",
+            "ovr": 59,
+            "pot": 59,
+            "role": "DC"
+          },
+          {
+            "name": "Cameron Macpherson",
+            "pos": "MID",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "MI"
+          },
+          {
+            "name": "Sam Nicholson",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "EI"
+          },
+          {
+            "name": "Aidan Denholm",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 62,
+            "role": "MD"
+          },
+          {
+            "name": "Besir Iseni",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "DFC"
+          },
+          {
+            "name": "Shane Blaney",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "LI"
+          },
+          {
+            "name": "Lewis Campbell",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "ED"
+          },
+          {
+            "name": "Adam Montgomery",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 57,
+            "role": "LD"
+          },
+          {
+            "name": "Cameron Kerr",
+            "pos": "MID",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 57,
+            "role": "MCD"
+          },
+          {
+            "name": "Babacar Fati",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "GUI",
+            "ovr": 56,
+            "pot": 56,
+            "role": "DFC"
+          },
+          {
+            "name": "Connor Mclennan",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 56,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "sco-queen-s-park",
+        "name": "Queen's Park",
+        "shortName": "QUE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
+        "colors": [
+          "#1A1A1A",
+          "#C60000"
+        ],
+        "stadium": "Estadio Queen's Park",
+        "budget": 3,
+        "prestige": 68,
+        "baseOvr": 64,
+        "players": [
+          {
+            "name": "Scott Martin",
+            "pos": "MID",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCD"
+          },
+          {
+            "name": "Michael Ruth",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DC"
+          },
+          {
+            "name": "Matthew Shiels",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DFC"
+          },
+          {
+            "name": "Jack Wills",
+            "pos": "GK",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Louis Longridge",
+            "pos": "MID",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Carlo Pignatiello",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          },
+          {
+            "name": "Ross Mclean",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MCO"
+          },
+          {
+            "name": "Aidan Connolly",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "EI"
+          },
+          {
+            "name": "Aiden Mccallion",
+            "pos": "MID",
+            "age": 18,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "David Mitchell",
+            "pos": "GK",
+            "age": 36,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "POR"
+          },
+          {
+            "name": "Euan Murray",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LI"
+          },
+          {
+            "name": "Ricki Lamie",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LD"
+          },
+          {
+            "name": "Lewis Stewart",
+            "pos": "FWD",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Zach Mauchin",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Callum Smith",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 61,
+            "role": "DC"
+          },
+          {
+            "name": "Magnus Mackenzie",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 65,
+            "role": "LI"
+          },
+          {
+            "name": "Nikolay Todorov",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "BUL",
+            "ovr": 60,
+            "pot": 60,
+            "role": "EI"
+          },
+          {
+            "name": "Jack Hamilton",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "ED"
+          },
+          {
+            "name": "Zebedee Lawson",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "ENG",
+            "ovr": 60,
+            "pot": 60,
+            "role": "DC"
+          },
+          {
+            "name": "Cole Goldie",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "MI"
+          },
+          {
+            "name": "Oliver Fisher",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 57,
+            "role": "LD"
+          },
+          {
+            "name": "Joseph Lafferty",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 57,
+            "role": "MD"
+          },
+          {
+            "name": "Daniel Edzii",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 57,
+            "role": "EI"
+          },
+          {
+            "name": "Ben Brannan",
+            "pos": "MID",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Kyle Rodger",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 56,
+            "role": "DFC"
+          },
+          {
+            "name": "Tyrece Mcdonnell",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 55,
+            "pot": 66,
+            "role": "MC"
+          },
+          {
+            "name": "Milosz Sliwinski",
+            "pos": "GK",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 54,
+            "pot": 63,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "sco-raith-rovers",
+        "name": "Raith Rovers",
+        "shortName": "RRFC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
+        "colors": [
+          "#000099",
+          "#C60000"
+        ],
+        "stadium": "Estadio Raith Rovers",
+        "budget": 3,
+        "prestige": 68,
+        "baseOvr": 64,
+        "players": [
+          {
+            "name": "Scott Tiffoney",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DC"
+          },
+          {
+            "name": "Scott Brown",
+            "pos": "MID",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCD"
+          },
+          {
+            "name": "John Robertson",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 64,
+            "pot": 64,
+            "role": "EI"
+          },
+          {
+            "name": "Joshua Rae",
+            "pos": "GK",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "POR"
+          },
+          {
+            "name": "Jack Baird",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          },
+          {
+            "name": "Jai Rowe",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          },
+          {
+            "name": "Kai Montagu",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MC"
+          },
+          {
+            "name": "George Oakley",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "ENG",
+            "ovr": 63,
+            "pot": 63,
+            "role": "ED"
+          },
+          {
+            "name": "Zak Delaney",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "LI"
+          },
+          {
+            "name": "Anton Dowds",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DC"
+          },
+          {
+            "name": "Kyle Turner",
+            "pos": "MID",
+            "age": 29,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MCO"
+          },
+          {
+            "name": "Paul Hanlon",
+            "pos": "DEF",
+            "age": 36,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LD"
+          },
+          {
+            "name": "Paul McMullan",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "EI"
+          },
+          {
+            "name": "Calum Adamson",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Ross Millen",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 61,
+            "role": "LI"
+          },
+          {
+            "name": "Charles Telfer",
+            "pos": "MID",
+            "age": 31,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 61,
+            "role": "MC"
+          },
+          {
+            "name": "Lewis Stevenson",
+            "pos": "DEF",
+            "age": 38,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "LD"
+          },
+          {
+            "name": "Aaron Lyall",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 66,
+            "role": "MI"
+          },
+          {
+            "name": "Dylan Easton",
+            "pos": "MID",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "MD"
+          },
+          {
+            "name": "Callum Fordyce",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "DFC"
+          },
+          {
+            "name": "Lewis Vaughan",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 56,
+            "role": "ED"
+          },
+          {
+            "name": "Luke Armstrong",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "ENG",
+            "ovr": 56,
+            "pot": 56,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "sco-dunfermline-athletic",
+        "name": "Dunfermline Athletic",
+        "shortName": "DFA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/265.png",
+        "colors": [
+          "#1A1A1A",
+          "#FFFF00"
+        ],
+        "stadium": "Estadio Dunfermline Athletic",
+        "budget": 3,
+        "prestige": 67,
+        "baseOvr": 63,
+        "players": [
+          {
+            "name": "Dylan Lobban",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Alfons Amade",
+            "pos": "MID",
+            "age": 27,
+            "nat": "MOZ",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MCD"
+          },
+          {
+            "name": "Allan Oyirwoth",
+            "pos": "MID",
+            "age": 19,
+            "nat": "UGA",
+            "ovr": 63,
+            "pot": 67,
+            "role": "MC"
+          },
+          {
+            "name": "Andrew Tod",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 67,
+            "role": "DC"
+          },
+          {
+            "name": "Adams Alade",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "NIG",
+            "ovr": 63,
+            "pot": 66,
+            "role": "EI"
+          },
+          {
+            "name": "Samuel Harding",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Keith Bray",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 67,
+            "role": "MCO"
+          },
+          {
+            "name": "Aston Oxborough",
+            "pos": "GK",
+            "age": 28,
+            "nat": "ENG",
+            "ovr": 61,
+            "pot": 61,
+            "role": "POR"
+          },
+          {
+            "name": "Robbie Fraser",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 65,
+            "role": "LI"
+          },
+          {
+            "name": "Nurudeen Abdulai",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "GHA",
+            "ovr": 61,
+            "pot": 65,
+            "role": "LD"
+          },
+          {
+            "name": "Rory Macleod",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 67,
+            "role": "ED"
+          },
+          {
+            "name": "Aaron Donnelly",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "NOR",
+            "ovr": 61,
+            "pot": 61,
+            "role": "DC"
+          },
+          {
+            "name": "Christopher Kane",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "EI"
+          },
+          {
+            "name": "Zak Rudden",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "ED"
+          },
+          {
+            "name": "Shea Kearney",
+            "pos": "MID",
+            "age": 22,
+            "nat": "NOR",
+            "ovr": 59,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Callum Morrison",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "DC"
+          },
+          {
+            "name": "Kyle Benedictus",
+            "pos": "DEF",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "DFC"
+          },
+          {
+            "name": "Josh Cooper",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 63,
+            "role": "MI"
+          },
+          {
+            "name": "Oliver Shaw",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "EI"
+          },
+          {
+            "name": "Charlie Gilmour",
+            "pos": "MID",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "MD"
+          },
+          {
+            "name": "Musa Dibaga",
+            "pos": "GK",
+            "age": 26,
+            "nat": "GAM",
+            "ovr": 57,
+            "pot": 57,
+            "role": "POR"
+          },
+          {
+            "name": "James Hardie",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 57,
+            "role": "ED"
+          },
+          {
+            "name": "Billy Terrell",
+            "pos": "GK",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 56,
+            "pot": 61,
+            "role": "POR"
+          },
+          {
+            "name": "Kian Corbally",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 55,
+            "pot": 59,
+            "role": "MCD"
+          },
+          {
+            "name": "Luke Robinson",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 55,
+            "pot": 55,
+            "role": "LI"
+          },
+          {
+            "name": "Olly Thomas",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "ENG",
+            "ovr": 55,
+            "pot": 61,
+            "role": "DC"
+          },
+          {
+            "name": "Danny Dobie",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 55,
+            "pot": 55,
+            "role": "LD"
+          },
+          {
+            "name": "John Tod",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 54,
+            "pot": 62,
+            "role": "DFC"
+          }
+        ]
+      },
+      {
+        "id": "sco-inverness-caledonian-thistle",
+        "name": "Inverness Caledonian Thistle",
+        "shortName": "ICT",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
+        "colors": [
+          "#000099",
+          "#1A1A1A"
+        ],
+        "stadium": "Estadio Inverness Caledonian Thistle",
+        "budget": 3,
+        "prestige": 67,
+        "baseOvr": 63,
+        "players": [
+          {
+            "name": "Paul Allan",
+            "pos": "MID",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MCD"
+          },
+          {
+            "name": "Liam Sole",
+            "pos": "MID",
+            "age": 26,
+            "nat": "ENG",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MC"
+          },
+          {
+            "name": "Ryan Duncan",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 66,
+            "role": "MCO"
+          },
+          {
+            "name": "Daniel Devine",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "NOR",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DFC"
+          },
+          {
+            "name": "Remi Savage",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DFC"
+          },
+          {
+            "name": "Alfie Stewart",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 67,
+            "role": "MC"
+          },
+          {
+            "name": "Calum Macleod",
+            "pos": "MID",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 67,
+            "role": "MI"
+          },
+          {
+            "name": "Layton Stewart",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "ENG",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DC"
+          },
+          {
+            "name": "Ross Munro",
+            "pos": "GK",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 61,
+            "role": "POR"
+          },
+          {
+            "name": "Graeme Shinnie",
+            "pos": "MID",
+            "age": 35,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 61,
+            "role": "MD"
+          },
+          {
+            "name": "Adam Mackinnon",
+            "pos": "MID",
+            "age": 23,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 66,
+            "role": "MCD"
+          },
+          {
+            "name": "Alfie Bavidge",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 67,
+            "role": "EI"
+          },
+          {
+            "name": "Kerr Smith",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 63,
+            "role": "LI"
+          },
+          {
+            "name": "Noa Boutin",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "FRA",
+            "ovr": 59,
+            "pot": 62,
+            "role": "LD"
+          },
+          {
+            "name": "Roddy Macgregor",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "MC"
+          },
+          {
+            "name": "Luis Longstaff",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "ENG",
+            "ovr": 58,
+            "pot": 58,
+            "role": "ED"
+          },
+          {
+            "name": "Daniel Mackay",
+            "pos": "MID",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "MCD"
+          },
+          {
+            "name": "Morgan Bates",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "DC"
+          },
+          {
+            "name": "David Wotherspoon",
+            "pos": "MID",
+            "age": 36,
+            "nat": "CAN",
+            "ovr": 58,
+            "pot": 58,
+            "role": "MC"
+          },
+          {
+            "name": "Ross Logan",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 57,
+            "pot": 57,
+            "role": "MCO"
+          },
+          {
+            "name": "Detlef Esapa Osong",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "ENG",
+            "ovr": 55,
+            "pot": 59,
+            "role": "EI"
+          },
+          {
+            "name": "Ben Corner",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "SCO",
+            "ovr": 54,
+            "pot": 66,
+            "role": "ED"
+          }
+        ]
+      },
+      {
+        "id": "sco-partick-thistle",
+        "name": "Partick Thistle",
+        "shortName": "PAR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
+        "colors": [
+          "#C60000",
+          "#1A1A1A"
+        ],
+        "stadium": "Estadio Partick Thistle",
+        "budget": 3,
+        "prestige": 67,
+        "baseOvr": 63,
+        "players": [
+          {
+            "name": "Patrick Reading",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DFC"
+          },
+          {
+            "name": "Ben Stanway",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 66,
+            "role": "MCD"
+          },
+          {
+            "name": "Ben Dempsey",
+            "pos": "MID",
+            "age": 27,
+            "nat": "ENG",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MC"
+          },
+          {
+            "name": "Robbie Crawford",
+            "pos": "MID",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MCO"
+          },
+          {
+            "name": "Cale Loughrey",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "CAN",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DFC"
+          },
+          {
+            "name": "Seb Drozd",
+            "pos": "MID",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 62,
+            "pot": 66,
+            "role": "MC"
+          },
+          {
+            "name": "Tony Watt",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DC"
+          },
+          {
+            "name": "Aidan Fitzpatrick",
+            "pos": "MID",
+            "age": 25,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "MI"
+          },
+          {
+            "name": "Lee Ashcroft",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LI"
+          },
+          {
+            "name": "Liam Macfarlane",
+            "pos": "GK",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 62,
+            "pot": 66,
+            "role": "POR"
+          },
+          {
+            "name": "Daniel O'Reilly",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "REP",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LD"
+          },
+          {
+            "name": "Ben Mcpherson",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 61,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Oisin Smyth",
+            "pos": "MID",
+            "age": 26,
+            "nat": "NOR",
+            "ovr": 61,
+            "pot": 61,
+            "role": "MD"
+          },
+          {
+            "name": "Euan Henderson",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "SCO",
+            "ovr": 60,
+            "pot": 60,
+            "role": "EI"
+          },
+          {
+            "name": "Gary Mackay-Steven",
+            "pos": "FWD",
+            "age": 36,
+            "nat": "SCO",
+            "ovr": 59,
+            "pot": 59,
+            "role": "ED"
+          },
+          {
+            "name": "Alex Samuel",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "WAL",
+            "ovr": 58,
+            "pot": 58,
+            "role": "DC"
+          },
+          {
+            "name": "Tsoanelo Letsosa",
+            "pos": "MID",
+            "age": 22,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 61,
+            "role": "MCD"
+          },
+          {
+            "name": "Lewis Budinauckas",
+            "pos": "GK",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "POR"
+          },
+          {
+            "name": "Ethan Ingram",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "ENG",
+            "ovr": 58,
+            "pot": 64,
+            "role": "LI"
+          },
+          {
+            "name": "Cammy Logan",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 58,
+            "pot": 58,
+            "role": "LD"
+          },
+          {
+            "name": "Steven Docherty",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 56,
+            "role": "MC"
+          },
+          {
+            "name": "Josh Miller",
+            "pos": "MID",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 56,
+            "role": "MCD"
+          },
+          {
+            "name": "Jake Mccormick",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "SCO",
+            "ovr": 56,
+            "pot": 56,
+            "role": "EI"
+          },
+          {
+            "name": "Connor Storey",
+            "pos": "GK",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 54,
+            "pot": 66,
+            "role": "POR"
+          },
+          {
+            "name": "Jamie Low",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "SCO",
+            "ovr": 54,
+            "pot": 62,
+            "role": "DFC"
+          }
+        ]
+      }
+    ]
+  }
+}

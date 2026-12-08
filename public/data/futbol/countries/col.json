@@ -1,0 +1,5555 @@
+{
+  "code": "col",
+  "name": "Colombia",
+  "continent": "america",
+  "flag": "🇨🇴",
+  "tier1": {
+    "id": "col-t1",
+    "name": "Liga BetPlay",
+    "tier": 1,
+    "relegationDirect": 2,
+    "continentalSpots": 4,
+    "clubs": [
+      {
+        "id": "col-alianza-fc",
+        "name": "Alianza FC",
+        "shortName": "AFC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9761.png",
+        "colors": [
+          "#000000",
+          "#FFFF00"
+        ],
+        "stadium": "Estadio Alianza FC",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Felipe Pardo",
+            "pos": "MID",
+            "age": 36,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Misael Martínez",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Juan Viveros",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Yilson Rosales",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Jhildrey Lasso",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "Wiston Fernández",
+            "pos": "MID",
+            "age": 28,
+            "nat": "URU",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Cristian Vergara",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Charly Villegas",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Eduardo Banguero",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Johan Wallens",
+            "pos": "GK",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Kevin Moreno",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Carlos Esparragoza",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCO"
+          },
+          {
+            "name": "Jair Castillo",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Josy Pérez",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MI"
+          },
+          {
+            "name": "Pedro Franco",
+            "pos": "DEF",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "Israel Alba",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LD"
+          },
+          {
+            "name": "Jesús Figueroa",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Fabián Cantillo",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MD"
+          },
+          {
+            "name": "Jesús Muñoz",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Ever Meza",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Yeiner Londoño",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Deiner Quiñónez",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Eduar Esteban",
+            "pos": "GK",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Leyner David Palacios Cordoba",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Juan Chaverra",
+            "pos": "GK",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Francesco Fiorelli",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "URU",
+            "ovr": 68,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Howenn Rada",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Brayan Stiven Viafara Aponza",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "col-america-de-cali",
+        "name": "América de Cali",
+        "shortName": "AME",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8109.png",
+        "colors": [
+          "#FF0000",
+          "#000000"
+        ],
+        "stadium": "Estadio América de Cali",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Dany Rosero",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Rafael Carrascal",
+            "pos": "MID",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Jorge Valencia",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "ECU",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Jhon Palacios",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Tomás Ángel",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Nicolás Hernández",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Marlon Torres",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "Cristian Tovar",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Omar Bertel",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Marcos Mina",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "Yeison Guzmán",
+            "pos": "MID",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Josen Escobar",
+            "pos": "MID",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "MCO"
+          },
+          {
+            "name": "Jhon Murillo",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "VEN",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Luis Quiñones",
+            "pos": "FWD",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Mateo Castillo Márquez",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 75,
+            "role": "LD"
+          },
+          {
+            "name": "Yani Quintero",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "José Cavadía",
+            "pos": "MID",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 74,
+            "role": "MI"
+          },
+          {
+            "name": "Adrián Ramos",
+            "pos": "FWD",
+            "age": 40,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Jan Lucumí",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 75,
+            "role": "DC"
+          },
+          {
+            "name": "Edson Tortolero",
+            "pos": "MID",
+            "age": 28,
+            "nat": "VEN",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MD"
+          },
+          {
+            "name": "Jean",
+            "pos": "GK",
+            "age": 31,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Yhorman Hurtado",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCD"
+          },
+          {
+            "name": "Brayan Correa",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Brayan Córdoba",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Juan Pablo Montoya",
+            "pos": "GK",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "POR"
+          },
+          {
+            "name": "Duván Starlin Mina Aponzá",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Frand Carabalí",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "EI"
+          },
+          {
+            "name": "Samuel Alejandro Granja Borrero",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "ED"
+          }
+        ]
+      },
+      {
+        "id": "col-atletico-nacional",
+        "name": "Atlético Nacional",
+        "shortName": "NAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5264.png",
+        "colors": [
+          "#06933C",
+          "#000000"
+        ],
+        "stadium": "Estadio Atlético Nacional",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Franco Armani",
+            "pos": "GK",
+            "age": 40,
+            "nat": "ARG",
+            "ovr": 78,
+            "pot": 78,
+            "role": "POR"
+          },
+          {
+            "name": "James Rodríguez",
+            "pos": "MID",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 78,
+            "pot": 78,
+            "role": "MCO"
+          },
+          {
+            "name": "Edwin Cardona",
+            "pos": "MID",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Elías Cabrera",
+            "pos": "MID",
+            "age": 23,
+            "nat": "ARG",
+            "ovr": 73,
+            "pot": 75,
+            "role": "MC"
+          },
+          {
+            "name": "Andrés Sarmiento",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Alfredo Morelos",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Juan Manuel Rengifo",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 75,
+            "role": "ED"
+          },
+          {
+            "name": "Andres Román",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "César Haydar",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Mateus Uribe",
+            "pos": "MID",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCO"
+          },
+          {
+            "name": "Marlos Moreno",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Nicolás Rodríguez",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Andrés Reyes",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "William Tesillo",
+            "pos": "DEF",
+            "age": 36,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LD"
+          },
+          {
+            "name": "Milton Casco",
+            "pos": "DEF",
+            "age": 38,
+            "nat": "ARG",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Neider Parra",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 75,
+            "role": "LI"
+          },
+          {
+            "name": "Samuel Velásquez",
+            "pos": "MID",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 75,
+            "role": "MC"
+          },
+          {
+            "name": "Cristian Arango",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Jorman Campuzano",
+            "pos": "MID",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Juan Zapata",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MD"
+          },
+          {
+            "name": "Xavi Rios",
+            "pos": "MID",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 76,
+            "role": "MCD"
+          },
+          {
+            "name": "Andrés Marín",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 76,
+            "role": "LD"
+          },
+          {
+            "name": "Emanuel Benitez",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "José Rafael Escorcia De La Cruz",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "EI"
+          },
+          {
+            "name": "Ian Poveda-Ocampo",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "ED"
+          },
+          {
+            "name": "Yaicar Perlaza",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Kevin Parra",
+            "pos": "MID",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Edwin Fernelis Echeverría Muñoz",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "col-boyaca-chico-fc",
+        "name": "Boyacá Chicó FC",
+        "shortName": "CHI",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5480.png",
+        "colors": [
+          "#0202DB",
+          "#000000"
+        ],
+        "stadium": "Estadio Boyacá Chicó FC",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Estiven Sarria",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Santiago Mera",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Arlen Banguero",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Jhonier Camilo Alomía Díaz",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Yesus Cabrera",
+            "pos": "MID",
+            "age": 36,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Sebastián Salazar",
+            "pos": "MID",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Delio Ramírez",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCO"
+          },
+          {
+            "name": "Anyelo Saldana",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "LI"
+          },
+          {
+            "name": "Daniel Polanco",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LD"
+          },
+          {
+            "name": "Juan Palma",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Jefferson Mena",
+            "pos": "DEF",
+            "age": 37,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Juan Díaz",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Cristian Mosquera",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MI"
+          },
+          {
+            "name": "Juan Quiceno",
+            "pos": "MID",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 75,
+            "role": "MD"
+          },
+          {
+            "name": "Alejandro Maya Giraldo",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "David Agudelo",
+            "pos": "GK",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Cristian Blanco",
+            "pos": "GK",
+            "age": 35,
+            "nat": "ARG",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Jacobo Pimentel",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Andres Aedo",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Oscar Caicedo",
+            "pos": "MID",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 76,
+            "role": "MCD"
+          },
+          {
+            "name": "Sebastián Viveros",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Felipe Cifuentes",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Jesús Cárdenas",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCD"
+          },
+          {
+            "name": "Yaliston Martínez",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Branndon Zapata",
+            "pos": "GK",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Faiber Arroyo",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Jeronimo Pimentel Betancourt",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCO"
+          },
+          {
+            "name": "Isaac Camargo",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "col-deportivo-cali",
+        "name": "Deportivo Cali",
+        "shortName": "DCI",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2672.png",
+        "colors": [
+          "#046D04",
+          "#000000"
+        ],
+        "stadium": "Estadio Deportivo Cali",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Avilés Hurtado",
+            "pos": "FWD",
+            "age": 39,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Eduard Bello",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "VEN",
+            "ovr": 73,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Steven Rodríguez",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Pedro Gallese",
+            "pos": "GK",
+            "age": 36,
+            "nat": "PER",
+            "ovr": 72,
+            "pot": 72,
+            "role": "POR"
+          },
+          {
+            "name": "Fabián Viáfara",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "José Caldera",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Nicolas Benedetti",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Juan Dinenno",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "ARG",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Johan Andrés Martínez",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Edwin Velasco",
+            "pos": "DEF",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Leyser Chaverra",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LD"
+          },
+          {
+            "name": "Fernando Álvarez",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Ronaldo Pájaro",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Daniel Giraldo",
+            "pos": "MID",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Emanuel Reynoso",
+            "pos": "MID",
+            "age": 31,
+            "nat": "ARG",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCO"
+          },
+          {
+            "name": "Alexis Castillo Manyoma",
+            "pos": "MID",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 75,
+            "role": "MC"
+          },
+          {
+            "name": "Carlos Bacca",
+            "pos": "FWD",
+            "age": 40,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Gustavo Cuéllar",
+            "pos": "MID",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Keimer Sandoval",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 73,
+            "role": "LD"
+          },
+          {
+            "name": "Juan José Tello",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Kazalan Suárez",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Alejandro Rodríguez",
+            "pos": "GK",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "José David Moya",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Miguel Correa",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MD"
+          },
+          {
+            "name": "Matías Botero Ramirez",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DC"
+          },
+          {
+            "name": "Juan José Gómez Miranda",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "LI"
+          },
+          {
+            "name": "Kevin Suárez",
+            "pos": "MID",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Santiago Martínez",
+            "pos": "MID",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 74,
+            "role": "MC"
+          }
+        ]
+      },
+      {
+        "id": "col-deportivo-pasto",
+        "name": "Deportivo Pasto",
+        "shortName": "PAS",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5485.png",
+        "colors": [
+          "#FC0100",
+          "#000000"
+        ],
+        "stadium": "Estadio Deportivo Pasto",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Jonathan Perlaza",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Hervin Goyes",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 76,
+            "role": "DC"
+          },
+          {
+            "name": "Patrick Preciado",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Ederson Cabezas",
+            "pos": "GK",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Eder Daniel Gómez De La Rosa",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Kevin Daniel Santacruz Andrade",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MC"
+          },
+          {
+            "name": "Tomás Blandón Vélez",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DC"
+          },
+          {
+            "name": "Juan Carlos David Revollo Sarmiento",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Juan Sebastian Arboleda Fajardo",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Jose David Solarte Giron",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "EI"
+          },
+          {
+            "name": "Edgar Garcia",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "ED"
+          },
+          {
+            "name": "Yinier Perea",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DC"
+          },
+          {
+            "name": "Michael Steven Mosquera Madrid",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "LI"
+          },
+          {
+            "name": "Ruben Dario Quiroz Garces",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          },
+          {
+            "name": "Heiler Moreno",
+            "pos": "DEF",
+            "age": 18,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 73,
+            "role": "LD"
+          },
+          {
+            "name": "Samuel Andres Portes Cardozo",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "EI"
+          },
+          {
+            "name": "Luis Enrique Medina Lucumi",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DFC"
+          },
+          {
+            "name": "Didier Chillambo Quiñónez",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "ED"
+          },
+          {
+            "name": "Juan David Quintero Pantoja",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCO"
+          },
+          {
+            "name": "Edwar Sebastían Duran",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "DC"
+          },
+          {
+            "name": "Cristian Valderrama",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Felipe Ordóñez",
+            "pos": "MID",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Juan Sebastian Rosero Legarda",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "EI"
+          },
+          {
+            "name": "Frank Martínez",
+            "pos": "MID",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 72,
+            "role": "MI"
+          },
+          {
+            "name": "Luis Marquínez",
+            "pos": "GK",
+            "age": 18,
+            "nat": "COL",
+            "ovr": 61,
+            "pot": 70,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "col-internacional-de-bogota",
+        "name": "Internacional de Bogotá",
+        "shortName": "BOG",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7445.png",
+        "colors": [
+          "#C5A065",
+          "#000000"
+        ],
+        "stadium": "Estadio Internacional de Bogotá",
+        "budget": 10.6,
+        "prestige": 76,
+        "baseOvr": 72,
+        "players": [
+          {
+            "name": "Larry Vásquez",
+            "pos": "MID",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 73,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Fabricio Sanguinetti",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "URU",
+            "ovr": 73,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Joan Castro",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Mateo Rodas",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Yulián Gómez",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "LI"
+          },
+          {
+            "name": "Johan Caballero",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Facundo Boné",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "URU",
+            "ovr": 72,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Carlos Vivas",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "VEN",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LD"
+          },
+          {
+            "name": "Agustín Irazoque",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "ARG",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Cristián Dájome",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Ronaldo Julio",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Dewar Victoria",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Miguel Pernía",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "VEN",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Wuilker Faríñez",
+            "pos": "GK",
+            "age": 28,
+            "nat": "VEN",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Ruben Manjarres",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCO"
+          },
+          {
+            "name": "Diego Duarte",
+            "pos": "MID",
+            "age": 20,
+            "nat": "LUX",
+            "ovr": 70,
+            "pot": 76,
+            "role": "MC"
+          },
+          {
+            "name": "Yeider García",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Miguel Amaya",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 74,
+            "role": "LD"
+          },
+          {
+            "name": "Sebastián David Girado Díaz",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DC"
+          },
+          {
+            "name": "Fabian Chaverra",
+            "pos": "MID",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 73,
+            "role": "MI"
+          },
+          {
+            "name": "Mateo Santamaria",
+            "pos": "MID",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 71,
+            "role": "MD"
+          },
+          {
+            "name": "Kevin Cataño",
+            "pos": "GK",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Arnol Brandon Agualimpia Perea",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Jhon Jaider Steven Palomeque Calvo",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MCD"
+          },
+          {
+            "name": "Esteban Valencia",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Emanuel Fernando Arboleda Hernández",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "EI"
+          },
+          {
+            "name": "Emilio Gutiérrez",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Simón Zapata",
+            "pos": "GK",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 61,
+            "pot": 72,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "col-aguilas-doradas",
+        "name": "Águilas Doradas",
+        "shortName": "AGD",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9762.png",
+        "colors": [
+          "#FFFF00",
+          "#000000"
+        ],
+        "stadium": "Estadio Águilas Doradas",
+        "budget": 9.3,
+        "prestige": 75,
+        "baseOvr": 71,
+        "players": [
+          {
+            "name": "Antony Vásquez",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Ricardo Márquez",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Jorge Soto",
+            "pos": "GK",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Andrés Ricaurte",
+            "pos": "MID",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Juan Camilo Roa",
+            "pos": "MID",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Iván Rojas",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCO"
+          },
+          {
+            "name": "Jhon Melendez",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Andres Mosquera",
+            "pos": "DEF",
+            "age": 36,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Dylan Lozano",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "John Ontaneda",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "ECU",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LD"
+          },
+          {
+            "name": "Juan Ávalo",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Javier Mena",
+            "pos": "MID",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 74,
+            "role": "MI"
+          },
+          {
+            "name": "Matías Ramírez",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "ARG",
+            "ovr": 70,
+            "pot": 70,
+            "role": "ED"
+          },
+          {
+            "name": "Fabián Suárez",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 74,
+            "role": "DC"
+          },
+          {
+            "name": "Eduar Arízalas",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Nicolás Lara",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "John Edison García",
+            "pos": "DEF",
+            "age": 37,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "Frank Lozano",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Andrés Salazar",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 73,
+            "role": "DFC"
+          },
+          {
+            "name": "Andrés Carreño",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 74,
+            "role": "ED"
+          },
+          {
+            "name": "Junior Noguera",
+            "pos": "MID",
+            "age": 24,
+            "nat": "PAR",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MD"
+          },
+          {
+            "name": "Sebastián Rodríguez",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Alberto Higgins",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Lucho",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 68,
+            "role": "LI"
+          },
+          {
+            "name": "Angel David Cortes Romero",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MCD"
+          },
+          {
+            "name": "Hector Arango",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          },
+          {
+            "name": "Juan Hurtado",
+            "pos": "MID",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MC"
+          },
+          {
+            "name": "Emanuel Betancur",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 63,
+            "role": "LD"
+          }
+        ]
+      },
+      {
+        "id": "col-deportivo-pereira",
+        "name": "Deportivo Pereira",
+        "shortName": "PER",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5486.png",
+        "colors": [
+          "#FFFF00",
+          "#FF0000"
+        ],
+        "stadium": "Estadio Deportivo Pereira",
+        "budget": 9.3,
+        "prestige": 75,
+        "baseOvr": 71,
+        "players": [
+          {
+            "name": "Yuber Quiñones",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Carlos Cruz",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Walmer Pacheco",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Jordy Monroy",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "ARM",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LI"
+          },
+          {
+            "name": "Tobías Bovone",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "ARG",
+            "ovr": 71,
+            "pot": 71,
+            "role": "LD"
+          },
+          {
+            "name": "Ederson Moreno",
+            "pos": "MID",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Nicolas Rengifo",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 74,
+            "role": "EI"
+          },
+          {
+            "name": "Jhon Largacha",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Yimy Gómez",
+            "pos": "GK",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Jorge Martínez",
+            "pos": "GK",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 75,
+            "role": "POR"
+          },
+          {
+            "name": "Eber Moreno",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Jorge Bermúdez",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Miguel Aguirre",
+            "pos": "MID",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 75,
+            "role": "MCO"
+          },
+          {
+            "name": "Marco Pérez",
+            "pos": "FWD",
+            "age": 36,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Luis Moreno",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Felipe Mosquera",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Danilo Ortiz",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "PAR",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Richard Rentería",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Fabio Delgado",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Santiago Aguilar",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Sebastian Acosta",
+            "pos": "MID",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MI"
+          },
+          {
+            "name": "Anderson Plata",
+            "pos": "FWD",
+            "age": 36,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Miguel Palacios",
+            "pos": "MID",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 74,
+            "role": "MD"
+          },
+          {
+            "name": "Manuel Alejandro Diaz Hernandez",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 73,
+            "role": "DC"
+          },
+          {
+            "name": "Jhonny Jordán",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "EI"
+          },
+          {
+            "name": "Juan Morales",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 70,
+            "role": "ED"
+          },
+          {
+            "name": "Juan Betancourth",
+            "pos": "GK",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 72,
+            "role": "POR"
+          },
+          {
+            "name": "Jhon Montoya",
+            "pos": "MID",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 75,
+            "role": "MCD"
+          }
+        ]
+      },
+      {
+        "id": "col-independiente-medellin",
+        "name": "Independiente Medellín",
+        "shortName": "DIM",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2690.png",
+        "colors": [
+          "#D70000",
+          "#000000"
+        ],
+        "stadium": "Estadio Independiente Medellín",
+        "budget": 9.3,
+        "prestige": 75,
+        "baseOvr": 71,
+        "players": [
+          {
+            "name": "Agustín Martegani",
+            "pos": "MID",
+            "age": 26,
+            "nat": "ARG",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Halam Loboa",
+            "pos": "MID",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "MC"
+          },
+          {
+            "name": "Jeison Medina",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "John Montaño",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Eder Chaux",
+            "pos": "GK",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Frank Fabra",
+            "pos": "DEF",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Kevin Mantilla",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 74,
+            "role": "DFC"
+          },
+          {
+            "name": "Daniel Cataño",
+            "pos": "MID",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCO"
+          },
+          {
+            "name": "Alfonso Simarra",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "Diego Moreno",
+            "pos": "MID",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Didier Moreno",
+            "pos": "MID",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Yony González",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "ED"
+          },
+          {
+            "name": "Keiner Klinger",
+            "pos": "MID",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 75,
+            "role": "MD"
+          },
+          {
+            "name": "Léider Berrío",
+            "pos": "MID",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Joaquín Varela",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "URU",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LD"
+          },
+          {
+            "name": "Carlos Gonzalez",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Salvador Ichazo",
+            "pos": "GK",
+            "age": 34,
+            "nat": "URU",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Esneyder Mena",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Hayen Palacios",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Luis Escorcia",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 74,
+            "role": "LD"
+          },
+          {
+            "name": "Baldomero Perlaza",
+            "pos": "MID",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Enzo Larrosa",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "URU",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Juan Fernando Quintero",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Jhan Mena",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 75,
+            "role": "DFC"
+          },
+          {
+            "name": "Jackson Arley Martínez Valencia",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Juan Córdoba",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Gerónimo Mancilla",
+            "pos": "FWD",
+            "age": 17,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 75,
+            "role": "EI"
+          },
+          {
+            "name": "Eider Luis Carrillo Córdoba",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MC"
+          }
+        ]
+      },
+      {
+        "id": "col-jaguares-de-cordoba",
+        "name": "Jaguares de Córdoba",
+        "shortName": "COR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10309.png",
+        "colors": [
+          "#329BD4",
+          "#C60000"
+        ],
+        "stadium": "Estadio Jaguares de Córdoba",
+        "budget": 9.3,
+        "prestige": 75,
+        "baseOvr": 71,
+        "players": [
+          {
+            "name": "Rafael Bustamante",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Franklin Mosquera",
+            "pos": "GK",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Jáder Maza",
+            "pos": "MID",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Darwin López",
+            "pos": "FWD",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Andrés Rentería",
+            "pos": "FWD",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Johan Hinestroza",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCO"
+          },
+          {
+            "name": "Yan Mosquera",
+            "pos": "MID",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Santiago Cubides",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "ED"
+          },
+          {
+            "name": "Juan Pérez",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Johan Esteban Beltran",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Royscer Colpa",
+            "pos": "MID",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MI"
+          },
+          {
+            "name": "Jonathan Lovera",
+            "pos": "MID",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 74,
+            "role": "MD"
+          },
+          {
+            "name": "Johar Mejía",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Diego Zuluaga",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Jose Yanez",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "MC"
+          },
+          {
+            "name": "Carlos Cantillo",
+            "pos": "MID",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Nicolás Giraldo",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "DFC"
+          },
+          {
+            "name": "Cristian Castro",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MC"
+          },
+          {
+            "name": "Moises Flores",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "LI"
+          },
+          {
+            "name": "Carlos Ochoa",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "LD"
+          },
+          {
+            "name": "Ronal Arturo Pérez Ruiz",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCO"
+          },
+          {
+            "name": "Elio López",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 63,
+            "role": "POR"
+          },
+          {
+            "name": "Gildardo Ramírez",
+            "pos": "FWD",
+            "age": 18,
+            "nat": "COL",
+            "ovr": 60,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Faber Gracia",
+            "pos": "MID",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 59,
+            "pot": 68,
+            "role": "MC"
+          }
+        ]
+      },
+      {
+        "id": "col-millonarios",
+        "name": "Millonarios",
+        "shortName": "MIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5484.png",
+        "colors": [
+          "#0202DB",
+          "#000000"
+        ],
+        "stadium": "Estadio Millonarios",
+        "budget": 9.3,
+        "prestige": 75,
+        "baseOvr": 71,
+        "players": [
+          {
+            "name": "Sebastián Valencia",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "David Silva",
+            "pos": "MID",
+            "age": 39,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Rodrigo Urena",
+            "pos": "MID",
+            "age": 33,
+            "nat": "CHI",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Francisco Chaverra",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "MCO"
+          },
+          {
+            "name": "Leonardo Castro",
+            "pos": "FWD",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Andrey Estupiñán",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 72,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Javier Burrai",
+            "pos": "GK",
+            "age": 36,
+            "nat": "ECU",
+            "ovr": 71,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Sergio Mosquera",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Carlos Sarabia",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 74,
+            "role": "LI"
+          },
+          {
+            "name": "Rodrigo Contreras",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "ARG",
+            "ovr": 71,
+            "pot": 71,
+            "role": "ED"
+          },
+          {
+            "name": "Daniel Ruíz",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Julián Angulo",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Danovis Banguero",
+            "pos": "DEF",
+            "age": 37,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LD"
+          },
+          {
+            "name": "Jaine Barreiro",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Samuel Martín",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 75,
+            "role": "LI"
+          },
+          {
+            "name": "Darwin Quintero",
+            "pos": "MID",
+            "age": 39,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Stiven Vega",
+            "pos": "MID",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MI"
+          },
+          {
+            "name": "Mateo García",
+            "pos": "MID",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MD"
+          },
+          {
+            "name": "Sebastián Del Castillo",
+            "pos": "MID",
+            "age": 21,
+            "nat": "ECU",
+            "ovr": 70,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Leonai",
+            "pos": "MID",
+            "age": 31,
+            "nat": "BRA",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Jorge Arias",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Andres Llinas",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Jhomier Guerrero",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Juan Cuadrado",
+            "pos": "MID",
+            "age": 38,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCD"
+          },
+          {
+            "name": "Radamel Falcao",
+            "pos": "FWD",
+            "age": 40,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "ED"
+          },
+          {
+            "name": "Alex Moreno",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "James Aguirre",
+            "pos": "GK",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "POR"
+          },
+          {
+            "name": "Jhostin Orley Diaz Romaña",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "col-independiente-santa-fe",
+        "name": "Independiente Santa Fe",
+        "shortName": "SFE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5488.png",
+        "colors": [
+          "#E33439",
+          "#FAFAFC"
+        ],
+        "stadium": "Estadio Independiente Santa Fe",
+        "budget": 8.2,
+        "prestige": 74,
+        "baseOvr": 70,
+        "players": [
+          {
+            "name": "Franco Fagundez",
+            "pos": "MID",
+            "age": 27,
+            "nat": "URU",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Luis Palacios",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Christian Mafla",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Víctor Moreno",
+            "pos": "MID",
+            "age": 21,
+            "nat": "SPA",
+            "ovr": 70,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Helibelton Palacios",
+            "pos": "DEF",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Mateo Puerta",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LI"
+          },
+          {
+            "name": "Iván Scarpeta",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "LD"
+          },
+          {
+            "name": "Daniel Torres",
+            "pos": "MID",
+            "age": 37,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCO"
+          },
+          {
+            "name": "Hugo Rodallega",
+            "pos": "FWD",
+            "age": 41,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Johan Torres",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Omar Fernández",
+            "pos": "FWD",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Nahuel Bustos",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "ARG",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Jeison Angulo",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Emanuel Olivera",
+            "pos": "DEF",
+            "age": 36,
+            "nat": "ARG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Alexis Zapata",
+            "pos": "MID",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Emerson Rodríguez",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MI"
+          },
+          {
+            "name": "Maximiliano Lovera",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "ARG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Kilian Toscano",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Yilmar Velázquez",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Ewil Murillo",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MD"
+          },
+          {
+            "name": "Andrés Mosquera",
+            "pos": "GK",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Weibmar Asprilla",
+            "pos": "GK",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Jáder Obrian",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "EI"
+          },
+          {
+            "name": "Andrés Amaya",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Emiliano Contreras",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Andrés Felipe González",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Jimmy Martínez",
+            "pos": "MID",
+            "age": 29,
+            "nat": "CHI",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCD"
+          },
+          {
+            "name": "Mike Díaz",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "ED"
+          }
+        ]
+      },
+      {
+        "id": "col-once-caldas",
+        "name": "Once Caldas",
+        "shortName": "CAL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2919.png",
+        "colors": [
+          "#000000",
+          "#FAFAFC"
+        ],
+        "stadium": "Estadio Once Caldas",
+        "budget": 8.2,
+        "prestige": 74,
+        "baseOvr": 70,
+        "players": [
+          {
+            "name": "Juan David Cuesta",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DFC"
+          },
+          {
+            "name": "Jefry Zapata",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "MCD"
+          },
+          {
+            "name": "Michael Barrios",
+            "pos": "FWD",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "DC"
+          },
+          {
+            "name": "Luis Gómez",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 71,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Juan Patiño",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Andrés Roa",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Andres Colorado",
+            "pos": "MID",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCO"
+          },
+          {
+            "name": "Mateo Zuleta",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Dayro Moreno",
+            "pos": "FWD",
+            "age": 41,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "ED"
+          },
+          {
+            "name": "Juan Castano",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Andrés Correa",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Jader Quiñónes",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MI"
+          },
+          {
+            "name": "Joan Parra",
+            "pos": "GK",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Jorge Cardona",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Daniel Londoño",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "LI"
+          },
+          {
+            "name": "Juan Pablo Nieto",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MD"
+          },
+          {
+            "name": "Jaime Alvarado Hoyos",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Edwin Torres",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Efraín Navarro",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Jorman Beltran",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MC"
+          },
+          {
+            "name": "Jáider Riquett",
+            "pos": "DEF",
+            "age": 36,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Daniel Alejandro Marmolejo Tejada",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MCD"
+          },
+          {
+            "name": "Mathías González",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "VEN",
+            "ovr": 64,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Juan Gallego",
+            "pos": "GK",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Helieyker Guzman",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 70,
+            "role": "ED"
+          },
+          {
+            "name": "Tomas García",
+            "pos": "MID",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 73,
+            "role": "MC"
+          },
+          {
+            "name": "Jesús Camargo",
+            "pos": "GK",
+            "age": 28,
+            "nat": "VEN",
+            "ovr": 62,
+            "pot": 62,
+            "role": "POR"
+          },
+          {
+            "name": "Rafael Acuña",
+            "pos": "MID",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 60,
+            "pot": 69,
+            "role": "MCO"
+          }
+        ]
+      },
+      {
+        "id": "col-atletico-bucaramanga",
+        "name": "Atlético Bucaramanga",
+        "shortName": "BUC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6137.png",
+        "colors": [
+          "#212121",
+          "#000000"
+        ],
+        "stadium": "Estadio Atlético Bucaramanga",
+        "budget": 8,
+        "prestige": 73,
+        "baseOvr": 69,
+        "players": [
+          {
+            "name": "Aldair Gutiérrez",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "Felix Charrupí",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Enmerson Batalla",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Brandon Caicedo",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Cristopher Fiermarin",
+            "pos": "GK",
+            "age": 28,
+            "nat": "URU",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "José Daniel García",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Carlos Romaña",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Leonardo Flores",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "ARG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Fabián Sambueza",
+            "pos": "MID",
+            "age": 38,
+            "nat": "ARG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCO"
+          },
+          {
+            "name": "José Ortiz",
+            "pos": "MID",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Luciano Pons",
+            "pos": "FWD",
+            "age": 36,
+            "nat": "ARG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Aldair Zárate",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Luis Vásquez",
+            "pos": "GK",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Fredy Hinestroza",
+            "pos": "MID",
+            "age": 36,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MI"
+          },
+          {
+            "name": "Kevin Londoño",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MD"
+          },
+          {
+            "name": "Edwin Castro",
+            "pos": "MID",
+            "age": 28,
+            "nat": "VEN",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Fredy Salazar",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Nilson Castrillón",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Martín Rea",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "URU",
+            "ovr": 68,
+            "pot": 68,
+            "role": "LI"
+          },
+          {
+            "name": "Juan Camilo Mosquera",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "LD"
+          },
+          {
+            "name": "Omar Albornoz",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DFC"
+          },
+          {
+            "name": "Victor Cantillo",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "MC"
+          },
+          {
+            "name": "Diego Novoa",
+            "pos": "GK",
+            "age": 37,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          },
+          {
+            "name": "Nilzo Ramírez",
+            "pos": "MID",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Adrián Murillo",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Emmanuel Valencia",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 62,
+            "role": "DFC"
+          },
+          {
+            "name": "Keyson David Quinto Perea",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 61,
+            "pot": 61,
+            "role": "MC"
+          },
+          {
+            "name": "Andrés Gómez",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 61,
+            "pot": 61,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "col-atletico-junior",
+        "name": "Atlético Junior",
+        "shortName": "JUN",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4815.png",
+        "colors": [
+          "#C60000",
+          "#000055"
+        ],
+        "stadium": "Estadio Atlético Junior",
+        "budget": 8,
+        "prestige": 73,
+        "baseOvr": 69,
+        "players": [
+          {
+            "name": "Teófilo Gutiérrez",
+            "pos": "FWD",
+            "age": 41,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Guillermo Paiva",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "PAR",
+            "ovr": 70,
+            "pot": 70,
+            "role": "EI"
+          },
+          {
+            "name": "Mauro Silveira",
+            "pos": "GK",
+            "age": 26,
+            "nat": "URU",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Jeison Suárez",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Jean Carlos Pestaña",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Guillermo Celis",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCD"
+          },
+          {
+            "name": "Jesús Rivas",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Daniel Rivera",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MCO"
+          },
+          {
+            "name": "Luis Muriel",
+            "pos": "FWD",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Cristian Barrios",
+            "pos": "FWD",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DC"
+          },
+          {
+            "name": "Kevin Pérez",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Jefersson Martínez",
+            "pos": "GK",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Edwin Herrera",
+            "pos": "DEF",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "LI"
+          },
+          {
+            "name": "Jermein Peña",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "LD"
+          },
+          {
+            "name": "Brayan Castrillón",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Deiber Caicedo",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Francisco Fydriszewski",
+            "pos": "FWD",
+            "age": 33,
+            "nat": "ARG",
+            "ovr": 68,
+            "pot": 68,
+            "role": "EI"
+          },
+          {
+            "name": "Harold Rivera",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Juan David Rios",
+            "pos": "MID",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MI"
+          },
+          {
+            "name": "Yimmi Chará",
+            "pos": "MID",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MD"
+          },
+          {
+            "name": "Fabián Ángel",
+            "pos": "MID",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Jannenson Sarmiento",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MC"
+          },
+          {
+            "name": "Joel Canchimbo",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Pablo Ortíz",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Daniel Socarras",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Fabián David Correa Gamero",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 62,
+            "role": "LD"
+          },
+          {
+            "name": "Dilan Villarreal",
+            "pos": "MID",
+            "age": 18,
+            "nat": "COL",
+            "ovr": 61,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Andrés Shmalbach",
+            "pos": "MID",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 61,
+            "pot": 69,
+            "role": "MC"
+          }
+        ]
+      },
+      {
+        "id": "col-cucuta-deportivo",
+        "name": "Cúcuta Deportivo",
+        "shortName": "CUC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6101.png",
+        "colors": [
+          "#320101",
+          "#FF0000"
+        ],
+        "stadium": "Estadio Cúcuta Deportivo",
+        "budget": 8,
+        "prestige": 73,
+        "baseOvr": 69,
+        "players": [
+          {
+            "name": "Gustavo Torres",
+            "pos": "MID",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Leider Berdugo",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MC"
+          },
+          {
+            "name": "Brayan Montaño",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Mauricio Duarte",
+            "pos": "DEF",
+            "age": 34,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Diego Calcaterra",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "ARG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Hernán Ezequiel Lópes",
+            "pos": "DEF",
+            "age": 35,
+            "nat": "ARG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Federico Abadía",
+            "pos": "GK",
+            "age": 28,
+            "nat": "ARG",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Juan Ceballos",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCO"
+          },
+          {
+            "name": "Carlos Rentería",
+            "pos": "MID",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Víctor Mejía",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MI"
+          },
+          {
+            "name": "Jhon Quiñónes",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Jaime Peralta",
+            "pos": "FWD",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Marlon Carabalí",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 72,
+            "role": "ED"
+          },
+          {
+            "name": "Jhonatan Agudelo",
+            "pos": "FWD",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Kevin Londoño",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MD"
+          },
+          {
+            "name": "Dayan Pérez",
+            "pos": "FWD",
+            "age": 18,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 73,
+            "role": "EI"
+          },
+          {
+            "name": "Lucas Ríos",
+            "pos": "MID",
+            "age": 28,
+            "nat": "ARG",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Sebastián Tamara",
+            "pos": "MID",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MC"
+          },
+          {
+            "name": "Kevin Tamayo",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "ED"
+          },
+          {
+            "name": "Juan David Ramírez",
+            "pos": "GK",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          },
+          {
+            "name": "Jader Manyoma",
+            "pos": "MID",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Samir Mayo",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Jesús Díaz",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MC"
+          },
+          {
+            "name": "Leison Ochoa",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "LI"
+          },
+          {
+            "name": "Tobías Sánchez",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 63,
+            "role": "LD"
+          },
+          {
+            "name": "Jairo Castellanos",
+            "pos": "MID",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 66,
+            "role": "MCO"
+          },
+          {
+            "name": "Cristian Camilo Córdoba Palacios",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DC"
+          },
+          {
+            "name": "Diego Munoz",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 62,
+            "role": "POR"
+          }
+        ]
+      },
+      {
+        "id": "col-deportes-tolima",
+        "name": "Deportes Tolima",
+        "shortName": "TOL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5489.png",
+        "colors": [
+          "#5B0528",
+          "#000000"
+        ],
+        "stadium": "Estadio Deportes Tolima",
+        "budget": 8,
+        "prestige": 73,
+        "baseOvr": 69,
+        "players": [
+          {
+            "name": "Brayan Rovira",
+            "pos": "MID",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "MCD"
+          },
+          {
+            "name": "Adrián Parra",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 70,
+            "role": "DC"
+          },
+          {
+            "name": "Jorge Cabezas",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 70,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Cristian Arrieta",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Junior Hernández",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Juan Mera",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Jherson Mosquera",
+            "pos": "DEF",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LD"
+          },
+          {
+            "name": "Shean Barbosa",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Lucho Sánchez",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "MEX",
+            "ovr": 69,
+            "pot": 69,
+            "role": "LI"
+          },
+          {
+            "name": "Luis Sandoval",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Ever Valencia",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DC"
+          },
+          {
+            "name": "Kelvin Florez",
+            "pos": "FWD",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 72,
+            "role": "EI"
+          },
+          {
+            "name": "Cristian Trujillo",
+            "pos": "MID",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "MC"
+          },
+          {
+            "name": "Neto",
+            "pos": "GK",
+            "age": 34,
+            "nat": "BRA",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Anderson Angulo",
+            "pos": "DEF",
+            "age": 30,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "LD"
+          },
+          {
+            "name": "Jan Angulo",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Homer Martínez",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCO"
+          },
+          {
+            "name": "Sebastián Guzmán",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Jader Valencia",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "ED"
+          },
+          {
+            "name": "Edwar López",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DC"
+          },
+          {
+            "name": "Yordan Osorio",
+            "pos": "DEF",
+            "age": 32,
+            "nat": "VEN",
+            "ovr": 67,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Sergio Aguayo",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "MEX",
+            "ovr": 64,
+            "pot": 64,
+            "role": "EI"
+          },
+          {
+            "name": "Daniel Pedrozo",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Miguel Ortega",
+            "pos": "GK",
+            "age": 31,
+            "nat": "MEX",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Néifer Sánchez",
+            "pos": "FWD",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 73,
+            "role": "ED"
+          },
+          {
+            "name": "Gustavo Moreno",
+            "pos": "FWD",
+            "age": 41,
+            "nat": "CHI",
+            "ovr": 63,
+            "pot": 63,
+            "role": "DC"
+          },
+          {
+            "name": "Breiner De Jesus Cotes",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 63,
+            "role": "EI"
+          },
+          {
+            "name": "Yoimar Moreno",
+            "pos": "MID",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 73,
+            "role": "MI"
+          }
+        ]
+      },
+      {
+        "id": "col-fortaleza-ceif",
+        "name": "Fortaleza CEIF",
+        "shortName": "FOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4928.png",
+        "colors": [
+          "#DC0000",
+          "#265891"
+        ],
+        "stadium": "Estadio Fortaleza CEIF",
+        "budget": 8,
+        "prestige": 73,
+        "baseOvr": 69,
+        "players": [
+          {
+            "name": "Williams Barlasina",
+            "pos": "GK",
+            "age": 28,
+            "nat": "ARG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Joan Cajares",
+            "pos": "DEF",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Richardson Rivas",
+            "pos": "MID",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 72,
+            "role": "MCD"
+          },
+          {
+            "name": "Juan Sebastian Herrera",
+            "pos": "FWD",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 69,
+            "pot": 69,
+            "role": "DC"
+          },
+          {
+            "name": "Franco Pulicastro",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "ARG",
+            "ovr": 69,
+            "pot": 69,
+            "role": "EI"
+          },
+          {
+            "name": "Teun Wilke",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "MEX",
+            "ovr": 69,
+            "pot": 69,
+            "role": "ED"
+          },
+          {
+            "name": "Santiago Cuero",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Leonardo Pico",
+            "pos": "MID",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Sebastián Navarro",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCO"
+          },
+          {
+            "name": "Kevin Balanta",
+            "pos": "MID",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 72,
+            "role": "MC"
+          },
+          {
+            "name": "Jhon Velázquez",
+            "pos": "MID",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MI"
+          },
+          {
+            "name": "Yesid Díaz",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MD"
+          },
+          {
+            "name": "Santiago Vivas",
+            "pos": "MID",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 73,
+            "role": "MCD"
+          },
+          {
+            "name": "Mariano Vazquez",
+            "pos": "MID",
+            "age": 33,
+            "nat": "ARG",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Harold Balanta",
+            "pos": "MID",
+            "age": 28,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Jhonier Salas",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Jeferson Medina",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 73,
+            "role": "LI"
+          },
+          {
+            "name": "Andrés Copete",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MC"
+          },
+          {
+            "name": "Jhon Solís",
+            "pos": "MID",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 72,
+            "role": "MCO"
+          },
+          {
+            "name": "Ítalo Montaño",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "EI"
+          },
+          {
+            "name": "Juan Castillo",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "LD"
+          },
+          {
+            "name": "Edwin Cabezas",
+            "pos": "DEF",
+            "age": 21,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 70,
+            "role": "DFC"
+          },
+          {
+            "name": "David Ramírez",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "LI"
+          },
+          {
+            "name": "Jonathan Marulanda",
+            "pos": "DEF",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "LD"
+          },
+          {
+            "name": "Jhonier Blanco",
+            "pos": "FWD",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "ED"
+          },
+          {
+            "name": "Cristian Santander",
+            "pos": "GK",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Armando David Larrans Ruiz",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "MC"
+          },
+          {
+            "name": "Julio Sinisterra",
+            "pos": "FWD",
+            "age": 17,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 71,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "col-llaneros-fc",
+        "name": "Llaneros FC",
+        "shortName": "LLA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7915.png",
+        "colors": [
+          "#000000",
+          "#000000"
+        ],
+        "stadium": "Estadio Llaneros FC",
+        "budget": 8,
+        "prestige": 72,
+        "baseOvr": 68,
+        "players": [
+          {
+            "name": "Roameth Romaña",
+            "pos": "GK",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Marlon Sierra",
+            "pos": "MID",
+            "age": 32,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Jhojan Escobar",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MC"
+          },
+          {
+            "name": "Juan Ramírez",
+            "pos": "MID",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "MCO"
+          },
+          {
+            "name": "Jhon Vásquez",
+            "pos": "FWD",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          },
+          {
+            "name": "Néider Ospina",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 71,
+            "role": "EI"
+          },
+          {
+            "name": "Juan Castilla",
+            "pos": "MID",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 71,
+            "role": "MC"
+          },
+          {
+            "name": "Kelvin Osorio",
+            "pos": "MID",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MI"
+          },
+          {
+            "name": "Juan Pertúz",
+            "pos": "MID",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 71,
+            "role": "MD"
+          },
+          {
+            "name": "Yorleys Mena",
+            "pos": "FWD",
+            "age": 35,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "ED"
+          },
+          {
+            "name": "Kevin Rincón",
+            "pos": "FWD",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 72,
+            "role": "DC"
+          },
+          {
+            "name": "Joel Contreras",
+            "pos": "FWD",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "EI"
+          },
+          {
+            "name": "Daniel Mantilla",
+            "pos": "MID",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MCD"
+          },
+          {
+            "name": "Juan Loaiza",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 64,
+            "role": "POR"
+          },
+          {
+            "name": "Eyder Restrepo",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 63,
+            "pot": 63,
+            "role": "MC"
+          },
+          {
+            "name": "Carlos Córdoba",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 62,
+            "role": "ED"
+          },
+          {
+            "name": "Kleyman Stiwar Ochoa Tabárez",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 62,
+            "pot": 62,
+            "role": "POR"
+          },
+          {
+            "name": "Julián Beltrán",
+            "pos": "DEF",
+            "age": 18,
+            "nat": "COL",
+            "ovr": 61,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Alisson Sánchez",
+            "pos": "DEF",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 61,
+            "pot": 61,
+            "role": "DFC"
+          },
+          {
+            "name": "Anderson Garay",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 61,
+            "pot": 61,
+            "role": "DC"
+          },
+          {
+            "name": "Víctor Vidal",
+            "pos": "DEF",
+            "age": 19,
+            "nat": "COL",
+            "ovr": 58,
+            "pot": 67,
+            "role": "LI"
+          },
+          {
+            "name": "Emilio Pardo",
+            "pos": "DEF",
+            "age": 20,
+            "nat": "COL",
+            "ovr": 57,
+            "pot": 66,
+            "role": "LD"
+          }
+        ]
+      }
+    ]
+  },
+  "tier2": {
+    "id": "col-t2",
+    "name": "Torneo BetPlay",
+    "tier": 2,
+    "promotionDirect": 1,
+    "promotionPlayoff": 4,
+    "clubs": [
+      {
+        "id": "col-quindio",
+        "name": "Deportes Quindío",
+        "shortName": "QUI",
+        "colors": [
+          "#007A33",
+          "#F4C300"
+        ],
+        "stadium": "Centenario de Armenia",
+        "budget": 4,
+        "prestige": 64,
+        "baseOvr": 64,
+        "players": [
+          {
+            "name": "Ramiro Sánchez",
+            "pos": "GK",
+            "age": 40,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          },
+          {
+            "name": "Ferney Angulo",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Alexis Serna",
+            "pos": "MID",
+            "age": 27,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Derlys Cabañas",
+            "pos": "FWD",
+            "age": 25,
+            "nat": "PAR",
+            "ovr": 66,
+            "pot": 70,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "col-huila",
+        "name": "Atlético Huila",
+        "shortName": "HUI",
+        "colors": [
+          "#F4C300",
+          "#006633"
+        ],
+        "stadium": "Guillermo Plazas Alcid",
+        "budget": 4.5,
+        "prestige": 64,
+        "baseOvr": 65,
+        "players": [
+          {
+            "name": "Jeison Méndez",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 70,
+            "role": "POR"
+          },
+          {
+            "name": "Jhon Lerma",
+            "pos": "DEF",
+            "age": 22,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 72,
+            "role": "DFC"
+          },
+          {
+            "name": "Sebastián Hernández",
+            "pos": "MID",
+            "age": 38,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 66,
+            "role": "MCD"
+          },
+          {
+            "name": "Lucas Farías",
+            "pos": "FWD",
+            "age": 30,
+            "nat": "ARG",
+            "ovr": 66,
+            "pot": 66,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "col-cortulua",
+        "name": "Internacional de Palmira",
+        "shortName": "IPA",
+        "colors": [
+          "#00338D",
+          "#FFFFFF"
+        ],
+        "stadium": "Francisco Rivera Escobar",
+        "budget": 3.8,
+        "prestige": 62,
+        "baseOvr": 64,
+        "players": [
+          {
+            "name": "Arled Cadavid",
+            "pos": "GK",
+            "age": 33,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "POR"
+          },
+          {
+            "name": "José Leudo",
+            "pos": "MID",
+            "age": 31,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 65,
+            "role": "MCD"
+          },
+          {
+            "name": "Darío Rodríguez",
+            "pos": "FWD",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 66,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "col-patriotas",
+        "name": "Patriotas Boyacá",
+        "shortName": "PAT",
+        "colors": [
+          "#D91E2A",
+          "#00338D"
+        ],
+        "stadium": "La Independencia",
+        "budget": 4.2,
+        "prestige": 63,
+        "baseOvr": 64,
+        "players": [
+          {
+            "name": "Juan David Valencia",
+            "pos": "GK",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 69,
+            "role": "POR"
+          },
+          {
+            "name": "Mateo Rodas",
+            "pos": "DEF",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 69,
+            "role": "DFC"
+          },
+          {
+            "name": "Carlos de las Salas",
+            "pos": "MID",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 65,
+            "pot": 68,
+            "role": "MCD"
+          },
+          {
+            "name": "Flabián Londoño",
+            "pos": "FWD",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 72,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "col-cartagena",
+        "name": "Real Cartagena",
+        "shortName": "RCA",
+        "colors": [
+          "#F4C300",
+          "#006633"
+        ],
+        "stadium": "Jaime Morón León",
+        "budget": 5,
+        "prestige": 65,
+        "baseOvr": 65,
+        "players": [
+          {
+            "name": "Aldo Montes",
+            "pos": "GK",
+            "age": 24,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 71,
+            "role": "POR"
+          },
+          {
+            "name": "Cristian Flórez",
+            "pos": "DEF",
+            "age": 29,
+            "nat": "COL",
+            "ovr": 66,
+            "pot": 67,
+            "role": "DFC"
+          },
+          {
+            "name": "Christian Marrugo",
+            "pos": "MID",
+            "age": 39,
+            "nat": "COL",
+            "ovr": 67,
+            "pot": 67,
+            "role": "MCD"
+          },
+          {
+            "name": "Teófilo Gutiérrez",
+            "pos": "FWD",
+            "age": 39,
+            "nat": "COL",
+            "ovr": 68,
+            "pot": 68,
+            "role": "DC"
+          }
+        ]
+      },
+      {
+        "id": "col-leones",
+        "name": "Itagüí Leones",
+        "shortName": "LEO",
+        "colors": [
+          "#F4C300",
+          "#1A1A1A"
+        ],
+        "stadium": "Metropolitano de Itagüí",
+        "budget": 3.5,
+        "prestige": 61,
+        "baseOvr": 63,
+        "players": [
+          {
+            "name": "Juan Pablo Montoya",
+            "pos": "GK",
+            "age": 26,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 68,
+            "role": "POR"
+          },
+          {
+            "name": "Germán Meneses",
+            "pos": "DEF",
+            "age": 25,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 68,
+            "role": "DFC"
+          },
+          {
+            "name": "Leyner Palacios",
+            "pos": "FWD",
+            "age": 23,
+            "nat": "COL",
+            "ovr": 64,
+            "pot": 70,
+            "role": "DC"
+          }
+        ]
+      }
+    ]
+  }
+}

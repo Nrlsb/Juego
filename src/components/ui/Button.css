@@ -1,0 +1,109 @@
+.ui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  border: 2px solid var(--border-ink);
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1.2;
+  text-decoration: none;
+  transition:
+    transform 120ms var(--ease-snappy),
+    box-shadow 120ms var(--ease-snappy),
+    background-color 140ms ease,
+    color 140ms ease;
+  box-shadow: var(--shadow-token);
+  user-select: none;
+}
+
+.ui-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.ui-btn:active:not(:disabled) {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--border-ink);
+}
+
+.ui-btn:disabled {
+  opacity: 0.52;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* Tamaños */
+.ui-btn--sm {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.875rem;
+  box-shadow: var(--shadow-token-sm);
+}
+
+.ui-btn--md {
+  padding: 0.68rem 1.2rem;
+  font-size: 0.95rem;
+}
+
+.ui-btn--lg {
+  padding: 0.92rem 1.6rem;
+  font-size: 1.05rem;
+}
+
+.ui-btn--full {
+  width: 100%;
+}
+
+/* Variantes */
+.ui-btn--primary {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+.ui-btn--primary:hover:not(:disabled) {
+  background-color: var(--accent-primary-hover);
+}
+
+.ui-btn--secondary {
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+}
+
+.ui-btn--secondary:hover:not(:disabled) {
+  background-color: var(--bg-subtle);
+}
+
+.ui-btn--felt {
+  background-color: var(--bg-felt);
+  color: var(--ink-on-dark);
+}
+
+.ui-btn--felt:hover:not(:disabled) {
+  background-color: var(--bg-felt-deep);
+}
+
+.ui-btn--danger {
+  background-color: var(--state-danger);
+  color: #ffffff;
+}
+
+.ui-btn--danger:hover:not(:disabled) {
+  background-color: #9c271d;
+}
+
+.ui-btn--ghost {
+  background-color: transparent;
+  border-color: transparent;
+  box-shadow: none;
+  color: var(--ink-primary);
+}
+
+.ui-btn--ghost:hover:not(:disabled) {
+  background-color: var(--bg-subtle);
+}
+
+.ui-btn--ghost:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}

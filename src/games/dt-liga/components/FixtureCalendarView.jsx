@@ -5,7 +5,7 @@ import { Badge } from '../../../components/ui/Badge';
 import { Button } from '../../../components/ui/Button';
 import { ClubCrest } from './ClubCrest';
 import { getMatchDerbyInfo } from '../engine/careerExtrasEngine.js';
-import { getCupClubById } from '../engine/cupEngine.js';
+import { getUserCupSchedule } from '../engine/cupEngine.js';
 
 export function FixtureCalendarView({ career, viewedDivision }) {
   const [mode, setMode] = useState('mine'); // 'mine' | 'round'
@@ -59,32 +59,7 @@ export function FixtureCalendarView({ career, viewedDivision }) {
     return rows;
   }, [userDiv, career.userClubId, career.currentRound, career.countryCode, userClubMap]);
 
-  const myCupFixtures = useMemo(() => {
-    if (!career.cups) return [];
-    const items = [];
-    for (const cupKey of ['national', 'continentalMain', 'continentalSecondary']) {
-      const cup = career.cups[cupKey];
-      if (!cup) continue;
-      (cup.rounds || []).forEach((matches, sIdx) => {
-        const m = (matches || []).find(
-          (f) => f.homeId === career.userClubId || f.awayId === career.userClubId
-        );
-        if (!m) return;
-        const isHome = m.homeId === career.userClubId;
-        const opp = getCupClubById(career, cup, isHome ? m.awayId : m.homeId);
-        items.push({
-          id: `${cupKey}-${m.id}`,
-          cupName: cup.name,
-          stageLabel: cup.stageNames?.[sIdx] || 'Eliminatoria',
-          dueRound: (cup.triggerRounds?.[sIdx] ?? 0) + 1,
-          isHome,
-          opp,
-          match: m,
-        });
-      });
-    }
-    return items;
-  }, [career]);
+  const myCupFixtures = useMemo(() => getUserCupSchedule(career), [career]);
 
   const currentRoundMatches = viewedDivision?.fixtures?.[roundIdx] || [];
 

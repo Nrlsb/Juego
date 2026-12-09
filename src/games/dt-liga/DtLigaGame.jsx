@@ -39,6 +39,7 @@ import { WorldHubView } from './components/WorldHubView';
 import { PlayerDetailModal } from './components/PlayerDetailModal';
 import { FixtureCalendarView } from './components/FixtureCalendarView';
 import { ClubManagementPanel } from './components/ClubManagementPanel';
+import { ClubDetailModal } from './components/ClubDetailModal';
 import {
   FORMATION_IDS,
   FORMATIONS,
@@ -61,8 +62,13 @@ import {
 } from './engine/matchEngine.js';
 import {
   createSeasonCups,
+  createWorldCups,
+  ensureCareerWorldCups,
+  getCupClubById,
+  getCupMatchPlayMeta,
   getPendingUserCupMatch,
   playOrSimCupRound,
+  upgradeLegacyContinentalCups,
 } from './engine/cupEngine.js';
 import {
   applyTransfersOverlayToCountryData,
@@ -131,6 +137,7 @@ export function DtLigaGame({ onBackToHub }) {
   const [squadSort, setSquadSort] = useState('ovr'); // 'ovr' | 'fitness' | 'pos'
   const [selectedSlot, setSelectedSlot] = useState(null); // { id, index, role: 'starter'|'bench' }
   const [inspectedPlayer, setInspectedPlayer] = useState(null); // { player, clubName, isOwnClub }
+  const [inspectedClub, setInspectedClub] = useState(null); // { clubId, countryCode }
   const [liveMatchContext, setLiveMatchContext] = useState(null); // { match, mode: 'league'|'playoff'|'cup', cupKey, precomputedRoundMatches }
   const [notice, setNotice] = useState('');
 
@@ -223,16 +230,17 @@ export function DtLigaGame({ onBackToHub }) {
   }, [career, marketCountryCode, rawExternalMarketData]);
 
   useEffect(() => {
-    if (!career || career.world) return undefined;
+    if (!career || (career.world && career.worldCups)) return undefined;
     let active = true;
     setIsInitializingWorld(true);
     loadAllCountriesData()
       .then((allCountriesData) => {
         if (!active || allCountriesData.length === 0) return;
         setCareer((prev) => {
-          if (!prev || prev.world) return prev;
+          if (!prev || (prev.world && prev.worldCups)) return prev;
           const next = structuredClone(prev);
           ensureCareerWorld(next, allCountriesData);
+          ensureCareerWorldCups(next, allCountriesData);
           return next;
         });
       })
@@ -242,7 +250,7 @@ export function DtLigaGame({ onBackToHub }) {
     return () => {
       active = false;
     };
-  }, [career?.id, career?.world]);
+  }, [career?.id, career?.world, career?.worldCups]);
 
   const openWorldTab = (subTab = 'leagues') => {
     setWorldSubTab(subTab);
@@ -341,13 +349,16 @@ export function DtLigaGame({ onBackToHub }) {
     const cloned = structuredClone(loaded);
     ensureCareerPlayerRoles(cloned);
     ensureCareerExtras(cloned);
-    if (!cloned.cups) {
-      const pool = await loadContinentClubsPool(cloned.continent, cloned.countryCode);
-      ensureCareerCups(cloned, pool);
-    }
-    if (!cloned.world || !Array.isArray(cloned.transfers)) {
-      const allCountriesData = await loadAllCountriesData();
+    if (!cloned.cups || !cloned.world || !cloned.worldCups || !Array.isArray(cloned.transfers)) {
+      const [pool, allCountriesData] = await Promise.all([
+        !cloned.cups
+          ? loadContinentClubsPool(cloned.continent, cloned.countryCode)
+          : Promise.resolve([]),
+        loadAllCountriesData(),
+      ]);
+      ensureCareerCups(cloned, pool, allCountriesData);
       ensureCareerWorld(cloned, allCountriesData);
+      ensureCareerWorldCups(cloned, allCountriesData);
     }
     setCareer(cloned);
     setActiveTab('home');
@@ -365,13 +376,16 @@ export function DtLigaGame({ onBackToHub }) {
       const imported = parseImportedCareerJson(text);
       ensureCareerPlayerRoles(imported);
       ensureCareerExtras(imported);
-      if (!imported.cups) {
-        const pool = await loadContinentClubsPool(imported.continent, imported.countryCode);
-        ensureCareerCups(imported, pool);
-      }
-      if (!imported.world || !Array.isArray(imported.transfers)) {
-        const allCountriesData = await loadAllCountriesData();
+      if (!imported.cups || !imported.world || !imported.worldCups || !Array.isArray(imported.transfers)) {
+        const [pool, allCountriesData] = await Promise.all([
+          !imported.cups
+            ? loadContinentClubsPool(imported.continent, imported.countryCode)
+            : Promise.resolve([]),
+          loadAllCountriesData(),
+        ]);
+        ensureCareerCups(imported, pool, allCountriesData);
         ensureCareerWorld(imported, allCountriesData);
+        ensureCareerWorldCups(imported, allCountriesData);
       }
       await saveCareerProgress(imported);
       setCareer(imported);
@@ -593,25 +607,23 @@ export function DtLigaGame({ onBackToHub }) {
   const handlePlayCupMatchLive = (cupKey, cupMatch) => {
     const cup = career?.cups?.[cupKey];
     if (!cup || !cupMatch) return;
-    const home =
-      career.tier1.clubs.find((c) => c.id === cupMatch.homeId) ||
-      career.tier2.clubs.find((c) => c.id === cupMatch.homeId) ||
-      cup.externalClubs?.find((c) => c.id === cupMatch.homeId);
-    const away =
-      career.tier1.clubs.find((c) => c.id === cupMatch.awayId) ||
-      career.tier2.clubs.find((c) => c.id === cupMatch.awayId) ||
-      cup.externalClubs?.find((c) => c.id === cupMatch.awayId);
+    const home = getCupClubById(career, cup, cupMatch.homeId, { playable: true });
+    const away = getCupClubById(career, cup, cupMatch.awayId, { playable: true });
     if (!home || !away) return;
 
+    const meta = getCupMatchPlayMeta(career, cupKey, cupMatch);
     const userTrain = TRAINING_MODES[career.training] || TRAINING_MODES.balanced;
     const live = createLiveMatch(cupMatch, home, away, {
-      isKnockout: true,
-      interactivePenalties: true,
+      isKnockout: meta.isKnockout,
+      interactivePenalties: meta.isKnockout,
+      priorHomeGoals: meta.priorHomeGoals,
+      priorAwayGoals: meta.priorAwayGoals,
+      skipExtraTime: meta.skipExtraTime,
       userClubId: career.userClubId,
       autoSubsForUser: Boolean(career.autoSubs),
       homeTraining: home.id === career.userClubId ? userTrain : null,
       awayTraining: away.id === career.userClubId ? userTrain : null,
-      label: `${cup.name} · ${cup.stageNames[cup.stageIndex]}`,
+      label: meta.label,
     });
     setLiveMatchContext({ match: live, mode: 'cup', cupKey, otherRoundMatches: [] });
   };
@@ -623,6 +635,21 @@ export function DtLigaGame({ onBackToHub }) {
       return next;
     });
     setNotice('Ronda de copa simulada.');
+  };
+
+  const handleUpgradeCupsToFullFormat = async () => {
+    const allCountriesData = await loadAllCountriesData();
+    if (!allCountriesData.length) {
+      setNotice('No se pudieron cargar los datos de clubes para actualizar las copas.');
+      return;
+    }
+    setCareer((prev) => {
+      if (!prev) return prev;
+      const next = structuredClone(prev);
+      upgradeLegacyContinentalCups(next, allCountriesData);
+      return next;
+    });
+    setNotice('¡Copas internacionales actualizadas al formato completo real!');
   };
 
   const handlePlayUserPlayoffMatch = (poMatch) => {
@@ -662,10 +689,13 @@ export function DtLigaGame({ onBackToHub }) {
   };
 
   const handleStartNextSeason = async () => {
-    const pool = await loadContinentClubsPool(career.continent, career.countryCode);
+    const [pool, allCountriesData] = await Promise.all([
+      loadContinentClubsPool(career.continent, career.countryCode),
+      loadAllCountriesData(),
+    ]);
     setCareer((prev) => {
       const next = structuredClone(prev);
-      startNextSeason(next, pool);
+      startNextSeason(next, pool, allCountriesData);
       return next;
     });
     setActiveTab('home');
@@ -920,6 +950,7 @@ export function DtLigaGame({ onBackToHub }) {
         continentClubsPool,
         allCountriesData,
         createCupsFn: createSeasonCups,
+        createWorldCupsFn: createWorldCups,
       });
       return next;
     });
@@ -1016,6 +1047,11 @@ export function DtLigaGame({ onBackToHub }) {
   const inspectPlayerById = (playerId) => {
     const p = userClub.players.find((x) => x.id === playerId);
     if (p) setInspectedPlayer({ player: p, clubName: userClub.name, isOwnClub: true });
+  };
+
+  const inspectClub = (clubId, countryCode = null) => {
+    if (!clubId) return;
+    setInspectedClub({ clubId, countryCode });
   };
 
   const inspectLeaderPlayer = (leaderRow) => {
@@ -1225,7 +1261,9 @@ export function DtLigaGame({ onBackToHub }) {
                       </Badge>
                       <CardTitle className="dt-on-dark-title">Partido de Copa</CardTitle>
                     </div>
-                    <Badge variant="warn">Eliminación Directa</Badge>
+                    <Badge variant="warn">
+                      {pendingCupMatch.matchModeLabel || 'Eliminación Directa'}
+                    </Badge>
                   </div>
                 </CardHeader>
                 <CardBody>
@@ -1416,11 +1454,21 @@ export function DtLigaGame({ onBackToHub }) {
                       {userStandings.map((row) => (
                         <tr
                           key={row.clubId}
-                          className={row.clubId === career.userClubId ? 'is-user' : ''}
+                          className={`is-clickable ${
+                            row.clubId === career.userClubId ? 'is-user' : ''
+                          }`}
+                          onClick={() => inspectClub(row.clubId, career.countryCode)}
                         >
                           <td className="mono-num">{row.pos}</td>
                           <td>
-                            <span className="dt-table-club">
+                            <button
+                              type="button"
+                              className="dt-link-btn dt-table-club"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                inspectClub(row.clubId, career.countryCode);
+                              }}
+                            >
                               <ClubCrest
                                 logo={row.logo}
                                 colors={row.colors}
@@ -1428,7 +1476,7 @@ export function DtLigaGame({ onBackToHub }) {
                                 size={22}
                               />
                               <span>{row.name}</span>
-                            </span>
+                            </button>
                           </td>
                           <td className="mono-num">{row.played}</td>
                           <td className="mono-num">{row.gd > 0 ? `+${row.gd}` : row.gd}</td>
@@ -1979,13 +2027,21 @@ export function DtLigaGame({ onBackToHub }) {
                           return (
                             <tr
                               key={row.clubId}
-                              className={`${zoneClass} ${
+                              className={`is-clickable ${zoneClass} ${
                                 row.clubId === career.userClubId ? 'is-user' : ''
                               }`}
+                              onClick={() => inspectClub(row.clubId, career.countryCode)}
                             >
                               <td className="mono-num">{row.pos}</td>
                               <td>
-                                <span className="dt-table-club">
+                                <button
+                                  type="button"
+                                  className="dt-link-btn dt-table-club"
+                                  onClick={(e) => {
+                                    e.stopPropagation();
+                                    inspectClub(row.clubId, career.countryCode);
+                                  }}
+                                >
                                   <ClubCrest
                                     logo={row.logo}
                                     colors={row.colors}
@@ -1993,7 +2049,7 @@ export function DtLigaGame({ onBackToHub }) {
                                     size={22}
                                   />
                                   <span>{row.name}</span>
-                                </span>
+                                </button>
                               </td>
                               <td className="mono-num">{row.played}</td>
                               <td className="mono-num">{row.won}</td>
@@ -2112,6 +2168,8 @@ export function DtLigaGame({ onBackToHub }) {
           career={career}
           onPlayCupMatch={handlePlayCupMatchLive}
           onSimCupRound={handleSimCupRound}
+          onUpgradeCups={handleUpgradeCupsToFullFormat}
+          onInspectClub={inspectClub}
         />
       )}
 
@@ -2121,6 +2179,7 @@ export function DtLigaGame({ onBackToHub }) {
           initialSubTab={worldSubTab}
           onSubTabChange={setWorldSubTab}
           isLoadingWorld={isInitializingWorld}
+          onInspectClub={inspectClub}
         />
       )}
 
@@ -2595,6 +2654,17 @@ export function DtLigaGame({ onBackToHub }) {
           </div>
         )}
       </Modal>
+
+      <ClubDetailModal
+        isOpen={Boolean(inspectedClub)}
+        onClose={() => setInspectedClub(null)}
+        career={career}
+        clubRef={inspectedClub}
+        onInspectPlayer={(player, clubName, isOwnClub) => {
+          setInspectedClub(null);
+          setInspectedPlayer({ player, clubName, isOwnClub });
+        }}
+      />
 
       <PlayerDetailModal
         isOpen={Boolean(inspectedPlayer)}

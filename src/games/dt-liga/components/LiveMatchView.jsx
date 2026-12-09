@@ -214,6 +214,13 @@ export function LiveMatchView({
           </div>
         </div>
 
+        {match.priorHomeGoals != null && match.priorAwayGoals != null && (
+          <div className="dt-live__agg mono-num">
+            Global: {match.home.shortName} {match.homeGoals + match.priorHomeGoals} -{' '}
+            {match.awayGoals + match.priorAwayGoals} {match.away.shortName}
+          </div>
+        )}
+
         {match.penalties && (
           <div className="dt-live__penalties">
             Penales: {match.home.shortName} {match.penalties.home} - {match.penalties.away}{' '}

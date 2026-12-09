@@ -12,7 +12,10 @@ import {
   generateYouthOrFillPlayer,
 } from './squadBuilder.js';
 import {
+  REGION_META,
   createSeasonCups,
+  createWorldCups,
+  ensureCareerWorldCups,
   finishRemainingCups,
   simulateDueCupRounds,
 } from './cupEngine.js';
@@ -21,6 +24,7 @@ import {
   createWorldState,
   ensureCareerWorld,
   finishWorldLeaguesSeason,
+  getWorldLeagueStandings,
   pickRandomWorldBuyer,
   recordTransfer,
   simulateAiTransfersForRound,
@@ -248,8 +252,10 @@ export function createCareerState({
       nationalCup: 0,
       continentalMain: 0,
       continentalSecondary: 0,
+      continentalTertiary: 0,
     },
     cups: null,
+    worldCups: null,
     world: null,
     transfers: [],
     playoff: null,
@@ -261,7 +267,7 @@ export function createCareerState({
     updatedAt: Date.now(),
   };
 
-  career.cups = createSeasonCups({ career, continentClubsPool });
+  career.cups = createSeasonCups({ career, continentClubsPool, allCountriesData });
   if (allCountriesData.length > 0) {
     career.world = createWorldState({
       allCountriesData,
@@ -269,13 +275,14 @@ export function createCareerState({
       doubleLeg,
       seasonYear: startYear,
     });
+    career.worldCups = createWorldCups({ career, allCountriesData });
     simulateAiTransfersForRound(career, { intensity: 'preseason', isWindowOpen: true });
   }
   ensureCareerExtras(career);
   return career;
 }
 
-export function ensureCareerCups(career, continentClubsPool = []) {
+export function ensureCareerCups(career, continentClubsPool = [], allCountriesData = []) {
   if (!career) return career;
   if (!career.trophies) {
     career.trophies = {
@@ -284,11 +291,15 @@ export function ensureCareerCups(career, continentClubsPool = []) {
       nationalCup: 0,
       continentalMain: 0,
       continentalSecondary: 0,
+      continentalTertiary: 0,
     };
+  } else if (typeof career.trophies.continentalTertiary !== 'number') {
+    career.trophies.continentalTertiary = 0;
   }
   if (!career.cups) {
-    career.cups = createSeasonCups({ career, continentClubsPool });
+    career.cups = createSeasonCups({ career, continentClubsPool, allCountriesData });
   }
+  ensureCareerWorldCups(career, allCountriesData);
   return career;
 }
 
@@ -736,6 +747,7 @@ export function resolveEndOfSeason(career) {
       nationalCup: 0,
       continentalMain: 0,
       continentalSecondary: 0,
+      continentalTertiary: 0,
     };
   }
   if (!career.seasonSummary) {
@@ -808,7 +820,16 @@ export function resolveEndOfSeason(career) {
       continentalSecondary: career.cups?.continentalSecondary
         ? { name: career.cups.continentalSecondary.name, champion: career.cups.continentalSecondary.championName }
         : null,
+      continentalTertiary: career.cups?.continentalTertiary
+        ? { name: career.cups.continentalTertiary.name, champion: career.cups.continentalTertiary.championName }
+        : null,
     },
+    worldCupChampions: Object.entries(career.worldCups || {}).map(([key, wc]) => ({
+      key,
+      region: REGION_META[wc.region]?.shortLabel || wc.region?.toUpperCase() || 'INT',
+      name: wc.name,
+      champion: wc.championName,
+    })),
   };
 
   career.seasonSummary = summary;
@@ -880,12 +901,22 @@ function progressPlayersBetweenSeasons(clubs, countryCode) {
   }
 }
 
-export function startNextSeason(career, continentClubsPool = []) {
+export function startNextSeason(career, continentClubsPool = [], allCountriesData = []) {
   const summary = career.seasonSummary || resolveEndOfSeason(career);
   const { promotedIds, relegatedIds, prizeMoney } = summary;
   const prevT1Ranking = computeStandings(career.tier1.clubs, career.tier1.fixtures).map(
     (r) => r.clubId
   );
+  const prevWorldRankings = {};
+  for (const lg of Object.values(career.world?.leagues || {})) {
+    prevWorldRankings[lg.countryCode] = getWorldLeagueStandings(lg).map((r) => r.clubId);
+  }
+  const prevCupChampions = {
+    national: career.cups?.national?.championId || null,
+    continentalMain: career.cups?.continentalMain?.championId || null,
+    continentalSecondary: career.cups?.continentalSecondary?.championId || null,
+    continentalTertiary: career.cups?.continentalTertiary?.championId || null,
+  };
 
   career.history.push({
     seasonYear: career.seasonYear,
@@ -956,7 +987,19 @@ export function startNextSeason(career, continentClubsPool = []) {
 
   const userDiv = getDivisionByTier(career, career.userTier);
   career.objective = computeBoardObjective(userDiv, career.userClubId);
-  career.cups = createSeasonCups({ career, continentClubsPool, prevT1Ranking });
+  career.cups = createSeasonCups({
+    career,
+    continentClubsPool,
+    allCountriesData,
+    prevT1Ranking,
+    prevWorldRankings,
+    prevCupChampions,
+  });
+  career.worldCups = createWorldCups({
+    career,
+    allCountriesData,
+    prevWorldRankings,
+  });
   career.news.unshift(
     `Temporada ${career.seasonYear}: arranca una nueva campaña en ${userDiv.name}. Nuevo objetivo: ${career.objective.label}.`
   );

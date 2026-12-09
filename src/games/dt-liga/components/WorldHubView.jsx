@@ -12,6 +12,7 @@ import { Card, CardBody, CardHeader, CardSubtitle, CardTitle } from '../../../co
 import { Badge } from '../../../components/ui/Badge';
 import { Button } from '../../../components/ui/Button';
 import { ClubCrest, CountryFlag } from './ClubCrest';
+import { CupBracketView } from './CupBracketView';
 import { ROLE_META } from '../engine/constants.js';
 import { computeLeaders, computeStandings } from '../engine/leagueEngine.js';
 import {
@@ -27,6 +28,7 @@ export function WorldHubView({
   initialSubTab = 'leagues',
   onSubTabChange,
   isLoadingWorld = false,
+  onInspectClub,
 }) {
   const [subTab, setSubTab] = useState(initialSubTab);
   const [continentFilter, setContinentFilter] = useState('all'); // 'all' | 'america' | 'europe'
@@ -298,6 +300,14 @@ export function WorldHubView({
               </button>
               <button
                 type="button"
+                className={`dt-pill ${subTab === 'cups' ? 'is-active' : ''}`}
+                onClick={() => handleSubTab('cups')}
+              >
+                <Trophy size={14} />
+                <span>Copas del Mundo</span>
+              </button>
+              <button
+                type="button"
                 className={`dt-pill ${subTab === 'ranking' ? 'is-active' : ''}`}
                 onClick={() => handleSubTab('ranking')}
               >
@@ -474,21 +484,41 @@ export function WorldHubView({
                           return (
                             <tr
                               key={row.clubId}
-                              className={`${zoneClass} ${
+                              className={`${onInspectClub ? 'is-clickable ' : ''}${zoneClass} ${
                                 row.clubId === career.userClubId ? 'is-user' : ''
                               }`}
+                              onClick={() => onInspectClub?.(row.clubId, activeLeague.countryCode)}
                             >
                               <td className="mono-num">{row.pos}</td>
                               <td>
-                                <span className="dt-table-club">
-                                  <ClubCrest
-                                    logo={row.logo}
-                                    colors={row.colors}
-                                    shortName={row.shortName}
-                                    size={22}
-                                  />
-                                  <span>{row.name}</span>
-                                </span>
+                                {onInspectClub ? (
+                                  <button
+                                    type="button"
+                                    className="dt-link-btn dt-table-club"
+                                    onClick={(e) => {
+                                      e.stopPropagation();
+                                      onInspectClub(row.clubId, activeLeague.countryCode);
+                                    }}
+                                  >
+                                    <ClubCrest
+                                      logo={row.logo}
+                                      colors={row.colors}
+                                      shortName={row.shortName}
+                                      size={22}
+                                    />
+                                    <span>{row.name}</span>
+                                  </button>
+                                ) : (
+                                  <span className="dt-table-club">
+                                    <ClubCrest
+                                      logo={row.logo}
+                                      colors={row.colors}
+                                      shortName={row.shortName}
+                                      size={22}
+                                    />
+                                    <span>{row.name}</span>
+                                  </span>
+                                )}
                               </td>
                               <td className="mono-num">{row.ovr}</td>
                               <td className="mono-num">{row.played}</td>
@@ -568,6 +598,15 @@ export function WorldHubView({
             </>
           )}
         </div>
+      )}
+
+      {!isLoadingWorld && subTab === 'cups' && (
+        <CupBracketView
+          career={career}
+          worldOnly
+          defaultRegion={career.continent === 'europe' ? 'conmebol' : 'uefa'}
+          onInspectClub={onInspectClub}
+        />
       )}
 
       {!isLoadingWorld && subTab === 'ranking' && (
@@ -701,21 +740,47 @@ export function WorldHubView({
                   </thead>
                   <tbody>
                     {visibleRanking.map((row) => (
-                      <tr key={`${row.countryCode}-${row.clubId}`} className={row.isUser ? 'is-user' : ''}>
+                      <tr
+                        key={`${row.countryCode}-${row.clubId}`}
+                        className={`${onInspectClub ? 'is-clickable ' : ''}${
+                          row.isUser ? 'is-user' : ''
+                        }`}
+                        onClick={() => onInspectClub?.(row.clubId, row.countryCode)}
+                      >
                         <td className="mono-num">
                           <strong>{row.worldRank}</strong>
                         </td>
                         <td>
-                          <span className="dt-table-club">
-                            <ClubCrest
-                              logo={row.logo}
-                              colors={row.colors}
-                              shortName={row.shortName}
-                              size={22}
-                            />
-                            <span>{row.name}</span>
-                            {row.isUser && <Badge variant="gold">Tu Club</Badge>}
-                          </span>
+                          {onInspectClub ? (
+                            <button
+                              type="button"
+                              className="dt-link-btn dt-table-club"
+                              onClick={(e) => {
+                                e.stopPropagation();
+                                onInspectClub(row.clubId, row.countryCode);
+                              }}
+                            >
+                              <ClubCrest
+                                logo={row.logo}
+                                colors={row.colors}
+                                shortName={row.shortName}
+                                size={22}
+                              />
+                              <span>{row.name}</span>
+                              {row.isUser && <Badge variant="gold">Tu Club</Badge>}
+                            </button>
+                          ) : (
+                            <span className="dt-table-club">
+                              <ClubCrest
+                                logo={row.logo}
+                                colors={row.colors}
+                                shortName={row.shortName}
+                                size={22}
+                              />
+                              <span>{row.name}</span>
+                              {row.isUser && <Badge variant="gold">Tu Club</Badge>}
+                            </span>
+                          )}
                         </td>
                         <td>
                           <span className="dt-inline-flag">

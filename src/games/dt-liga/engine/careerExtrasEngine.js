@@ -672,7 +672,13 @@ function computeSimpleObjective(division, clubId) {
 export function applyClubSwitch(
   career,
   offer,
-  { newCountryData = null, continentClubsPool = [], allCountriesData = [], createCupsFn = null } = {}
+  {
+    newCountryData = null,
+    continentClubsPool = [],
+    allCountriesData = [],
+    createCupsFn = null,
+    createWorldCupsFn = null,
+  } = {}
 ) {
   if (!career || !offer) return false;
 
@@ -721,7 +727,10 @@ export function applyClubSwitch(
       });
     }
     if (createCupsFn) {
-      career.cups = createCupsFn({ career, continentClubsPool });
+      career.cups = createCupsFn({ career, continentClubsPool, allCountriesData });
+    }
+    if (createWorldCupsFn) {
+      career.worldCups = createWorldCupsFn({ career, allCountriesData });
     }
   }
 

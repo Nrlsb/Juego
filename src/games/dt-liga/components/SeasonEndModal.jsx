@@ -232,7 +232,38 @@ export function SeasonEndModal({
               </div>
             </div>
           )}
+
+          {summary.cupChampions?.continentalTertiary && (
+            <div className="dt-summary-box">
+              <Trophy size={20} />
+              <div>
+                <span>{summary.cupChampions.continentalTertiary.name}</span>
+                <strong>
+                  {summary.cupChampions.continentalTertiary.champion || 'En curso'}
+                </strong>
+              </div>
+            </div>
+          )}
         </div>
+
+        {summary.worldCupChampions?.length > 0 && (
+          <div className="dt-job-offers-section">
+            <h4 className="dt-subhead">Campeones Internacionales del Mundo</h4>
+            <div className="dt-summary-grid">
+              {summary.worldCupChampions.map((wc) => (
+                <div key={wc.key} className="dt-summary-box">
+                  <Trophy size={18} />
+                  <div>
+                    <span>
+                      {wc.name} ({wc.region})
+                    </span>
+                    <strong>{wc.champion || 'En curso'}</strong>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
 
         {summary.jobOffers?.length > 0 && onAcceptJobOffer && (
           <div className="dt-job-offers-section">

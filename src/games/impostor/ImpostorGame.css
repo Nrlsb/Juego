@@ -1,0 +1,280 @@
+.imp-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.imp-center {
+  max-width: 620px;
+  margin: 0 auto;
+}
+
+.imp-hero {
+  padding: var(--space-6);
+}
+
+.imp-hero__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.imp-hero__title {
+  margin: 0;
+  font-size: clamp(1.7rem, 4vw, 2.3rem);
+  color: var(--ink-on-dark);
+}
+
+.imp-hero__sub {
+  margin: 0;
+  color: var(--ink-on-dark-muted);
+  max-width: 62ch;
+}
+
+.imp-setup-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+}
+
+@media (min-width: 840px) {
+  .imp-setup-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+}
+
+.imp-head-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.imp-players-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.imp-player-row {
+  display: flex;
+  gap: var(--space-2);
+  align-items: center;
+}
+
+.imp-input {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--border-ink);
+  background: var(--bg-canvas);
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.imp-remove-btn {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--state-danger);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.imp-remove-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.imp-options-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.imp-opt-label {
+  display: block;
+  margin-bottom: var(--space-2);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+}
+
+.imp-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.imp-pill {
+  padding: 0.42rem 0.8rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-ink);
+  background: var(--bg-surface);
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.imp-pill.is-active {
+  background: var(--bg-felt);
+  color: var(--ink-on-dark);
+}
+
+.imp-pill:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.imp-privacy-card,
+.imp-role-card {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-4);
+}
+
+.imp-role-card.is-impostor {
+  border-color: var(--state-danger);
+  background: var(--state-danger-soft);
+}
+
+.imp-role-icon {
+  color: var(--state-danger);
+}
+
+.imp-role-cat {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--accent-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.imp-role-word {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 5vw, 2.6rem);
+}
+
+.imp-role-desc {
+  margin: 0;
+  max-width: 42ch;
+}
+
+.imp-privacy-title {
+  margin: 0;
+}
+
+.imp-privacy-sub {
+  margin: 0;
+  color: var(--ink-secondary);
+  max-width: 44ch;
+}
+
+.imp-debate-banner {
+  padding: var(--space-5);
+}
+
+.imp-debate-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.imp-debate-title {
+  margin: 0.4rem 0;
+  color: var(--ink-on-dark);
+}
+
+.imp-timer-box {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  background: rgba(250, 246, 238, 0.12);
+  border: 1.5px solid rgba(250, 246, 238, 0.35);
+  border-radius: var(--radius-md);
+  color: var(--ink-on-dark);
+}
+
+.imp-timer-val {
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.imp-chips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: var(--space-2);
+}
+
+.imp-player-chip {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-canvas);
+  font-weight: 700;
+}
+
+.imp-vote-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: var(--space-3);
+}
+
+.imp-vote-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 2px solid var(--border-ink);
+  border-radius: var(--radius-md);
+  background: var(--bg-canvas);
+  box-shadow: var(--shadow-token-sm);
+  cursor: pointer;
+}
+
+.imp-vote-card:hover {
+  background: var(--state-danger-soft);
+}
+
+.imp-vote-name {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.imp-guess-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.imp-notice {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  border: 2px solid var(--accent-gold);
+  background: var(--accent-gold-soft);
+  font-weight: 700;
+}
+
+.imp-end-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}

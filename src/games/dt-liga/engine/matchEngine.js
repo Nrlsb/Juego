@@ -8,6 +8,7 @@ import {
   autoPickLineup,
   calculateClubRatings,
   clamp,
+  isPlayerAvailable,
 } from './squadBuilder.js';
 
 function pickWeightedPlayer(players, weightFn) {
@@ -34,7 +35,7 @@ function cloneSideTeam(club) {
 
   formation.slots.forEach((slot, idx) => {
     const p = playerMap.get(lineup.starters[idx]);
-    if (p && !used.has(p.id)) {
+    if (p && !used.has(p.id) && isPlayerAvailable(p)) {
       used.add(p.id);
       starters.push({
         ...p,
@@ -46,17 +47,23 @@ function cloneSideTeam(club) {
         injured: false,
         goals: 0,
         assists: 0,
+        saves: 0,
+        liveRating: 6.3,
       });
     }
   });
 
-  // Fallback si algún titular faltara
+  // Fallback si algún titular faltara o estuviera sancionado/lesionado (prioriza disponibles)
   if (starters.length < 11) {
-    for (const p of club.players) {
+    const fallbackPool = [
+      ...club.players.filter(isPlayerAvailable),
+      ...club.players.filter((p) => !isPlayerAvailable(p)),
+    ];
+    for (const p of fallbackPool) {
       if (starters.length >= 11) break;
       if (!used.has(p.id)) {
         used.add(p.id);
-        const slot = formation.slots[starters.length] || { pos: p.pos, role: p.pos };
+        const slot = formation.slots[starters.length] || { pos: p.pos, role: p.role || p.pos };
         starters.push({
           ...p,
           slotPos: slot.pos,
@@ -67,6 +74,8 @@ function cloneSideTeam(club) {
           injured: false,
           goals: 0,
           assists: 0,
+          saves: 0,
+          liveRating: 6.3,
         });
       }
     }
@@ -83,6 +92,8 @@ function cloneSideTeam(club) {
       injured: false,
       goals: 0,
       assists: 0,
+      saves: 0,
+      liveRating: 6.3,
     }));
 
   return {
@@ -105,7 +116,32 @@ function cloneSideTeam(club) {
   };
 }
 
-function computeLiveTeamStrength(sideTeam, isHome, isKnockout) {
+function computePlayerAttrScore(p, slotPos, mentalityId, pressingId) {
+  const s = p.stats || {};
+  const pac = Number(s.pac ?? p.ovr);
+  const sho = Number(s.sho ?? p.ovr);
+  const pas = Number(s.pas ?? p.ovr);
+  const dri = Number(s.dri ?? p.ovr);
+  const def = Number(s.def ?? p.ovr);
+  const phy = Number(s.phy ?? p.ovr);
+
+  if (slotPos === 'GK') return def * 0.65 + phy * 0.35;
+  if (slotPos === 'DEF') return def * 0.55 + phy * 0.3 + pac * 0.15;
+  if (slotPos === 'MID') {
+    if (pressingId === 'high') return pas * 0.42 + dri * 0.25 + def * 0.18 + phy * 0.15;
+    return pas * 0.45 + dri * 0.3 + sho * 0.15 + def * 0.1;
+  }
+  if (mentalityId === 'counter') return pac * 0.4 + sho * 0.38 + dri * 0.22;
+  return sho * 0.45 + pac * 0.3 + dri * 0.25;
+}
+
+function adjustLiveRating(player, delta) {
+  if (!player) return;
+  const cur = typeof player.liveRating === 'number' ? player.liveRating : 6.3;
+  player.liveRating = Math.round(clamp(cur + delta, 4.5, 10) * 10) / 10;
+}
+
+function computeLiveTeamStrength(sideTeam, isHome, isKnockout, trainingMods = null) {
   const active = sideTeam.starters.filter((p) => !p.sentOff);
   const mentality = MENTALITIES[sideTeam.tactics.mentality] || MENTALITIES.balanced;
   const pressing = PRESSING_STYLES[sideTeam.tactics.pressing] || PRESSING_STYLES.medium;
@@ -122,7 +158,10 @@ function computeLiveTeamStrength(sideTeam, isHome, isKnockout) {
     const compat = getRoleSlotCompatibility(p.role, p.pos, p.slotRole, p.slotPos);
     const stamFactor = 0.68 + (clamp(p.matchStamina, 15, 100) / 100) * 0.32;
     const moraleFactor = 0.94 + (clamp(p.morale, 20, 100) / 100) * 0.08;
-    const eff = p.ovr * compat * stamFactor * moraleFactor;
+    const injuryPenalty = p.injured ? 0.55 : 1.0;
+    const attrScore = computePlayerAttrScore(p, p.slotPos, mentality.id, pressing.id);
+    const baseSkill = p.ovr * 0.72 + attrScore * 0.28;
+    const eff = baseSkill * compat * stamFactor * moraleFactor * injuryPenalty;
 
     if (p.slotPos === 'GK') {
       gkScore = eff;
@@ -144,15 +183,18 @@ function computeLiveTeamStrength(sideTeam, isHome, isKnockout) {
 
   const redPenalty = Math.max(0.55, 1 - sideTeam.sentOffCount * 0.13);
   const homeBonus = isHome && !isKnockout ? 1.032 : isHome ? 1.015 : 1.0;
+  const trainAtk = trainingMods?.atkMult || 1;
+  const trainDef = trainingMods?.defMult || 1;
 
-  const atk = (atkN ? atkSum / atkN : baseOverall) * mentality.atk * redPenalty * homeBonus;
+  const atk = (atkN ? atkSum / atkN : baseOverall) * mentality.atk * redPenalty * homeBonus * trainAtk;
   const mid = (midN ? midSum / midN : baseOverall) * mentality.mid * pressing.midBonus * redPenalty * homeBonus;
   const def =
     ((defN ? defSum / defN : baseOverall) * 0.72 + gkScore * 0.28) *
     mentality.def *
     pressing.defBonus *
     redPenalty *
-    homeBonus;
+    homeBonus *
+    trainDef;
 
   return {
     atk,
@@ -181,19 +223,28 @@ export function createLiveMatch(fixture, homeClub, awayClub, options = {}) {
     userClubId = null,
     label = null,
     autoSubsForUser = false,
+    interactivePenalties = false,
+    isDerby = false,
+    homeTraining = null,
+    awayTraining = null,
   } = options;
   return {
     fixtureId: fixture.id,
     round: fixture.round,
     label: label || `Fecha ${fixture.round}`,
     isKnockout,
+    isDerby: Boolean(isDerby),
+    interactivePenalties: Boolean(interactivePenalties),
+    homeTraining,
+    awayTraining,
     userClubId,
     autoSubsForUser: Boolean(autoSubsForUser),
     minute: 0,
-    phase: 'first_half', // 'first_half' | 'halftime' | 'second_half' | 'finished'
+    phase: 'first_half', // 'first_half' | 'halftime' | 'second_half' | 'penalties' | 'finished'
     homeGoals: 0,
     awayGoals: 0,
     penalties: null,
+    penaltyShootout: null,
     home: cloneSideTeam(homeClub),
     away: cloneSideTeam(awayClub),
     stats: {
@@ -256,6 +307,59 @@ export function makeLiveSubstitution(liveMatch, sideKey, outPlayerId, inPlayerId
 export function updateLiveTactics(liveMatch, sideKey, patch) {
   const team = liveMatch[sideKey];
   if (!team) return false;
+  if (patch.formation && FORMATIONS[patch.formation] && patch.formation !== team.tactics.formation) {
+    const newFormation = FORMATIONS[patch.formation];
+    team.tactics.formation = newFormation.id;
+    const assigned = new Set();
+    const newSlotAssignments = new Map();
+
+    // Asignar primero al arquero en slot GK y luego los de campo por compatibilidad
+    newFormation.slots.forEach((slot, sIdx) => {
+      if (slot.pos === 'GK') {
+        const gk =
+          team.starters.find((p) => !assigned.has(p.id) && p.pos === 'GK') ||
+          team.starters.find((p) => !assigned.has(p.id));
+        if (gk) {
+          assigned.add(gk.id);
+          newSlotAssignments.set(gk.id, { slotPos: slot.pos, slotRole: slot.role, sIdx });
+        }
+      }
+    });
+
+    newFormation.slots.forEach((slot, sIdx) => {
+      if (slot.pos === 'GK') return;
+      const candidates = team.starters
+        .filter((p) => !assigned.has(p.id))
+        .sort(
+          (a, b) =>
+            getRoleSlotCompatibility(b.role, b.pos, slot.role, slot.pos) -
+            getRoleSlotCompatibility(a.role, a.pos, slot.role, slot.pos)
+        );
+      if (candidates[0]) {
+        assigned.add(candidates[0].id);
+        newSlotAssignments.set(candidates[0].id, { slotPos: slot.pos, slotRole: slot.role, sIdx });
+      }
+    });
+
+    team.starters.forEach((p) => {
+      const target = newSlotAssignments.get(p.id);
+      if (target) {
+        p.slotPos = target.slotPos;
+        p.slotRole = target.slotRole;
+      }
+    });
+    team.starters.sort(
+      (a, b) =>
+        (newSlotAssignments.get(a.id)?.sIdx ?? 99) - (newSlotAssignments.get(b.id)?.sIdx ?? 99)
+    );
+
+    liveMatch.events.push({
+      minute: liveMatch.minute,
+      type: 'tactic',
+      side: sideKey,
+      text: `Ajuste táctico en ${team.shortName}: pasa a formar ${newFormation.id}.`,
+    });
+  }
   if (patch.mentality && MENTALITIES[patch.mentality]) {
     team.tactics.mentality = patch.mentality;
   }
@@ -317,18 +421,154 @@ function drainStamina(team) {
   for (const p of team.starters) {
     if (p.sentOff) continue;
     const baseDrain = p.slotPos === 'GK' ? 0.08 : p.slotPos === 'MID' ? 0.37 : 0.31;
-    p.matchStamina = clamp(p.matchStamina - baseDrain * drainFactor, 18, 100);
+    const phyVal = Number(p.stats?.phy ?? p.ovr ?? 70);
+    const phyFactor = clamp(1.14 - (phyVal / 100) * 0.26, 0.84, 1.08);
+    const injMult = p.injured ? 1.25 : 1.0;
+    p.matchStamina = clamp(p.matchStamina - baseDrain * drainFactor * phyFactor * injMult, 18, 100);
   }
 }
 
+function buildPenaltyTakers(team) {
+  const active = team.starters.filter((p) => !p.sentOff);
+  const outfield = active
+    .filter((p) => p.slotPos !== 'GK')
+    .sort((a, b) => {
+      const sa = Number(a.stats?.sho ?? a.ovr) * 0.65 + a.ovr * 0.35;
+      const sb = Number(b.stats?.sho ?? b.ovr) * 0.65 + b.ovr * 0.35;
+      return sb - sa;
+    });
+  const gk = active.filter((p) => p.slotPos === 'GK');
+  return [...outfield, ...gk].map((p) => ({
+    id: p.id,
+    name: p.name,
+    sho: Number(p.stats?.sho ?? p.ovr),
+  }));
+}
+
+export function initPenaltyShootout(liveMatch) {
+  if (liveMatch.penaltyShootout) return liveMatch;
+  liveMatch.penaltyShootout = {
+    homeScore: 0,
+    awayScore: 0,
+    homeKicks: [],
+    awayKicks: [],
+    turn: 'home',
+    kickIndexHome: 0,
+    kickIndexAway: 0,
+    homeTakers: buildPenaltyTakers(liveMatch.home),
+    awayTakers: buildPenaltyTakers(liveMatch.away),
+    finished: false,
+  };
+  liveMatch.phase = 'penalties';
+  liveMatch.events.push({
+    minute: 120,
+    type: 'penalties_start',
+    side: 'neutral',
+    text: `Final del alargue (${liveMatch.homeGoals}-${liveMatch.awayGoals}). ¡Se define por penales!`,
+  });
+  return liveMatch;
+}
+
+export function stepPenaltyKick(liveMatch) {
+  const ps = liveMatch.penaltyShootout;
+  if (!ps || ps.finished) return { liveMatch, scored: false, finished: true };
+
+  const side = ps.turn;
+  const takers = side === 'home' ? ps.homeTakers : ps.awayTakers;
+  const idx = side === 'home' ? ps.kickIndexHome : ps.kickIndexAway;
+  const taker = takers[idx % Math.max(1, takers.length)] || { name: 'Jugador', sho: 70 };
+
+  const oppTeam = side === 'home' ? liveMatch.away : liveMatch.home;
+  const oppGk = oppTeam.starters.find((p) => p.slotPos === 'GK' && !p.sentOff) || oppTeam.starters[0];
+  const gkDef = Number(oppGk?.stats?.def ?? oppGk?.ovr ?? 70);
+  const prob = clamp(0.74 + (taker.sho - gkDef) * 0.004, 0.56, 0.9);
+  const scored = Math.random() < prob;
+
+  const entry = { takerName: taker.name, scored };
+  if (side === 'home') {
+    ps.homeKicks.push(entry);
+    if (scored) ps.homeScore += 1;
+    ps.kickIndexHome += 1;
+    ps.turn = 'away';
+  } else {
+    ps.awayKicks.push(entry);
+    if (scored) ps.awayScore += 1;
+    ps.kickIndexAway += 1;
+    ps.turn = 'home';
+  }
+
+  const teamShort = side === 'home' ? liveMatch.home.shortName : liveMatch.away.shortName;
+  liveMatch.events.push({
+    minute: 120,
+    type: 'penalty_kick',
+    side,
+    text: scored
+      ? `¡GOL de penal de ${taker.name} (${teamShort})! (${ps.homeScore}-${ps.awayScore})`
+      : `¡FALLÓ ${taker.name} (${teamShort})! Atajó o afuera. (${ps.homeScore}-${ps.awayScore})`,
+  });
+
+  const hLen = ps.homeKicks.length;
+  const aLen = ps.awayKicks.length;
+  let isOver = false;
+  if (hLen <= 5 && aLen <= 5) {
+    const hRem = 5 - hLen;
+    const aRem = 5 - aLen;
+    if (ps.homeScore > ps.awayScore + aRem || ps.awayScore > ps.homeScore + hRem) {
+      isOver = true;
+    } else if (hLen === 5 && aLen === 5 && ps.homeScore !== ps.awayScore) {
+      isOver = true;
+    }
+  } else if (hLen === aLen && ps.homeScore !== ps.awayScore) {
+    isOver = true;
+  }
+
+  if (isOver) {
+    ps.finished = true;
+    liveMatch.penalties = {
+      home: ps.homeScore,
+      away: ps.awayScore,
+      homeKicks: ps.homeKicks,
+      awayKicks: ps.awayKicks,
+    };
+    const winnerName = ps.homeScore > ps.awayScore ? liveMatch.home.name : liveMatch.away.name;
+    liveMatch.events.push({
+      minute: 120,
+      type: 'penalties',
+      side: ps.homeScore > ps.awayScore ? 'home' : 'away',
+      text: `Definición por penales: ${liveMatch.home.shortName} ${ps.homeScore} - ${ps.awayScore} ${liveMatch.away.shortName}. ¡Avanza ${winnerName}!`,
+    });
+    liveMatch.phase = 'finished';
+    liveMatch.events.push({
+      minute: 120,
+      type: 'fulltime',
+      side: 'neutral',
+      text: `Final del partido: ${liveMatch.home.shortName} ${liveMatch.homeGoals} - ${liveMatch.awayGoals} ${liveMatch.away.shortName}.`,
+    });
+  }
+
+  return { liveMatch, scored, finished: isOver };
+}
+
+export function resolvePenaltiesInstant(liveMatch) {
+  if (!liveMatch.penaltyShootout) {
+    initPenaltyShootout(liveMatch);
+  }
+  let guard = 0;
+  while (liveMatch.penaltyShootout && !liveMatch.penaltyShootout.finished && guard < 40) {
+    guard += 1;
+    stepPenaltyKick(liveMatch);
+  }
+  return liveMatch;
+}
+
 function resolveKnockoutIfTied(liveMatch) {
-  if (!liveMatch.isKnockout || liveMatch.homeGoals !== liveMatch.awayGoals) return;
+  if (!liveMatch.isKnockout || liveMatch.homeGoals !== liveMatch.awayGoals) return false;
 
   // Simular alargue compacto (minutos 91..120)
   for (let m = 91; m <= 120; m += 1) {
     liveMatch.minute = m;
-    const homeStr = computeLiveTeamStrength(liveMatch.home, true, true);
-    const awayStr = computeLiveTeamStrength(liveMatch.away, false, true);
+    const homeStr = computeLiveTeamStrength(liveMatch.home, true, true, liveMatch.homeTraining);
+    const awayStr = computeLiveTeamStrength(liveMatch.away, false, true, liveMatch.awayTraining);
     if (Math.random() < 0.032) {
       const homeTurn = Math.random() < homeStr.mid / (homeStr.mid + awayStr.mid);
       const atkKey = homeTurn ? 'home' : 'away';
@@ -339,10 +579,11 @@ function resolveKnockoutIfTied(liveMatch) {
       if (Math.random() < goalProb) {
         const activeAtk = atkTeam.starters.filter((p) => !p.sentOff && p.slotPos !== 'GK');
         const scorer = pickWeightedPlayer(activeAtk, (p) =>
-          p.slotPos === 'FWD' ? 4 : p.slotPos === 'MID' ? 2 : 0.6
+          (p.slotPos === 'FWD' ? 4 : p.slotPos === 'MID' ? 2 : 0.6) * (0.7 + Number(p.stats?.sho ?? 70) / 200)
         );
         if (scorer) {
           scorer.goals += 1;
+          adjustLiveRating(scorer, 0.9);
           if (atkKey === 'home') liveMatch.homeGoals += 1;
           else liveMatch.awayGoals += 1;
           liveMatch.events.push({
@@ -358,33 +599,18 @@ function resolveKnockoutIfTied(liveMatch) {
   }
 
   if (liveMatch.homeGoals === liveMatch.awayGoals) {
-    const hRatings = computeLiveTeamStrength(liveMatch.home, true, true);
-    const aRatings = computeLiveTeamStrength(liveMatch.away, false, true);
-    let hPen = 0;
-    let aPen = 0;
-    for (let i = 0; i < 5; i += 1) {
-      if (Math.random() < clamp(0.75 + (hRatings.atk - aRatings.gk) * 0.004, 0.62, 0.88)) hPen += 1;
-      if (Math.random() < clamp(0.75 + (aRatings.atk - hRatings.gk) * 0.004, 0.62, 0.88)) aPen += 1;
+    initPenaltyShootout(liveMatch);
+    if (!liveMatch.interactivePenalties) {
+      resolvePenaltiesInstant(liveMatch);
+      return false;
     }
-    while (hPen === aPen) {
-      const hs = Math.random() < 0.76;
-      const as = Math.random() < 0.76;
-      if (hs) hPen += 1;
-      if (as) aPen += 1;
-    }
-    liveMatch.penalties = { home: hPen, away: aPen };
-    const winnerName = hPen > aPen ? liveMatch.home.name : liveMatch.away.name;
-    liveMatch.events.push({
-      minute: 120,
-      type: 'penalties',
-      side: hPen > aPen ? 'home' : 'away',
-      text: `Definición por penales: ${liveMatch.home.shortName} ${hPen} - ${aPen} ${liveMatch.away.shortName}. ¡Avanza ${winnerName}!`,
-    });
+    return true; // Pausa en phase === 'penalties' para tanda interactiva
   }
+  return false;
 }
 
 export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
-  if (liveMatch.phase === 'finished') return liveMatch;
+  if (liveMatch.phase === 'finished' || liveMatch.phase === 'penalties') return liveMatch;
 
   if (liveMatch.phase === 'halftime') {
     liveMatch.phase = 'second_half';
@@ -403,14 +629,17 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
 
   for (let i = 0; i < minutesToAdvance; i += 1) {
     if (liveMatch.minute >= 90) {
-      resolveKnockoutIfTied(liveMatch);
-      liveMatch.phase = 'finished';
-      liveMatch.events.push({
-        minute: liveMatch.minute,
-        type: 'fulltime',
-        side: 'neutral',
-        text: `Final del partido: ${liveMatch.home.shortName} ${liveMatch.homeGoals} - ${liveMatch.awayGoals} ${liveMatch.away.shortName}.`,
-      });
+      const pausedForPenalties = resolveKnockoutIfTied(liveMatch);
+      if (pausedForPenalties) break;
+      if (liveMatch.phase !== 'finished') {
+        liveMatch.phase = 'finished';
+        liveMatch.events.push({
+          minute: liveMatch.minute,
+          type: 'fulltime',
+          side: 'neutral',
+          text: `Final del partido: ${liveMatch.home.shortName} ${liveMatch.homeGoals} - ${liveMatch.awayGoals} ${liveMatch.away.shortName}.`,
+        });
+      }
       break;
     }
 
@@ -422,14 +651,22 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
     maybeAiSubstitute(liveMatch, 'home');
     maybeAiSubstitute(liveMatch, 'away');
 
-    const homeStr = computeLiveTeamStrength(liveMatch.home, true, liveMatch.isKnockout);
-    const awayStr = computeLiveTeamStrength(liveMatch.away, false, liveMatch.isKnockout);
+    const homeStr = computeLiveTeamStrength(liveMatch.home, true, liveMatch.isKnockout, liveMatch.homeTraining);
+    const awayStr = computeLiveTeamStrength(liveMatch.away, false, liveMatch.isKnockout, liveMatch.awayTraining);
 
     const homeMidShare = clamp(homeStr.mid / (homeStr.mid + awayStr.mid), 0.3, 0.7);
     if (Math.random() < homeMidShare) {
       liveMatch.stats.homePossessionTicks += 1;
     } else {
       liveMatch.stats.awayPossessionTicks += 1;
+    }
+
+    // Pequeño ajuste de nota por dominio cada 15 min
+    if (min % 15 === 0) {
+      const domSide = homeMidShare >= 0.5 ? liveMatch.home : liveMatch.away;
+      domSide.starters.forEach((p) => {
+        if (!p.sentOff) adjustLiveRating(p, 0.05);
+      });
     }
 
     // Probabilidad de jugada de ataque en este minuto (~25% por minuto)
@@ -446,8 +683,20 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
       const outfieldAtk = activeAtk.filter((p) => p.slotPos !== 'GK');
       const gkDef = defTeam.starters.find((p) => p.slotPos === 'GK' && !p.sentOff);
 
+      const shooter = pickWeightedPlayer(outfieldAtk, (p) => {
+        const roleBase = p.slotPos === 'FWD' ? 4.4 : p.slotPos === 'MID' ? 2.1 : 0.5;
+        const shoFactor = 0.65 + (Number(p.stats?.sho ?? p.ovr) / 100) * 0.6;
+        return roleBase * shoFactor;
+      });
+
+      const shooterSho = Number(shooter?.stats?.sho ?? shooter?.ovr ?? 70);
+      const gkDefStat = Number(gkDef?.stats?.def ?? gkDef?.ovr ?? 70);
       const diff = atkStr.atk - defStr.def;
-      const shotQuality = clamp(0.11 + diff * 0.0055, 0.045, 0.25);
+      const shotQuality = clamp(
+        0.11 + diff * 0.0055 + (shooterSho - gkDefStat) * 0.0014,
+        0.045,
+        0.26
+      );
 
       if (atkKey === 'home') {
         liveMatch.stats.homeShots += 1;
@@ -462,20 +711,28 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
       const onTargetProb = clamp(0.45 + diff * 0.006, 0.28, 0.65);
 
       if (roll < goalProb) {
-        const scorer = pickWeightedPlayer(outfieldAtk, (p) =>
-          p.slotPos === 'FWD' ? 4.5 : p.slotPos === 'MID' ? 2.1 : 0.5
-        );
+        const scorer = shooter;
         const assisters = outfieldAtk.filter((p) => p.id !== scorer?.id);
         const assister =
           Math.random() < 0.72
-            ? pickWeightedPlayer(assisters, (p) =>
-                p.slotPos === 'MID' ? 3.2 : p.slotPos === 'FWD' ? 2.3 : 1.0
-              )
+            ? pickWeightedPlayer(assisters, (p) => {
+                const base = p.slotPos === 'MID' ? 3.2 : p.slotPos === 'FWD' ? 2.3 : 1.0;
+                const pasFactor = 0.65 + (Number(p.stats?.pas ?? p.ovr) / 100) * 0.6;
+                return base * pasFactor;
+              })
             : null;
 
         if (scorer) {
           scorer.goals += 1;
-          if (assister) assister.assists += 1;
+          adjustLiveRating(scorer, 0.9);
+          if (assister) {
+            assister.assists += 1;
+            adjustLiveRating(assister, 0.5);
+          }
+          if (gkDef) adjustLiveRating(gkDef, -0.2);
+          defTeam.starters
+            .filter((p) => !p.sentOff && p.slotPos === 'DEF')
+            .forEach((d) => adjustLiveRating(d, -0.15));
 
           if (atkKey === 'home') {
             liveMatch.homeGoals += 1;
@@ -501,9 +758,6 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
           liveMatch.stats.awayOnTarget += 1;
         }
 
-        const shooter = pickWeightedPlayer(outfieldAtk, (p) =>
-          p.slotPos === 'FWD' ? 3.5 : p.slotPos === 'MID' ? 2 : 0.6
-        );
         if (Math.random() < 0.14) {
           liveMatch.events.push({
             minute: min,
@@ -514,6 +768,10 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
         } else if (Math.random() < 0.42) {
           if (atkKey === 'home') liveMatch.stats.homeCorners += 1;
           else liveMatch.stats.awayCorners += 1;
+          if (gkDef) {
+            gkDef.saves = (gkDef.saves || 0) + 1;
+            adjustLiveRating(gkDef, 0.25);
+          }
           liveMatch.events.push({
             minute: min,
             type: 'save',
@@ -529,7 +787,10 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
       const sideKey = Math.random() < 0.5 ? 'home' : 'away';
       const team = liveMatch[sideKey];
       const str = sideKey === 'home' ? homeStr : awayStr;
-      const cardMult = str.mentality.cardMult * str.pressing.cardMult;
+      const derbyCardMult = liveMatch.isDerby ? 1.12 : 1.0;
+      const cardMult = str.mentality.cardMult * str.pressing.cardMult * derbyCardMult;
+      const trainMeta = sideKey === 'home' ? liveMatch.homeTraining : liveMatch.awayTraining;
+      const injuryMult = trainMeta?.injuryMult ?? 1.0;
 
       if (Math.random() < 0.88 * cardMult) {
         const eligible = team.starters.filter((p) => !p.sentOff && p.slotPos !== 'GK');
@@ -539,6 +800,7 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
         if (player) {
           if (Math.random() < 0.04) {
             player.sentOff = true;
+            adjustLiveRating(player, -1.5);
             team.sentOffCount += 1;
             if (sideKey === 'home') liveMatch.stats.homeRed += 1;
             else liveMatch.stats.awayRed += 1;
@@ -551,10 +813,12 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
             });
           } else {
             player.matchYellow += 1;
+            adjustLiveRating(player, -0.3);
             if (sideKey === 'home') liveMatch.stats.homeYellow += 1;
             else liveMatch.stats.awayYellow += 1;
             if (player.matchYellow >= 2) {
               player.sentOff = true;
+              adjustLiveRating(player, -1.2);
               team.sentOffCount += 1;
               if (sideKey === 'home') liveMatch.stats.homeRed += 1;
               else liveMatch.stats.awayRed += 1;
@@ -576,9 +840,9 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
             }
           }
         }
-      } else if (Math.random() < 0.18) {
+      } else if (Math.random() < 0.18 * injuryMult) {
         // Lesión muscular ocasional
-        const eligible = team.starters.filter((p) => !p.sentOff && p.slotPos !== 'GK');
+        const eligible = team.starters.filter((p) => !p.sentOff && p.slotPos !== 'GK' && !p.injured);
         const injuredPlayer = pickWeightedPlayer(eligible, (p) => (p.matchStamina < 60 ? 3 : 1));
         if (injuredPlayer) {
           injuredPlayer.injured = true;
@@ -587,7 +851,7 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
             type: 'injury',
             side: sideKey,
             playerId: injuredPlayer.id,
-            text: `Molestia física para ${injuredPlayer.name} (${team.shortName}), termina el partido tocado.`,
+            text: `Molestia física para ${injuredPlayer.name} (${team.shortName}), rinde mermado hasta que lo reemplacen.`,
           });
         }
       }
@@ -605,14 +869,17 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
     }
 
     if (min === 90) {
-      resolveKnockoutIfTied(liveMatch);
-      liveMatch.phase = 'finished';
-      liveMatch.events.push({
-        minute: liveMatch.minute,
-        type: 'fulltime',
-        side: 'neutral',
-        text: `Final del partido: ${liveMatch.home.shortName} ${liveMatch.homeGoals} - ${liveMatch.awayGoals} ${liveMatch.away.shortName}.`,
-      });
+      const pausedForPenalties = resolveKnockoutIfTied(liveMatch);
+      if (pausedForPenalties) break;
+      if (liveMatch.phase !== 'finished') {
+        liveMatch.phase = 'finished';
+        liveMatch.events.push({
+          minute: liveMatch.minute,
+          type: 'fulltime',
+          side: 'neutral',
+          text: `Final del partido: ${liveMatch.home.shortName} ${liveMatch.homeGoals} - ${liveMatch.awayGoals} ${liveMatch.away.shortName}.`,
+        });
+      }
       break;
     }
   }
@@ -621,7 +888,10 @@ export function stepLiveMatch(liveMatch, minutesToAdvance = 1) {
 }
 
 export function simulateInstantMatch(fixture, homeClub, awayClub, options = {}) {
-  const match = createLiveMatch(fixture, homeClub, awayClub, options);
+  const match = createLiveMatch(fixture, homeClub, awayClub, {
+    ...options,
+    interactivePenalties: false,
+  });
   stepLiveMatch(match, 95);
   if (match.phase !== 'finished') {
     stepLiveMatch(match, 95);
@@ -708,15 +978,15 @@ export function applyMatchResultToDivision(division, fixtureId, liveMatch) {
         if (player.pos === 'GK' && goalsAgainst === 0) {
           player.seasonStats.cleanSheets += 1;
         }
-        const matchRating = clamp(
-          6.4 +
-            (won ? 0.6 : drew ? 0.1 : -0.4) +
-            (playedInfo.goals || 0) * 0.9 +
-            (playedInfo.assists || 0) * 0.5 -
-            (playedInfo.sentOff ? 1.5 : 0),
-          4.5,
-          10
-        );
+        const baseMatchRating =
+          typeof playedInfo.liveRating === 'number'
+            ? playedInfo.liveRating + (won ? 0.4 : drew ? 0.1 : -0.3)
+            : 6.4 +
+              (won ? 0.6 : drew ? 0.1 : -0.4) +
+              (playedInfo.goals || 0) * 0.9 +
+              (playedInfo.assists || 0) * 0.5 -
+              (playedInfo.sentOff ? 1.5 : 0);
+        const matchRating = clamp(Math.round(baseMatchRating * 10) / 10, 4.5, 10);
         player.seasonStats.ratingSum = Math.round((player.seasonStats.ratingSum + matchRating) * 10) / 10;
       } else {
         // Descanso y recuperación para los que no jugaron

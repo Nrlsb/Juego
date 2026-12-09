@@ -17,6 +17,8 @@ export const ROLE_META = {
   DFC: { code: 'DFC', pos: 'DEF', label: 'Defensor Central' },
   LI: { code: 'LI', pos: 'DEF', label: 'Lateral Izquierdo' },
   LD: { code: 'LD', pos: 'DEF', label: 'Lateral Derecho' },
+  CI: { code: 'CI', pos: 'MID', label: 'Carrilero Izquierdo' },
+  CD: { code: 'CD', pos: 'MID', label: 'Carrilero Derecho' },
   MCD: { code: 'MCD', pos: 'MID', label: 'Mediocentro Defensivo' },
   MC: { code: 'MC', pos: 'MID', label: 'Mediocampista Central' },
   MCO: { code: 'MCO', pos: 'MID', label: 'Enganche / Mediapunta' },
@@ -32,14 +34,16 @@ export const ROLE_ORDER = {
   DFC: 1,
   LI: 2,
   LD: 3,
-  MCD: 4,
-  MC: 5,
-  MCO: 6,
-  MI: 7,
-  MD: 8,
-  EI: 9,
-  ED: 10,
-  DC: 11,
+  CI: 4,
+  CD: 5,
+  MCD: 6,
+  MC: 7,
+  MCO: 8,
+  MI: 9,
+  MD: 10,
+  EI: 11,
+  ED: 12,
+  DC: 13,
 };
 
 export const POS_DEFAULT_ROLE = {
@@ -94,6 +98,16 @@ export function getRoleSlotCompatibility(playerRole, playerPos, slotRole, slotPo
   const pairMap = {
     'LI:CI': 0.98,
     'LD:CD': 0.98,
+    'CI:LI': 0.97,
+    'CD:LD': 0.97,
+    'MI:CI': 0.96,
+    'MD:CD': 0.96,
+    'CI:MI': 0.96,
+    'CD:MD': 0.96,
+    'EI:CI': 0.91,
+    'ED:CD': 0.91,
+    'CI:CD': 0.90,
+    'CD:CI': 0.90,
     'LI:LD': 0.91,
     'LD:LI': 0.91,
     'LI:MI': 0.9,
@@ -501,6 +515,8 @@ export const COUNTRY_NATS = {
   ger: 'GER',
   fra: 'FRA',
   por: 'POR',
+  ned: 'NED',
+  sco: 'SCO',
 };
 
 export const NAME_POOLS = {
@@ -551,5 +567,13 @@ export const NAME_POOLS = {
   por: {
     first: ['Diogo', 'João', 'Tiago', 'Pedro', 'Rafael', 'Gonçalo', 'Bruno', 'André', 'Francisco', 'Duarte', 'Rodrigo', 'Martim', 'Vasco', 'Afonso'],
     last: ['Silva', 'Santos', 'Ferreira', 'Pereira', 'Oliveira', 'Costa', 'Rodrigues', 'Martins', 'Jesus', 'Sousa', 'Fernandes', 'Gonçalves', 'Gomes', 'Lopes'],
+  },
+  ned: {
+    first: ['Daan', 'Sem', 'Lucas', 'Levi', 'Bram', 'Noah', 'Luuk', 'Milan', 'Tijn', 'Thijs', 'Jesse', 'Ruben', 'Sven', 'Stijn'],
+    last: ['De Jong', 'Jansen', 'De Vries', 'Van Dijk', 'Bakker', 'Visser', 'Smit', 'Meijer', 'De Boer', 'Mulder', 'De Groot', 'Bos', 'Vos', 'Peters'],
+  },
+  sco: {
+    first: ['Callum', 'Liam', 'Jack', 'Lewis', 'Fraser', 'Rory', 'Euan', 'Kieran', 'Jamie', 'Cameron', 'Scott', 'Craig', 'Aidan', 'Ross'],
+    last: ['MacLeod', 'Campbell', 'Stewart', 'Robertson', 'Thomson', 'Anderson', 'MacDonald', 'Scott', 'Reid', 'Murray', 'Ross', 'Fraser', 'Gordon', 'Graham'],
   },
 };

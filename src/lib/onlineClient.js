@@ -1,4 +1,5 @@
 import { supabase } from './supabaseClient.js';
+import { getAccessToken } from './authClient.js';
 
 const SESSION_STORAGE_KEY = 'la_mesa_online_session_v1';
 
@@ -35,9 +36,15 @@ export function clearStoredOnlineSession() {
 }
 
 async function callRoomsApi(payload) {
+  const token = await getAccessToken();
+  const headers = { 'Content-Type': 'application/json' };
+  if (token) {
+    headers.Authorization = `Bearer ${token}`;
+  }
+
   const response = await fetch('/api/rooms', {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
+    headers,
     body: JSON.stringify(payload),
   });
 
@@ -80,6 +87,35 @@ export async function joinOnlineRoom({ code, playerName }) {
     playerToken: res.playerToken,
   });
   return res;
+}
+
+export async function rejoinSavedOnlineRoom({ code, playerName }) {
+  const res = await callRoomsApi({ op: 'rejoin_saved', code, playerName });
+  saveStoredOnlineSession({
+    code: res.code,
+    playerId: res.playerId,
+    playerToken: res.playerToken,
+  });
+  return res;
+}
+
+export async function listSavedOnlineRooms() {
+  try {
+    const res = await callRoomsApi({ op: 'list_saved_rooms' });
+    return Array.isArray(res.rooms) ? res.rooms : [];
+  } catch {
+    return [];
+  }
+}
+
+export async function saveOnlineRoom(session, label = '') {
+  return callRoomsApi({
+    op: 'save_room',
+    code: session.code,
+    playerId: session.playerId,
+    playerToken: session.playerToken,
+    label,
+  });
 }
 
 export async function fetchOnlineRoomState(session) {
@@ -154,7 +190,10 @@ export async function leaveOnlineRoom(session) {
   }
 }
 
-export function subscribeToOnlineRoom(code, { onSignal, onClosed, onPoll }) {
+export function subscribeToOnlineRoom(
+  code,
+  { playerId, playerName, onSignal, onClosed, onPoll, onPresence, onReaction }
+) {
   let channel = null;
   let isSubscribed = false;
 
@@ -166,7 +205,12 @@ export function subscribeToOnlineRoom(code, { onSignal, onClosed, onPoll }) {
 
   if (supabase && code) {
     channel = supabase
-      .channel(`room-signal-${code}`)
+      .channel(`room-signal-${code}`, {
+        config: {
+          presence: { key: playerId || 'anon' },
+          broadcast: { self: true },
+        },
+      })
       .on(
         'postgres_changes',
         {
@@ -185,15 +229,51 @@ export function subscribeToOnlineRoom(code, { onSignal, onClosed, onPoll }) {
           }
         }
       )
+      .on('presence', { event: 'sync' }, () => {
+        try {
+          const state = channel.presenceState();
+          const ids = Object.keys(state || {});
+          onPresence?.(ids);
+        } catch {
+          // Ignorar error de presencia
+        }
+      })
+      .on('broadcast', { event: 'reaction' }, ({ payload }) => {
+        if (payload?.emoji) {
+          onReaction?.(payload);
+        }
+      })
       .subscribe((status) => {
         isSubscribed = status === 'SUBSCRIBED';
+        if (isSubscribed && playerId) {
+          void channel.track({
+            playerId,
+            playerName: playerName || 'Jugador',
+            onlineAt: new Date().toISOString(),
+          });
+        }
       });
   }
 
-  return () => {
-    window.clearInterval(fallbackTimer);
-    if (channel && supabase) {
-      void supabase.removeChannel(channel);
-    }
+  return {
+    sendReaction: (emoji) => {
+      if (!channel || !isSubscribed) return;
+      void channel.send({
+        type: 'broadcast',
+        event: 'reaction',
+        payload: {
+          id: `${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+          emoji,
+          playerId,
+          playerName: playerName || 'Jugador',
+        },
+      });
+    },
+    unsubscribe: () => {
+      window.clearInterval(fallbackTimer);
+      if (channel && supabase) {
+        void supabase.removeChannel(channel);
+      }
+    },
   };
 }

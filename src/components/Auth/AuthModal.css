@@ -1,0 +1,107 @@
+.auth-modal__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.auth-modal__hint {
+  margin: 0;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.auth-modal__profile-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-subtle);
+  border: 2px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.auth-modal__email {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+.auth-modal__tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2);
+}
+
+.auth-modal__tab {
+  padding: 0.55rem 0.75rem;
+  border: 2px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  font-family: inherit;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  cursor: pointer;
+}
+
+.auth-modal__tab.is-active {
+  background: var(--bg-felt);
+  border-color: var(--border-ink);
+  color: var(--ink-on-dark);
+}
+
+.auth-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.auth-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.auth-modal__label {
+  font-weight: 700;
+  font-size: 0.86rem;
+  color: var(--ink-primary);
+}
+
+.auth-modal__input {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 2px solid var(--border-ink);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  font-family: inherit;
+  font-size: 0.96rem;
+  color: var(--ink-primary);
+}
+
+.auth-modal__error {
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--state-danger);
+  background: var(--state-danger-soft);
+  color: var(--state-danger);
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.auth-modal__info {
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--state-success);
+  background: var(--state-success-soft);
+  color: var(--state-success);
+  font-weight: 600;
+  font-size: 0.88rem;
+}
+
+.auth-modal__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  justify-content: space-between;
+}

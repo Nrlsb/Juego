@@ -106,3 +106,17 @@
 .odt-result-row span:first-child {
   text-align: right;
 }
+
+
+.odt-cup-rounds {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: var(--space-4);
+}
+
+.odt-cup-col {
+  padding: var(--space-3);
+  border: 1.5px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+}

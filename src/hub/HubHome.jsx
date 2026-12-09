@@ -1,4 +1,13 @@
-import { Bot, Clock, Dices, Play, ShieldCheck, Sparkles, Users } from 'lucide-react';
+import {
+  Bot,
+  Calendar,
+  Clock,
+  Dices,
+  Play,
+  ShieldCheck,
+  Sparkles,
+  Users,
+} from 'lucide-react';
 import { Card, CardBody, CardFooter } from '../components/ui/Card';
 import { Badge } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
@@ -9,10 +18,13 @@ export function HubHome({
   games,
   onSelectGame,
   initialRoomCode = '',
+  defaultPlayerName = '',
+  savedRooms = [],
   onlineError = '',
   isConnectingOnline = false,
   onCreateOnlineRoom,
   onJoinOnlineRoom,
+  onRejoinSavedRoom,
 }) {
   const playableGames = games.filter((g) => g.status === 'playable');
   const upcomingGames = games.filter((g) => g.status !== 'playable');
@@ -32,8 +44,8 @@ export function HubHome({
           </h1>
           <p className="hub-hero__desc">
             Elegí un juego, sumá a tus amigos en el mismo dispositivo con{' '}
-            <strong>Pasa y juega</strong> o desafiá a los Bots integrados sin
-            registros ni configuraciones complicadas.
+            <strong>Pasa y juega</strong>, conectate por QR en salas online o probá el{' '}
+            <strong>Reto Diario</strong> de fútbol.
           </p>
         </div>
 
@@ -64,18 +76,43 @@ export function HubHome({
             </div>
             <div>
               <h3>Catálogo modular</h3>
-              <p>Arquitectura preparada para seguir sumando clásicos y party games.</p>
+              <p>7 juegos completos listos para jugar local u online con Supabase.</p>
             </div>
           </div>
         </div>
       </section>
 
+      <div className="hub-daily-banner">
+        <div>
+          <Badge variant="gold">
+            <Calendar size={13} aria-hidden="true" />
+            <span>Desafío del Día · Ranking Global</span>
+          </Badge>
+          <h2 className="hub-daily-banner__title">Futbolista del Día</h2>
+          <p className="hub-daily-banner__sub">
+            Descubrí al jugador secreto de hoy entre 13 ligas reales en 6 intentos y
+            compartí tus resultados por WhatsApp.
+          </p>
+        </div>
+        <Button
+          variant="primary"
+          size="lg"
+          onClick={() => onSelectGame('adivina-futbolista')}
+        >
+          <Play size={18} />
+          <span>Jugar Reto Diario</span>
+        </Button>
+      </div>
+
       <OnlinePanel
         initialRoomCode={initialRoomCode}
+        defaultPlayerName={defaultPlayerName}
+        savedRooms={savedRooms}
         errorMessage={onlineError}
         isBusy={isConnectingOnline}
         onCreateRoom={onCreateOnlineRoom}
         onJoinRoom={onJoinOnlineRoom}
+        onRejoinSavedRoom={onRejoinSavedRoom}
       />
 
       <section aria-labelledby="hub-playable-heading">

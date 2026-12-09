@@ -1,5 +1,6 @@
 import { autoPickLineup, calculateClubRatings, clamp } from './squadBuilder.js';
 import { simulateInstantMatch } from './matchEngine.js';
+import { recordFinanceEntry, updateBoardConfidenceAfterMatch } from './careerExtrasEngine.js';
 
 export const NATIONAL_CUP_NAMES = {
   arg: 'Copa Argentina',
@@ -306,6 +307,7 @@ function applyCupFatigueToClub(club, sideTeam, goalsFor, goalsAgainst) {
     participants.set(p.id, p);
   }
   const won = goalsFor > goalsAgainst;
+  const drew = goalsFor === goalsAgainst;
   for (const player of club.players) {
     const played = participants.get(player.id);
     if (played) {
@@ -313,6 +315,7 @@ function applyCupFatigueToClub(club, sideTeam, goalsFor, goalsAgainst) {
       player.seasonStats.apps += 1;
       player.seasonStats.goals += played.goals || 0;
       player.seasonStats.assists += played.assists || 0;
+      player.seasonStats.yellow += played.matchYellow || 0;
       if (played.sentOff) {
         player.seasonStats.red += 1;
         player.suspendedRounds = Math.max(player.suspendedRounds, 1);
@@ -320,6 +323,18 @@ function applyCupFatigueToClub(club, sideTeam, goalsFor, goalsAgainst) {
       if (played.injured) {
         player.injuredRounds = Math.max(player.injuredRounds, 1);
       }
+      if (player.pos === 'GK' && goalsAgainst === 0) {
+        player.seasonStats.cleanSheets += 1;
+      }
+      const matchRating = clamp(
+        typeof played.liveRating === 'number'
+          ? played.liveRating + (won ? 0.3 : drew ? 0 : -0.3)
+          : 6.4 + (won ? 0.5 : -0.3) + (played.goals || 0) * 0.9,
+        4.5,
+        10
+      );
+      player.seasonStats.ratingSum =
+        Math.round((player.seasonStats.ratingSum + matchRating) * 10) / 10;
     } else {
       player.stamina = clamp(player.stamina + 20, 40, 100);
     }
@@ -341,6 +356,9 @@ export function playOrSimCupRound(career, cupKey, overrideLiveMatch = null) {
     career.tier1.clubs.find((c) => c.id === career.userClubId) ||
     career.tier2.clubs.find((c) => c.id === career.userClubId);
 
+  let userPlayedInRound = false;
+  let userWonInRound = false;
+
   for (const m of matches) {
     if (m.played) continue;
     const isOverride = overrideLiveMatch && overrideLiveMatch.fixtureId === m.id;
@@ -361,13 +379,24 @@ export function playOrSimCupRound(career, cupKey, overrideLiveMatch = null) {
     // Actualizar físico/stats solo en clubes locales para mantener desgaste realista
     if (m.homeId === career.userClubId && userLocalClub) {
       applyCupFatigueToClub(userLocalClub, simResult.home, simResult.homeGoals, simResult.awayGoals);
+      userPlayedInRound = true;
+      userWonInRound = getCupMatchWinnerId(m) === career.userClubId;
     } else if (m.awayId === career.userClubId && userLocalClub) {
       applyCupFatigueToClub(userLocalClub, simResult.away, simResult.awayGoals, simResult.homeGoals);
+      userPlayedInRound = true;
+      userWonInRound = getCupMatchWinnerId(m) === career.userClubId;
     }
   }
 
   const winners = matches.map(getCupMatchWinnerId).filter(Boolean);
   const userAdvanced = winners.includes(career.userClubId);
+
+  if (userPlayedInRound && userLocalClub) {
+    const cupGateByStage = [0.5, 0.7, 0.9, 1.3];
+    const gate = cupGateByStage[idx] || 0.5;
+    userLocalClub.budget = Math.round((userLocalClub.budget + gate) * 10) / 10;
+    recordFinanceEntry(career, `Taquilla ${cup.name} (${cup.stageNames[idx]})`, gate);
+  }
 
   if (idx >= 3 || winners.length <= 1) {
     const champId = winners[0];
@@ -378,6 +407,7 @@ export function playOrSimCupRound(career, cupKey, overrideLiveMatch = null) {
 
     if (champId === career.userClubId && userLocalClub) {
       userLocalClub.budget = Math.round((userLocalClub.budget + cup.prizeChampion) * 10) / 10;
+      recordFinanceEntry(career, `Premio Campeón ${cup.name}`, cup.prizeChampion);
       if (!career.trophies) {
         career.trophies = { league: 0, tier2: 0, nationalCup: 0, continentalMain: 0, continentalSecondary: 0 };
       }
@@ -385,20 +415,36 @@ export function playOrSimCupRound(career, cupKey, overrideLiveMatch = null) {
       else if (cupKey === 'continentalMain') career.trophies.continentalMain += 1;
       else if (cupKey === 'continentalSecondary') career.trophies.continentalSecondary += 1;
     }
+    if (userPlayedInRound) {
+      updateBoardConfidenceAfterMatch(career, {
+        won: userWonInRound,
+        isCup: true,
+        cupWon: champId === career.userClubId,
+      });
+    }
 
     career.news.unshift(
       `¡${cup.championName} se consagró campeón de la ${cup.name}!`
     );
-    career.news = career.news.slice(0, 18);
+    career.news = career.news.slice(0, 30);
     return true;
+  }
+
+  if (userPlayedInRound) {
+    updateBoardConfidenceAfterMatch(career, {
+      won: userWonInRound,
+      isCup: true,
+      cupWon: false,
+    });
   }
 
   if (userAdvanced && userLocalClub) {
     userLocalClub.budget = Math.round((userLocalClub.budget + cup.prizeRound) * 10) / 10;
+    recordFinanceEntry(career, `Premio pase ${cup.name}`, cup.prizeRound);
     career.news.unshift(
       `${userLocalClub.name} avanzó a ${cup.stageNames[idx + 1]} de la ${cup.name} (+€${cup.prizeRound}M).`
     );
-    career.news = career.news.slice(0, 18);
+    career.news = career.news.slice(0, 30);
   }
 
   cup.stageIndex = idx + 1;

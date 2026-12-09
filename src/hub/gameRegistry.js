@@ -1,8 +1,40 @@
-import { TuttiFruttiGame } from '../games/tutti-frutti/TuttiFruttiGame';
-import { QuienSoyGame } from '../games/quien-soy/QuienSoyGame';
-import { MonopolyGame } from '../games/monopoly/MonopolyGame';
-import { AdivinaPeliculaGame } from '../games/adivina-pelicula/AdivinaPeliculaGame';
-import { DtLigaGame } from '../games/dt-liga/DtLigaGame';
+import { lazy } from 'react';
+
+const TuttiFruttiGame = lazy(() =>
+  import('../games/tutti-frutti/TuttiFruttiGame').then((m) => ({
+    default: m.TuttiFruttiGame,
+  }))
+);
+const QuienSoyGame = lazy(() =>
+  import('../games/quien-soy/QuienSoyGame').then((m) => ({
+    default: m.QuienSoyGame,
+  }))
+);
+const MonopolyGame = lazy(() =>
+  import('../games/monopoly/MonopolyGame').then((m) => ({
+    default: m.MonopolyGame,
+  }))
+);
+const AdivinaPeliculaGame = lazy(() =>
+  import('../games/adivina-pelicula/AdivinaPeliculaGame').then((m) => ({
+    default: m.AdivinaPeliculaGame,
+  }))
+);
+const DtLigaGame = lazy(() =>
+  import('../games/dt-liga/DtLigaGame').then((m) => ({
+    default: m.DtLigaGame,
+  }))
+);
+const ImpostorGame = lazy(() =>
+  import('../games/impostor/ImpostorGame').then((m) => ({
+    default: m.ImpostorGame,
+  }))
+);
+const AdivinaFutbolistaGame = lazy(() =>
+  import('../games/adivina-futbolista/AdivinaFutbolistaGame').then((m) => ({
+    default: m.AdivinaFutbolistaGame,
+  }))
+);
 
 export const GAME_REGISTRY = [
   {
@@ -42,6 +74,25 @@ export const GAME_REGISTRY = [
       'Modo Ráfaga contrarreloj: el grupo te da pistas rápidas durante 45s, 60s o 90s mientras pasás o acertás tarjetas (+10 pts por acierto).',
       'Modo Adivinador (1 jugador): hacé 18 preguntas automáticas de Sí o No gratis, destrabá hasta 4 pistas progresivas (incluidas las letras ocultas) y respondé escribiendo o con 4 opciones múltiples. Podés activar el Modo Misterio (+20 pts) y sumar +10 pts por racha.',
       'En el modo Clásico también podés activar la asignación manual para inventar los personajes entre amigos.',
+    ],
+  },
+  {
+    id: 'el-impostor',
+    title: 'El Impostor',
+    subtitle:
+      'Todos reciben la misma palabra secreta excepto uno o dos impostores. Rondas de pistas, debate y votación grupal.',
+    players: '3 a 10 jugadores',
+    duration: '10 min',
+    supportsBots: false,
+    status: 'playable',
+    accent: 'felt',
+    tag: 'Nuevo · Party Game',
+    component: ImpostorGame,
+    rules: [
+      'Al empezar la ronda todos ven su rol en secreto: los inocentes conocen la palabra secreta y el impostor solo ve la categoría (si está activada).',
+      'Por turnos (en vivo o enviando pista en sala online), cada jugador da 1 pista relacionada sin regalar la respuesta.',
+      'El grupo debate y vota quién cree que está mintiendo.',
+      'Si expulsan a un inocente o hay empate, gana el Impostor. Si atrapan al último impostor, tiene 1 último intento de adivinar la palabra secreta para robar la partida.',
     ],
   },
   {
@@ -85,6 +136,25 @@ export const GAME_REGISTRY = [
     ],
   },
   {
+    id: 'adivina-futbolista',
+    title: 'Adiviná el Futbolista',
+    subtitle:
+      'Reto Diario estilo Wordle, Modo Infinito y salas Online con jugadores reales de 13 ligas de América y Europa.',
+    players: '1 a 8 jugadores',
+    duration: '5–10 min',
+    supportsBots: false,
+    status: 'playable',
+    accent: 'gold',
+    tag: 'Reto Diario · 13 Ligas',
+    component: AdivinaFutbolistaGame,
+    rules: [
+      'Tenés 6 intentos para descubrir al futbolista secreto entre las 13 ligas reales de América y Europa.',
+      'Cada intento compara nacionalidad, liga, club, posición, edad y valoración (verde = exacto, amarillo = cerca con flechas ↑/↓).',
+      'En el Reto Diario todos juegan por el mismo futbolista del día y pueden publicar su puntaje en el Ranking Global o copiar el resumen en emojis.',
+      'En salas Online de 2 a 8 jugadores compiten por rondas contra el mismo jugador secreto.',
+    ],
+  },
+  {
     id: 'dt-liga',
     title: 'DT de Liga — Fútbol Manager',
     subtitle:
@@ -94,10 +164,10 @@ export const GAME_REGISTRY = [
     supportsBots: true,
     status: 'playable',
     accent: 'felt',
-    tag: 'Nuevo · 1ª y 2ª División',
+    tag: '1ª y 2ª División',
     component: DtLigaGame,
     rules: [
-      'Elegí un club real de 12 países de América y Europa en Primera o Segunda División.',
+      'Elegí un club real de 13 países de América y Europa en Primera o Segunda División.',
       'Armá tu 11 titular en la pizarra táctica (formación, mentalidad y presión) cuidando energía, sanciones y lesiones.',
       'Dirigí cada partido minuto a minuto en vivo con cambios en caliente o simulá la fecha rápida.',
       'Comprá y vendé jugadores en el Mercado Global de América y Europa. Al final de la temporada hay ascensos directos, Reducido en 2ª y descensos.',
@@ -114,19 +184,6 @@ export const GAME_REGISTRY = [
     supportsBots: true,
     status: 'coming_soon',
     accent: 'gold',
-    tag: 'Próximamente en el Salón',
-    rules: [],
-  },
-  {
-    id: 'el-impostor',
-    title: 'El Impostor',
-    subtitle:
-      'Todos reciben la misma palabra secreta excepto uno. Rondas de pistas, debate y votación grupal.',
-    players: '3 a 10 jugadores',
-    duration: '10 min',
-    supportsBots: false,
-    status: 'coming_soon',
-    accent: 'felt',
     tag: 'Próximamente en el Salón',
     rules: [],
   },

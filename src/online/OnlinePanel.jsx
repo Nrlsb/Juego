@@ -1,17 +1,20 @@
 import { useEffect, useState } from 'react';
-import { Globe, LogIn, PlusCircle } from 'lucide-react';
+import { BookmarkCheck, Globe, LogIn, PlusCircle, RotateCcw } from 'lucide-react';
 import { Badge } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import './OnlinePanel.css';
 
 export function OnlinePanel({
   initialRoomCode = '',
+  defaultPlayerName = '',
+  savedRooms = [],
   errorMessage = '',
   isBusy = false,
   onCreateRoom,
   onJoinRoom,
+  onRejoinSavedRoom,
 }) {
-  const [playerName, setPlayerName] = useState('');
+  const [playerName, setPlayerName] = useState(defaultPlayerName);
   const [roomCode, setRoomCode] = useState(initialRoomCode);
 
   useEffect(() => {
@@ -19,6 +22,12 @@ export function OnlinePanel({
       setRoomCode(initialRoomCode);
     }
   }, [initialRoomCode]);
+
+  useEffect(() => {
+    if (defaultPlayerName && !playerName) {
+      setPlayerName(defaultPlayerName);
+    }
+  }, [defaultPlayerName, playerName]);
 
   const handleJoinSubmit = (event) => {
     event.preventDefault();
@@ -34,8 +43,8 @@ export function OnlinePanel({
             <span>Jugar Online en Salas (Multi-dispositivo)</span>
           </h2>
           <p className="online-panel__sub">
-            Creá una sala con código de 4 letras y compartí el link para jugar cada
-            uno desde su propio celular o compu.
+            Creá una sala con código de 4 letras, compartí el link o el QR para jugar
+            cada uno desde su propio celular o compu.
           </p>
         </div>
         <Badge variant="gold">Tiempo real · Supabase</Badge>
@@ -93,6 +102,38 @@ export function OnlinePanel({
           </form>
         </div>
       </div>
+
+      {savedRooms.length > 0 && (
+        <div className="online-panel__saved">
+          <div className="online-panel__saved-title">
+            <BookmarkCheck size={16} aria-hidden="true" />
+            <span>Tus salas guardadas para retomar</span>
+          </div>
+          <div className="online-panel__saved-list">
+            {savedRooms.map((sr) => (
+              <div key={sr.code} className="online-panel__saved-item">
+                <div>
+                  <strong>{sr.savedLabel}</strong>
+                  <span className="online-panel__saved-meta">
+                    Código {sr.code} · {sr.playersNames?.join(', ')}
+                  </span>
+                </div>
+                <Button
+                  variant="secondary"
+                  size="sm"
+                  disabled={isBusy || !playerName.trim()}
+                  onClick={() =>
+                    onRejoinSavedRoom?.({ code: sr.code, playerName })
+                  }
+                >
+                  <RotateCcw size={14} />
+                  <span>Retomar</span>
+                </Button>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
 
       {errorMessage && (
         <div className="online-panel__error" role="alert">

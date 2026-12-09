@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Check, Copy, Crown, LogOut, Play, User } from 'lucide-react';
+import { Check, Copy, Crown, LogOut, Play, QrCode, User } from 'lucide-react';
 import {
   Card,
   CardBody,
@@ -11,14 +11,17 @@ import { Badge } from '../components/ui/Badge';
 import { Button } from '../components/ui/Button';
 import { CountryFlag } from '../games/dt-liga/components/ClubCrest';
 import { loadFutbolIndex } from '../games/dt-liga/data/leagueLoader';
+import { RoomQrModal } from './RoomQrModal';
 import './OnlineLobby.css';
 
 const ONLINE_GAMES = [
-  { id: 'tutti-frutti', title: 'Tutti Frutti', players: '2–6 jug.', max: 6 },
-  { id: 'quien-soy', title: '¿Quién Soy?', players: '2–8 jug.', max: 8 },
-  { id: 'adivina-pelicula', title: 'Películas y Series', players: '2–8 jug.', max: 8 },
-  { id: 'monopoly', title: 'Monopoly', players: '2–4 jug.', max: 4 },
-  { id: 'dt-liga', title: 'DT de Liga', players: '2–8 jug.', max: 8 },
+  { id: 'tutti-frutti', title: 'Tutti Frutti', players: '2–6 jug.', min: 2, max: 6 },
+  { id: 'quien-soy', title: '¿Quién Soy?', players: '2–8 jug.', min: 2, max: 8 },
+  { id: 'el-impostor', title: 'El Impostor', players: '3–10 jug.', min: 3, max: 10 },
+  { id: 'adivina-pelicula', title: 'Películas y Series', players: '2–8 jug.', min: 2, max: 8 },
+  { id: 'adivina-futbolista', title: 'Adiviná el Futbolista', players: '2–8 jug.', min: 2, max: 8 },
+  { id: 'monopoly', title: 'Monopoly', players: '2–4 jug.', min: 2, max: 4 },
+  { id: 'dt-liga', title: 'DT de Liga', players: '2–8 jug.', min: 2, max: 8 },
 ];
 
 const FALLBACK_DT_COUNTRIES = [
@@ -33,18 +36,21 @@ const FALLBACK_DT_COUNTRIES = [
   { code: 'ita', name: 'Italia', flag: '🇮🇹' },
   { code: 'ger', name: 'Alemania', flag: '🇩🇪' },
   { code: 'fra', name: 'Francia', flag: '🇫🇷' },
-  { code: 'por', name: 'Portugal', flag: '🇵🇹' },
+  { code: 'ned', name: 'Países Bajos', flag: '🇳🇱' },
+  { code: 'sco', name: 'Escocia', flag: '🏴󠁧󠁢󠁳󠁣󠁴󠁿' },
 ];
 
 export function OnlineLobby({
   room,
   myPlayerId,
+  onlinePlayerIds = [],
   notice,
   onUpdateConfig,
   onStartGame,
   onLeaveRoom,
 }) {
   const [copied, setCopied] = useState(false);
+  const [isQrOpen, setIsQrOpen] = useState(false);
   const [dtCountries, setDtCountries] = useState(FALLBACK_DT_COUNTRIES);
   const isHost = room.hostId === myPlayerId;
 
@@ -58,10 +64,11 @@ export function OnlineLobby({
   const activeGameMeta =
     ONLINE_GAMES.find((g) => g.id === room.gameId) || ONLINE_GAMES[0];
   const currentConfig = room.configs?.[room.gameId] || {};
+  const minPlayers = activeGameMeta.min || 2;
 
   const canStart =
     isHost &&
-    room.players.length >= 2 &&
+    room.players.length >= minPlayers &&
     room.players.length <= activeGameMeta.max;
 
   const handleCopyInvite = async () => {
@@ -90,9 +97,13 @@ export function OnlineLobby({
         </div>
 
         <div className="online-lobby__share">
+          <Button variant="gold" size="md" onClick={() => setIsQrOpen(true)}>
+            <QrCode size={17} />
+            <span>Código QR</span>
+          </Button>
           <Button variant="secondary" size="md" onClick={handleCopyInvite}>
             {copied ? <Check size={17} /> : <Copy size={17} />}
-            <span>{copied ? '¡Link copiado!' : 'Copiar link de invitación'}</span>
+            <span>{copied ? '¡Link copiado!' : 'Copiar link'}</span>
           </Button>
           <Button variant="danger" size="md" onClick={onLeaveRoom}>
             <LogOut size={17} />
@@ -100,6 +111,12 @@ export function OnlineLobby({
           </Button>
         </div>
       </Card>
+
+      <RoomQrModal
+        isOpen={isQrOpen}
+        onClose={() => setIsQrOpen(false)}
+        roomCode={room.code}
+      />
 
       {notice && (
         <div className="online-panel__error" role="status">
@@ -114,7 +131,7 @@ export function OnlineLobby({
               <div>
                 <CardTitle>Conectados</CardTitle>
                 <CardSubtitle>
-                  Mínimo 2 jugadores · Máximo {activeGameMeta.max} para{' '}
+                  Mínimo {minPlayers} jugadores · Máximo {activeGameMeta.max} para{' '}
                   {activeGameMeta.title}
                 </CardSubtitle>
               </div>
@@ -125,22 +142,31 @@ export function OnlineLobby({
           </CardHeader>
           <CardBody>
             <ul className="online-lobby__players" role="list">
-              {room.players.map((p) => (
-                <li key={p.id} className="online-lobby__player">
-                  <span className="online-lobby__player-left">
-                    {p.isHost ? (
-                      <Crown size={17} aria-hidden="true" />
-                    ) : (
-                      <User size={17} aria-hidden="true" />
-                    )}
-                    <span>{p.name}</span>
-                  </span>
-                  <div style={{ display: 'flex', gap: '6px' }}>
-                    {p.isHost && <Badge variant="gold">Anfitrión</Badge>}
-                    {p.id === myPlayerId && <Badge variant="success">Vos</Badge>}
-                  </div>
-                </li>
-              ))}
+              {room.players.map((p) => {
+                const isLive =
+                  p.id === myPlayerId || onlinePlayerIds.includes(p.id);
+                return (
+                  <li key={p.id} className="online-lobby__player">
+                    <span className="online-lobby__player-left">
+                      <span
+                        className={`online-presence-dot ${isLive ? 'is-online' : ''}`}
+                        title={isLive ? 'Conectado ahora' : 'Desconectado o en pausa'}
+                        aria-label={isLive ? 'Conectado' : 'Sin conexión activa'}
+                      />
+                      {p.isHost ? (
+                        <Crown size={17} aria-hidden="true" />
+                      ) : (
+                        <User size={17} aria-hidden="true" />
+                      )}
+                      <span>{p.name}</span>
+                    </span>
+                    <div style={{ display: 'flex', gap: '6px' }}>
+                      {p.isHost && <Badge variant="gold">Anfitrión</Badge>}
+                      {p.id === myPlayerId && <Badge variant="success">Vos</Badge>}
+                    </div>
+                  </li>
+                );
+              })}
             </ul>
           </CardBody>
         </Card>
@@ -472,9 +498,118 @@ export function OnlineLobby({
               </div>
             )}
 
+            {room.gameId === 'el-impostor' && (
+              <div className="online-lobby__options">
+                <div className="online-lobby__opt-group">
+                  <span className="online-lobby__opt-label">Impostores</span>
+                  <div className="online-lobby__pills">
+                    {[1, 2].map((count) => (
+                      <button
+                        key={count}
+                        type="button"
+                        disabled={!isHost}
+                        className={`online-lobby__pill ${
+                          (currentConfig.impostorsCount || 1) === count
+                            ? 'is-active'
+                            : ''
+                        }`}
+                        onClick={() =>
+                          onUpdateConfig({ configPatch: { impostorsCount: count } })
+                        }
+                      >
+                        {count} {count === 1 ? 'impostor' : 'impostores'}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="online-lobby__opt-group">
+                  <span className="online-lobby__opt-label">Pista de categoría al impostor</span>
+                  <div className="online-lobby__pills">
+                    {[
+                      { v: true, l: 'Sí, mostrar categoría' },
+                      { v: false, l: 'No (modo difícil)' },
+                    ].map((opt) => (
+                      <button
+                        key={String(opt.v)}
+                        type="button"
+                        disabled={!isHost}
+                        className={`online-lobby__pill ${
+                          (currentConfig.showCategoryToImpostor ?? true) === opt.v
+                            ? 'is-active'
+                            : ''
+                        }`}
+                        onClick={() =>
+                          onUpdateConfig({
+                            configPatch: { showCategoryToImpostor: opt.v },
+                          })
+                        }
+                      >
+                        {opt.l}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {room.gameId === 'adivina-futbolista' && (
+              <div className="online-lobby__options">
+                <div className="online-lobby__opt-group">
+                  <span className="online-lobby__opt-label">Rondas</span>
+                  <div className="online-lobby__pills">
+                    {[3, 5, 8].map((r) => (
+                      <button
+                        key={r}
+                        type="button"
+                        disabled={!isHost}
+                        className={`online-lobby__pill ${
+                          (currentConfig.rounds || 5) === r ? 'is-active' : ''
+                        }`}
+                        onClick={() =>
+                          onUpdateConfig({ configPatch: { rounds: r } })
+                        }
+                      >
+                        {r} futbolistas
+                      </button>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="online-lobby__opt-group">
+                  <span className="online-lobby__opt-label">Región de ligas</span>
+                  <div className="online-lobby__pills">
+                    {[
+                      { v: 'all', l: 'Todas (13 países)' },
+                      { v: 'america', l: 'América' },
+                      { v: 'europe', l: 'Europa' },
+                    ].map((opt) => (
+                      <button
+                        key={opt.v}
+                        type="button"
+                        disabled={!isHost}
+                        className={`online-lobby__pill ${
+                          (currentConfig.region || 'all') === opt.v
+                            ? 'is-active'
+                            : ''
+                        }`}
+                        onClick={() =>
+                          onUpdateConfig({ configPatch: { region: opt.v } })
+                        }
+                      >
+                        {opt.l}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            )}
+
             <div className="online-lobby__footer">
-              {room.players.length < 2 ? (
-                <Badge variant="warn">Esperando al menos 2 jugadores...</Badge>
+              {room.players.length < minPlayers ? (
+                <Badge variant="warn">
+                  Esperando al menos {minPlayers} jugadores...
+                </Badge>
               ) : room.players.length > activeGameMeta.max ? (
                 <Badge variant="danger">
                   Demasiados jugadores para {activeGameMeta.title} (máx.{' '}

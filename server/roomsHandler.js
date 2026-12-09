@@ -27,6 +27,16 @@ import {
   handleDtLigaAction,
   serializeDtLigaForPlayer,
 } from './games/dtLigaRoom.js';
+import {
+  createInitialImpostorState,
+  handleImpostorAction,
+  serializeImpostorForPlayer,
+} from './games/impostorRoom.js';
+import {
+  createInitialFutbolistaState,
+  handleFutbolistaAction,
+  serializeFutbolistaForPlayer,
+} from './games/adivinaFutbolistaRoom.js';
 
 export const GAME_LIMITS = {
   'tutti-frutti': { min: 2, max: 6, label: 'Tutti Frutti (Basta)' },
@@ -34,6 +44,8 @@ export const GAME_LIMITS = {
   monopoly: { min: 2, max: 4, label: 'Monopoly — La Gran Ciudad' },
   'adivina-pelicula': { min: 2, max: 8, label: 'Adiviná la Película o Serie' },
   'dt-liga': { min: 2, max: 8, label: 'DT de Liga' },
+  'el-impostor': { min: 3, max: 10, label: 'El Impostor' },
+  'adivina-futbolista': { min: 2, max: 8, label: 'Adiviná el Futbolista' },
 };
 
 export const DEFAULT_CONFIGS = {
@@ -84,6 +96,22 @@ export const DEFAULT_CONFIGS = {
     countryCode: 'arg',
     tier: 1,
     doubleLeg: true,
+  },
+  'el-impostor': {
+    impostorsCount: 1,
+    showCategoryToImpostor: true,
+    categoryIds: [
+      'lugares',
+      'comidas',
+      'deportes',
+      'objetos',
+      'profesiones',
+      'cultura',
+    ],
+  },
+  'adivina-futbolista': {
+    rounds: 5,
+    region: 'all',
   },
 };
 
@@ -156,6 +184,12 @@ function serializeGameForPlayer(gameState, playerId) {
   if (gameState.gameId === 'dt-liga') {
     return serializeDtLigaForPlayer(gameState, playerId);
   }
+  if (gameState.gameId === 'el-impostor') {
+    return serializeImpostorForPlayer(gameState, playerId);
+  }
+  if (gameState.gameId === 'adivina-futbolista') {
+    return serializeFutbolistaForPlayer(gameState, playerId);
+  }
   return null;
 }
 
@@ -169,6 +203,8 @@ function serializeRoomForClient(row, playerId) {
     configs: row.configs || {},
     version: Number(row.version) || 1,
     notice: row.notice || '',
+    isSaved: Boolean(row.is_saved),
+    savedLabel: row.saved_label || '',
     players: players.map((p) => ({
       id: p.id,
       name: p.name,
@@ -339,9 +375,27 @@ async function mutateRoomWithRetry(supabase, code, mutator) {
 async function cleanupStaleRooms(supabase) {
   try {
     const cutoff = new Date(Date.now() - STALE_ROOM_MS).toISOString();
-    await supabase.from('rooms').delete().lt('updated_at', cutoff);
+    await supabase
+      .from('rooms')
+      .delete()
+      .eq('is_saved', false)
+      .lt('updated_at', cutoff);
   } catch {
     // Limpieza en segundo plano no bloqueante
+  }
+}
+
+async function resolveAuthUserId(supabase, req) {
+  const header = req.headers?.authorization || req.headers?.Authorization || '';
+  const match = String(header).match(/^Bearer\s+(.+)$/i);
+  const token = match?.[1]?.trim();
+  if (!token) return null;
+  try {
+    const { data, error } = await supabase.auth.getUser(token);
+    if (error || !data?.user?.id) return null;
+    return data.user.id;
+  } catch {
+    return null;
   }
 }
 
@@ -630,6 +684,10 @@ async function handleStartGame(supabase, body) {
       );
     } else if (runtime.gameId === 'dt-liga') {
       createInitialDtLigaState(runtime, runtime.configs['dt-liga']);
+    } else if (runtime.gameId === 'el-impostor') {
+      createInitialImpostorState(runtime, runtime.configs['el-impostor']);
+    } else if (runtime.gameId === 'adivina-futbolista') {
+      createInitialFutbolistaState(runtime, runtime.configs['adivina-futbolista']);
     }
 
     return {
@@ -712,6 +770,10 @@ async function handleGameAction(supabase, body) {
       actionChanged = handlePeliculaAction(runtime, playerId, action, data, null);
     } else if (runtime.gameState.gameId === 'dt-liga') {
       actionChanged = handleDtLigaAction(runtime, playerId, action, data);
+    } else if (runtime.gameState.gameId === 'el-impostor') {
+      actionChanged = handleImpostorAction(runtime, playerId, action, data);
+    } else if (runtime.gameState.gameId === 'adivina-futbolista') {
+      actionChanged = handleFutbolistaAction(runtime, playerId, action, data);
     }
 
     if (!timerChanged && !actionChanged) {
@@ -841,6 +903,9 @@ async function handleLeave(supabase, body) {
     );
 
     if (players.length === 0) {
+      if (row.is_saved) {
+        return { action: 'noop' };
+      }
       return { action: 'delete' };
     }
 
@@ -849,7 +914,7 @@ async function handleLeave(supabase, body) {
     let nextGameState = row.game_state;
     let nextNotice = row.notice || null;
 
-    if (row.phase === 'playing' && players.length < 2) {
+    if (!row.is_saved && row.phase === 'playing' && players.length < 2) {
       nextPhase = 'lobby';
       nextGameState = null;
       nextNotice = 'Quedó menos de 2 jugadores en la sala. Volvieron al lobby.';
@@ -859,7 +924,7 @@ async function handleLeave(supabase, body) {
       action: 'update',
       nextRow: {
         host_id: nextHostId,
-        players,
+        players: row.is_saved ? row.players : players,
         phase: nextPhase,
         game_state: nextGameState,
         notice: nextNotice,
@@ -875,6 +940,179 @@ async function handleLeave(supabase, body) {
   }
 
   return { status: 200, payload: { ok: true } };
+}
+
+async function handleSaveRoom(supabase, req, body) {
+  const code = normalizeCode(body.code);
+  const { playerId, playerToken } = body;
+  const authUserId = await resolveAuthUserId(supabase, req);
+
+  const outcome = await mutateRoomWithRetry(supabase, code, (row) => {
+    if (!verifyPlayerInRow(row, playerId, playerToken)) {
+      return { errorStatus: 403, error: 'Sesión inválida en la sala.' };
+    }
+    if (row.host_id !== playerId) {
+      return {
+        errorStatus: 403,
+        error: 'Solo el anfitrión puede guardar la sala.',
+      };
+    }
+
+    const gameLabel = GAME_LIMITS[row.game_id]?.label || row.game_id;
+    const rawLabel = String(body.label || '').trim().slice(0, 60);
+    const savedLabel = rawLabel || `${gameLabel} (${row.code})`;
+
+    return {
+      action: 'update',
+      nextRow: {
+        is_saved: true,
+        saved_label: savedLabel,
+        owner_user_id: authUserId || row.owner_user_id || null,
+        notice: 'Sala guardada. Pueden retomarla más adelante con el código.',
+      },
+    };
+  });
+
+  if (outcome.notFound) {
+    return { status: 404, payload: { ok: false, error: 'La sala no existe.' } };
+  }
+  if (outcome.payload) {
+    return { status: outcome.status, payload: outcome.payload };
+  }
+
+  return {
+    status: 200,
+    payload: {
+      ok: true,
+      room: serializeRoomForClient(outcome.row, playerId),
+    },
+  };
+}
+
+async function handleListSavedRooms(supabase, req) {
+  const authUserId = await resolveAuthUserId(supabase, req);
+  if (!authUserId) {
+    return { status: 200, payload: { ok: true, rooms: [] } };
+  }
+
+  const { data, error } = await supabase
+    .from('rooms')
+    .select('code, game_id, phase, saved_label, players, updated_at')
+    .eq('owner_user_id', authUserId)
+    .eq('is_saved', true)
+    .order('updated_at', { ascending: false })
+    .limit(12);
+
+  if (error || !Array.isArray(data)) {
+    return { status: 200, payload: { ok: true, rooms: [] } };
+  }
+
+  return {
+    status: 200,
+    payload: {
+      ok: true,
+      rooms: data.map((r) => ({
+        code: r.code,
+        gameId: r.game_id,
+        gameLabel: GAME_LIMITS[r.game_id]?.label || r.game_id,
+        phase: r.phase,
+        savedLabel: r.saved_label || `${r.game_id} (${r.code})`,
+        playersCount: Array.isArray(r.players) ? r.players.length : 0,
+        playersNames: Array.isArray(r.players) ? r.players.map((p) => p.name) : [],
+        updatedAt: r.updated_at,
+      })),
+    },
+  };
+}
+
+async function handleRejoinSaved(supabase, body) {
+  const code = normalizeCode(body.code);
+  const playerName = String(body.playerName || '').trim().slice(0, 20);
+
+  if (!code || code.length < 4) {
+    return {
+      status: 400,
+      payload: { ok: false, error: 'Ingresá un código de sala válido de 4 letras.' },
+    };
+  }
+  if (!playerName) {
+    return {
+      status: 400,
+      payload: { ok: false, error: 'Escribí tu nombre antes de retomar.' },
+    };
+  }
+
+  const { data: peek } = await supabase
+    .from('rooms')
+    .select('phase, is_saved')
+    .eq('code', code)
+    .maybeSingle();
+
+  if (!peek) {
+    return {
+      status: 404,
+      payload: { ok: false, error: `No encontramos ninguna sala con el código ${code}.` },
+    };
+  }
+
+  if (peek.phase === 'lobby') {
+    return handleJoin(supabase, body);
+  }
+
+  if (!peek.is_saved) {
+    return {
+      status: 409,
+      payload: {
+        ok: false,
+        error: 'Esa sala ya tiene una partida en curso. Esperá a que vuelvan al lobby.',
+      },
+    };
+  }
+
+  let matchedPlayer = null;
+  const outcome = await mutateRoomWithRetry(supabase, code, (row) => {
+    const players = Array.isArray(row.players) ? [...row.players] : [];
+    const idx = players.findIndex(
+      (p) => p.name.toLowerCase() === playerName.toLowerCase()
+    );
+    if (idx === -1) {
+      const names = players.map((p) => p.name).join(', ');
+      return {
+        errorStatus: 404,
+        error: `Para retomar esta partida guardada usá exactamente tu nombre anterior (${names}).`,
+      };
+    }
+
+    const refreshedToken = crypto.randomUUID();
+    players[idx] = { ...players[idx], token: refreshedToken };
+    matchedPlayer = players[idx];
+
+    return {
+      action: 'update',
+      nextRow: {
+        players,
+        notice: `${matchedPlayer.name} retomó su lugar en la sala.`,
+      },
+    };
+  });
+
+  if (outcome.notFound) {
+    return { status: 404, payload: { ok: false, error: 'La sala no existe.' } };
+  }
+  if (outcome.payload) {
+    return { status: outcome.status, payload: outcome.payload };
+  }
+
+  return {
+    status: 200,
+    payload: {
+      ok: true,
+      code,
+      playerId: matchedPlayer.id,
+      playerToken: matchedPlayer.token,
+      room: serializeRoomForClient(outcome.row, matchedPlayer.id),
+    },
+  };
 }
 
 export async function handleRoomsRequest(req, res) {
@@ -914,6 +1152,8 @@ export async function handleRoomsRequest(req, res) {
       result = await handleCreate(supabase, body);
     } else if (op === 'join') {
       result = await handleJoin(supabase, body);
+    } else if (op === 'rejoin_saved') {
+      result = await handleRejoinSaved(supabase, body);
     } else if (op === 'state') {
       result = await handleState(supabase, body);
     } else if (op === 'update_config') {
@@ -926,6 +1166,10 @@ export async function handleRoomsRequest(req, res) {
       result = await handleTick(supabase, body);
     } else if (op === 'return_lobby') {
       result = await handleReturnLobby(supabase, body);
+    } else if (op === 'save_room') {
+      result = await handleSaveRoom(supabase, req, body);
+    } else if (op === 'list_saved_rooms') {
+      result = await handleListSavedRooms(supabase, req);
     } else if (op === 'leave') {
       result = await handleLeave(supabase, body);
     } else {

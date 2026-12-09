@@ -28,8 +28,23 @@ import {
   syncWorldClubAfterUserBuy,
   syncWorldLeaguesToCareerProgress,
 } from './worldEngine.js';
+import {
+  applyRoundFinances,
+  applyWeeklyTraining,
+  ensureCareerExtras,
+  generateFreeAgentsPool,
+  generateJobOffers,
+  generateRoundPressNews,
+  generateYouthBatch,
+  getMatchDerbyInfo,
+  getSponsorOffers,
+  maybeGenerateIncomingOffers,
+  processSeasonLoansReturn,
+  recordFinanceEntry,
+  updateBoardConfidenceAfterMatch,
+} from './careerExtrasEngine.js';
 
-export { ensureCareerWorld };
+export { ensureCareerExtras, ensureCareerWorld };
 
 export function computeStandings(clubs, fixtures) {
   const table = new Map();
@@ -256,6 +271,7 @@ export function createCareerState({
     });
     simulateAiTransfersForRound(career, { intensity: 'preseason', isWindowOpen: true });
   }
+  ensureCareerExtras(career);
   return career;
 }
 
@@ -475,13 +491,24 @@ export function applySellTransfer(career, { clubId, playerId, fee }) {
   return { ok: true };
 }
 
-export function simulateDivisionRound(division, roundIdx, skipFixtureId = null) {
+export function simulateDivisionRound(
+  division,
+  roundIdx,
+  skipFixtureId = null,
+  precomputedMatchesMap = null
+) {
   const roundMatches = division.fixtures[roundIdx];
   if (!roundMatches) return [];
   const results = [];
 
   for (const fixture of roundMatches) {
     if (fixture.played || fixture.id === skipFixtureId) continue;
+    const precomputed = precomputedMatchesMap?.get(fixture.id);
+    if (precomputed) {
+      applyMatchResultToDivision(division, fixture.id, precomputed);
+      results.push({ fixtureId: fixture.id, match: precomputed });
+      continue;
+    }
     const home = division.clubs.find((c) => c.id === fixture.homeId);
     const away = division.clubs.find((c) => c.id === fixture.awayId);
     if (!home || !away) continue;
@@ -492,19 +519,80 @@ export function simulateDivisionRound(division, roundIdx, skipFixtureId = null) 
   return results;
 }
 
-export function simulateBackgroundMatchesForRound(career, skipMatchId = null) {
+export function simulateBackgroundMatchesForRound(
+  career,
+  skipMatchId = null,
+  options = {}
+) {
+  ensureCareerExtras(career);
+  const { precomputedUserDivMatches = null, userMatch = null } = options;
   const userDiv = getDivisionByTier(career, career.userTier);
   const otherDiv = getDivisionByTier(career, career.userTier === 1 ? 2 : 1);
   const r = career.currentRound;
 
-  simulateDivisionRound(userDiv, r, skipMatchId);
+  const roundSimResults = simulateDivisionRound(
+    userDiv,
+    r,
+    skipMatchId,
+    precomputedUserDivMatches
+  );
   if (otherDiv.fixtures[r]) {
     simulateDivisionRound(otherDiv, r, null);
   }
   career.currentRound += 1;
+
+  // Entrenamiento, finanzas, directiva y prensa para la fecha del usuario
+  const userFixture = (userDiv.fixtures[r] || []).find(
+    (m) => m.homeId === career.userClubId || m.awayId === career.userClubId
+  );
+  const userClub = userDiv.clubs.find((c) => c.id === career.userClubId);
+
+  if (userFixture && userClub) {
+    const isHome = userFixture.homeId === userClub.id;
+    const oppId = isHome ? userFixture.awayId : userFixture.homeId;
+    const opponentClub = userDiv.clubs.find((c) => c.id === oppId) || null;
+    const gf = isHome ? userFixture.homeGoals : userFixture.awayGoals;
+    const ga = isHome ? userFixture.awayGoals : userFixture.homeGoals;
+    const won = gf > ga;
+    const drew = gf === ga;
+    const standings = computeStandings(userDiv.clubs, userDiv.fixtures);
+    const derbyInfo = getMatchDerbyInfo(
+      career.countryCode,
+      isHome ? userClub : opponentClub,
+      isHome ? opponentClub : userClub,
+      standings
+    );
+
+    applyWeeklyTraining(career);
+    applyRoundFinances(career, {
+      isHome,
+      won,
+      drew,
+      isDerby: Boolean(derbyInfo?.isDerby),
+      isCup: false,
+    });
+    updateBoardConfidenceAfterMatch(career, {
+      won,
+      drew,
+      isDerby: Boolean(derbyInfo?.isDerby),
+      isCup: false,
+      standings,
+    });
+
+    const simEntry = roundSimResults.find((x) => x.fixtureId === userFixture.id);
+    generateRoundPressNews(career, {
+      userMatch: userMatch || simEntry?.match || userFixture,
+      userClub,
+      opponentClub,
+      derbyInfo,
+    });
+  }
+
   simulateDueCupRounds(career);
   syncWorldLeaguesToCareerProgress(career);
-  simulateAiTransfersForRound(career, { isWindowOpen: isTransferWindowOpen(career) });
+  const windowOpen = isTransferWindowOpen(career);
+  simulateAiTransfersForRound(career, { isWindowOpen: windowOpen });
+  maybeGenerateIncomingOffers(career, windowOpen);
 }
 
 export function canStartPlayoff(career) {
@@ -676,7 +764,16 @@ export function resolveEndOfSeason(career) {
   const prizeBase = career.userTier === 1 ? 18 : 6;
   const posBonus = Math.max(1, userTable.length - userPos + 1) * (career.userTier === 1 ? 1.4 : 0.6);
   const objBonus = objectiveMet ? (career.userTier === 1 ? 6 : 2.5) : 0;
-  const prizeMoney = Math.round((prizeBase + posBonus + objBonus) * 10) / 10;
+  let sponsorBonus = 0;
+  if (objectiveMet && career.finances?.sponsorId) {
+    const sp = getSponsorOffers(career).find((o) => o.id === career.finances.sponsorId);
+    sponsorBonus = sp?.objectiveBonus || 0;
+  }
+  const prizeMoney = Math.round((prizeBase + posBonus + objBonus + sponsorBonus) * 10) / 10;
+  const jobOffers = generateJobOffers(career, { reason: 'season_end' });
+  if (career.board) {
+    career.board.jobOffers = jobOffers;
+  }
 
   const summary = {
     seasonYear: career.seasonYear,
@@ -699,6 +796,8 @@ export function resolveEndOfSeason(career) {
     userPoints: userRow?.pts || 0,
     objectiveMet,
     prizeMoney,
+    sponsorBonus,
+    jobOffers,
     cupChampions: {
       national: career.cups?.national
         ? { name: career.cups.national.name, champion: career.cups.national.championName }
@@ -819,8 +918,10 @@ export function startNextSeason(career, continentClubsPool = []) {
   );
   if (userClub) {
     userClub.budget = Math.round((userClub.budget + prizeMoney) * 10) / 10;
+    recordFinanceEntry(career, `Premio fin de temporada ${career.seasonYear}`, prizeMoney);
   }
 
+  processSeasonLoansReturn(career);
   progressPlayersBetweenSeasons(career.tier1.clubs, career.countryCode);
   progressPlayersBetweenSeasons(career.tier2.clubs, career.countryCode);
 
@@ -829,6 +930,19 @@ export function startNextSeason(career, continentClubsPool = []) {
   career.currentRound = 0;
   career.playoff = null;
   career.seasonSummary = null;
+  career.incomingOffers = [];
+  career.freeAgents = generateFreeAgentsPool(career, 24);
+  career.youthAcademy = generateYouthBatch(career, 5);
+  career.youthLastScoutRound = -10;
+  if (career.finances) {
+    career.finances.sponsorId = null;
+    career.finances.lastRoundBreakdown = null;
+  }
+  if (career.board) {
+    career.board.confidence = clamp((career.board.confidence || 65) + 8, 55, 85);
+    career.board.fired = false;
+    career.board.jobOffers = [];
+  }
   startNextWorldSeason(career);
 
   career.tier1.fixtures = generateRoundRobin(
@@ -846,7 +960,7 @@ export function startNextSeason(career, continentClubsPool = []) {
   career.news.unshift(
     `Temporada ${career.seasonYear}: arranca una nueva campaña en ${userDiv.name}. Nuevo objetivo: ${career.objective.label}.`
   );
-  career.news = career.news.slice(0, 18);
+  career.news = career.news.slice(0, 30);
   career.updatedAt = Date.now();
   return career;
 }

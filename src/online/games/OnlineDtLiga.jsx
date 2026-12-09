@@ -5,6 +5,7 @@ import {
   DollarSign,
   Play,
   RefreshCw,
+  Shield,
   ShoppingBag,
   Trophy,
   Users,
@@ -25,11 +26,13 @@ import {
 import './OnlineDtLiga.css';
 
 export function OnlineDtLiga({ gameState, players, myPlayerId, isHost, onAction }) {
-  const [tab, setTab] = useState('squad'); // 'squad' | 'table' | 'market'
+  const [tab, setTab] = useState('squad'); // 'squad' | 'table' | 'cup' | 'market'
+  const [marketSubTab, setMarketSubTab] = useState('ai'); // 'ai' | 'friends' | 'inbox'
   const [tableTier, setTableTier] = useState(gameState.tier || 1);
   const [selectedPlayerId, setSelectedPlayerId] = useState(null);
   const [squadSort, setSquadSort] = useState('ovr'); // 'ovr' | 'fitness' | 'pos'
   const [marketSearch, setMarketSearch] = useState('');
+  const [friendOfferAmounts, setFriendOfferAmounts] = useState({});
 
   const myClub = gameState.myClub;
   const isReady = Boolean(gameState.readyPlayers?.[myPlayerId]);
@@ -317,6 +320,13 @@ export function OnlineDtLiga({ gameState, players, myPlayerId, isHost, onAction 
     (myClub?.players || []).filter((p) => !starterSet.has(p.id) && !benchSet.has(p.id))
   );
 
+  const incomingHumanOffers = (gameState.humanOffers || []).filter(
+    (o) => o.toClubId === gameState.myClubId
+  );
+  const outgoingHumanOffers = (gameState.humanOffers || []).filter(
+    (o) => o.fromClubId === gameState.myClubId
+  );
+
   return (
     <div className="odt-wrap">
       <Card variant="felt">
@@ -380,7 +390,15 @@ export function OnlineDtLiga({ gameState, players, myPlayerId, isHost, onAction 
         {[
           { id: 'squad', label: 'Plantel y Táctica', icon: Users },
           { id: 'table', label: 'Tablas 1ª / 2ª', icon: Trophy },
-          { id: 'market', label: 'Mercado', icon: ShoppingBag },
+          { id: 'cup', label: 'Copa de la Sala', icon: Shield },
+          {
+            id: 'market',
+            label:
+              incomingHumanOffers.length > 0
+                ? `Mercado (${incomingHumanOffers.length})`
+                : 'Mercado',
+            icon: ShoppingBag,
+          },
         ].map((t) => {
           const Icon = t.icon;
           return (
@@ -521,34 +539,43 @@ export function OnlineDtLiga({ gameState, players, myPlayerId, isHost, onAction 
               </div>
               <h4 className="dt-subhead">Reservas</h4>
               <div className="dt-roster-list">
-                {reservePlayers.map((p) => (
-                  <div
-                    key={p.id}
-                    className={`dt-player-row ${selectedPlayerId === p.id ? 'is-selected' : ''}`}
-                  >
-                    <button
-                      type="button"
-                      className="dt-player-row__pick"
-                      onClick={() => handleSelectPlayer(p.id)}
+                {reservePlayers.map((p) => {
+                  const unavailable = p.suspendedRounds > 0 || p.injuredRounds > 0;
+                  return (
+                    <div
+                      key={p.id}
+                      className={`dt-player-row ${selectedPlayerId === p.id ? 'is-selected' : ''}`}
                     >
-                      <Badge variant="default">{p.role || POS_LABELS[p.pos]}</Badge>
-                      <div className="dt-player-row__info">
-                        <strong>{p.name}</strong>
-                        <span>
-                          Energía {p.stamina}% · €{p.value}M
-                        </span>
-                      </div>
-                      <span className="dt-ovr-pill mono-num">{p.ovr}</span>
-                    </button>
-                    <Button
-                      variant="secondary"
-                      size="sm"
-                      onClick={() => onAction('sell_player', { playerId: p.id })}
-                    >
-                      <DollarSign size={14} />
-                    </Button>
-                  </div>
-                ))}
+                      <button
+                        type="button"
+                        className="dt-player-row__pick"
+                        onClick={() => handleSelectPlayer(p.id)}
+                      >
+                        <Badge variant={unavailable ? 'danger' : 'default'}>
+                          {p.role || POS_LABELS[p.pos]}
+                        </Badge>
+                        <div className="dt-player-row__info">
+                          <strong>{p.name}</strong>
+                          <span>
+                            {p.injuredRounds > 0
+                              ? `Lesionado (${p.injuredRounds} f.)`
+                              : p.suspendedRounds > 0
+                              ? `Suspendido (${p.suspendedRounds} f.)`
+                              : `Energía ${p.stamina}% · €${p.value}M`}
+                          </span>
+                        </div>
+                        <span className="dt-ovr-pill mono-num">{p.ovr}</span>
+                      </button>
+                      <Button
+                        variant="secondary"
+                        size="sm"
+                        onClick={() => onAction('sell_player', { playerId: p.id })}
+                      >
+                        <DollarSign size={14} />
+                      </Button>
+                    </div>
+                  );
+                })}
               </div>
             </CardBody>
           </Card>
@@ -626,74 +653,323 @@ export function OnlineDtLiga({ gameState, players, myPlayerId, isHost, onAction 
         </Card>
       )}
 
+      {tab === 'cup' && (
+        <Card>
+          <CardHeader>
+            <div className="dt-row-between">
+              <div>
+                <CardTitle>{gameState.roomCup?.name || 'Copa de la Sala'}</CardTitle>
+                <CardSubtitle>
+                  Eliminación directa entre los clubes de la sala y potencias de la división (+€1.5M por pase, +€5M al campeón).
+                </CardSubtitle>
+              </div>
+              {gameState.roomCup?.championName && (
+                <Badge variant="gold">Campeón: {gameState.roomCup.championName}</Badge>
+              )}
+            </div>
+          </CardHeader>
+          <CardBody>
+            {!gameState.roomCup ? (
+              <p className="dt-muted">La Copa de la Sala comenzará al iniciar la temporada.</p>
+            ) : (
+              <div className="odt-cup-rounds">
+                {gameState.roomCup.stageNames.map((stageName, sIdx) => {
+                  const matches = gameState.roomCup.rounds?.[sIdx] || [];
+                  const due = (gameState.roomCup.triggerRounds?.[sIdx] ?? 0) + 1;
+                  const clubsById = gameState.roomCup.clubsById || {};
+                  return (
+                    <div key={stageName} className="odt-cup-col">
+                      <div className="dt-row-between" style={{ marginBottom: '8px' }}>
+                        <strong>{stageName}</strong>
+                        <Badge variant="default">Fecha {due}</Badge>
+                      </div>
+                      {matches.length === 0 ? (
+                        <p className="dt-muted" style={{ fontSize: '0.82rem' }}>
+                          Por definirse
+                        </p>
+                      ) : (
+                        <div className="odt-results-list">
+                          {matches.map((m) => {
+                            const h = clubsById[m.homeId];
+                            const a = clubsById[m.awayId];
+                            const isMine =
+                              m.homeId === gameState.myClubId || m.awayId === gameState.myClubId;
+                            return (
+                              <div
+                                key={m.id}
+                                className={`odt-result-row ${isMine ? 'is-human' : ''}`}
+                              >
+                                <span>{h?.shortName || m.homeId}</span>
+                                <strong className="mono-num">
+                                  {m.played ? `${m.homeGoals} - ${m.awayGoals}` : 'vs'}
+                                  {m.penalties ? ` (${m.penalties.home}-${m.penalties.away}p)` : ''}
+                                </strong>
+                                <span>{a?.shortName || m.awayId}</span>
+                              </div>
+                            );
+                          })}
+                        </div>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </CardBody>
+        </Card>
+      )}
+
       {tab === 'market' && myClub && (
         <Card>
           <CardHeader>
             <div className="dt-row-between">
               <div>
                 <CardTitle>Mercado de la División</CardTitle>
-                <CardSubtitle>Compra directa al 115% del valor · Caja €{myClub.budget.toFixed(1)}M</CardSubtitle>
+                <CardSubtitle>
+                  Caja €{myClub.budget.toFixed(1)}M · Podés fichar de clubes IA o negociar con otros amigos de la sala.
+                </CardSubtitle>
               </div>
-              <input
-                type="text"
-                className="dt-input"
-                style={{ maxWidth: '240px' }}
-                placeholder="Buscar jugador o club..."
-                value={marketSearch}
-                onChange={(e) => setMarketSearch(e.target.value)}
-              />
+              <div className="dt-pill-group">
+                <button
+                  type="button"
+                  className={`dt-pill ${marketSubTab === 'ai' ? 'is-active' : ''}`}
+                  onClick={() => setMarketSubTab('ai')}
+                >
+                  Clubes IA
+                </button>
+                <button
+                  type="button"
+                  className={`dt-pill ${marketSubTab === 'friends' ? 'is-active' : ''}`}
+                  onClick={() => setMarketSubTab('friends')}
+                >
+                  Clubes de Amigos
+                </button>
+                <button
+                  type="button"
+                  className={`dt-pill ${marketSubTab === 'inbox' ? 'is-active' : ''}`}
+                  onClick={() => setMarketSubTab('inbox')}
+                >
+                  Bandeja ({incomingHumanOffers.length})
+                </button>
+              </div>
             </div>
           </CardHeader>
           <CardBody>
-            <div className="dt-table-wrap">
-              <table className="dt-table">
-                <thead>
-                  <tr>
-                    <th>Jugador</th>
-                    <th>Pos</th>
-                    <th>Club</th>
-                    <th>OVR</th>
-                    <th>Precio</th>
-                    <th></th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {filteredMarket.map((p) => {
-                    const price = Math.round(p.value * 11.5) / 10;
-                    return (
-                      <tr key={`${p.clubId}-${p.id}`}>
-                        <td>
-                          <strong>{p.name}</strong>
-                        </td>
-                        <td>
-                          <Badge variant="felt">{p.role || POS_LABELS[p.pos]}</Badge>
-                        </td>
-                        <td>{p.clubName}</td>
-                        <td className="mono-num">{p.ovr}</td>
-                        <td className="mono-num">€{price.toFixed(1)}M</td>
-                        <td>
+            {marketSubTab === 'ai' && (
+              <>
+                <input
+                  type="text"
+                  className="dt-input"
+                  style={{ maxWidth: '280px', marginBottom: '12px' }}
+                  placeholder="Buscar jugador o club..."
+                  value={marketSearch}
+                  onChange={(e) => setMarketSearch(e.target.value)}
+                />
+                <div className="dt-table-wrap">
+                  <table className="dt-table">
+                    <thead>
+                      <tr>
+                        <th>Jugador</th>
+                        <th>Pos</th>
+                        <th>Club</th>
+                        <th>OVR</th>
+                        <th>Precio</th>
+                        <th></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {filteredMarket.map((p) => {
+                        const price = Math.round(p.value * 11.5) / 10;
+                        return (
+                          <tr key={`${p.clubId}-${p.id}`}>
+                            <td>
+                              <strong>{p.name}</strong>
+                            </td>
+                            <td>
+                              <Badge variant="felt">{p.role || POS_LABELS[p.pos]}</Badge>
+                            </td>
+                            <td>{p.clubName}</td>
+                            <td className="mono-num">{p.ovr}</td>
+                            <td className="mono-num">€{price.toFixed(1)}M</td>
+                            <td>
+                              <Button
+                                variant="primary"
+                                size="sm"
+                                disabled={myClub.budget < price}
+                                onClick={() =>
+                                  onAction('buy_player', {
+                                    sellerClubId: p.clubId,
+                                    targetPlayerId: p.id,
+                                    offerAmount: price,
+                                  })
+                                }
+                              >
+                                <ArrowLeftRight size={14} />
+                                <span>Fichar</span>
+                              </Button>
+                            </td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+              </>
+            )}
+
+            {marketSubTab === 'friends' && (
+              <div className="odt-friends-market">
+                {(gameState.humanClubsPool || []).length === 0 ? (
+                  <p className="dt-muted">Todavía no hay otros clubes dirigidos por jugadores humanos.</p>
+                ) : (
+                  (gameState.humanClubsPool || []).map((club) => (
+                    <div key={club.id} style={{ marginBottom: '16px' }}>
+                      <h4 className="dt-subhead">
+                        {club.name} ({ownerNameByClub[club.id] || 'DT'})
+                      </h4>
+                      <div className="dt-table-wrap">
+                        <table className="dt-table">
+                          <thead>
+                            <tr>
+                              <th>Jugador</th>
+                              <th>Pos</th>
+                              <th>OVR</th>
+                              <th>Valor</th>
+                              <th>Oferta (€M)</th>
+                              <th></th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            {club.players.slice(0, 22).map((p) => {
+                              const key = `${club.id}-${p.id}`;
+                              const val =
+                                friendOfferAmounts[key] ??
+                                String(Math.round(p.value * 10.5) / 10);
+                              const alreadySent = outgoingHumanOffers.some(
+                                (o) => o.toClubId === club.id && o.playerId === p.id
+                              );
+                              return (
+                                <tr key={key}>
+                                  <td>
+                                    <strong>{p.name}</strong>
+                                  </td>
+                                  <td>
+                                    <Badge variant="felt">{p.role || POS_LABELS[p.pos]}</Badge>
+                                  </td>
+                                  <td className="mono-num">{p.ovr}</td>
+                                  <td className="mono-num">€{p.value.toFixed(1)}M</td>
+                                  <td>
+                                    <input
+                                      type="number"
+                                      step="0.1"
+                                      min="0.2"
+                                      className="dt-input"
+                                      style={{ maxWidth: '90px' }}
+                                      value={val}
+                                      onChange={(e) =>
+                                        setFriendOfferAmounts((prev) => ({
+                                          ...prev,
+                                          [key]: e.target.value,
+                                        }))
+                                      }
+                                    />
+                                  </td>
+                                  <td>
+                                    <Button
+                                      variant="gold"
+                                      size="sm"
+                                      disabled={alreadySent || myClub.budget < Number(val)}
+                                      onClick={() =>
+                                        onAction('propose_human_transfer', {
+                                          targetClubId: club.id,
+                                          targetPlayerId: p.id,
+                                          offerAmount: Number(val),
+                                        })
+                                      }
+                                    >
+                                      <span>{alreadySent ? 'Enviada' : 'Ofertar'}</span>
+                                    </Button>
+                                  </td>
+                                </tr>
+                              );
+                            })}
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  ))
+                )}
+              </div>
+            )}
+
+            {marketSubTab === 'inbox' && (
+              <div className="odt-inbox">
+                <h4 className="dt-subhead">Ofertas Recibidas</h4>
+                {incomingHumanOffers.length === 0 ? (
+                  <p className="dt-muted">No tenés ofertas de otros jugadores.</p>
+                ) : (
+                  <div className="dt-incoming-grid" style={{ marginBottom: '16px' }}>
+                    {incomingHumanOffers.map((o) => (
+                      <div key={o.id} className="dt-incoming-card">
+                        <div className="dt-row-between">
+                          <strong>{o.playerName}</strong>
+                          <Badge variant="gold">€{o.fee.toFixed(1)}M</Badge>
+                        </div>
+                        <p className="dt-muted" style={{ fontSize: '0.84rem' }}>
+                          {o.fromClubName} quiere ficharlo ({o.playerRole} · OVR {o.playerOvr})
+                        </p>
+                        <div style={{ display: 'flex', gap: '8px' }}>
                           <Button
-                            variant="primary"
+                            variant="felt"
                             size="sm"
-                            disabled={myClub.budget < price}
                             onClick={() =>
-                              onAction('buy_player', {
-                                sellerClubId: p.clubId,
-                                targetPlayerId: p.id,
-                                offerAmount: price,
-                              })
+                              onAction('respond_human_transfer', { offerId: o.id, accept: true })
                             }
                           >
-                            <ArrowLeftRight size={14} />
-                            <span>Fichar</span>
+                            Aceptar venta
                           </Button>
-                        </td>
-                      </tr>
-                    );
-                  })}
-                </tbody>
-              </table>
-            </div>
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() =>
+                              onAction('respond_human_transfer', { offerId: o.id, accept: false })
+                            }
+                          >
+                            Rechazar
+                          </Button>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {outgoingHumanOffers.length > 0 && (
+                  <>
+                    <h4 className="dt-subhead">Ofertas Enviadas</h4>
+                    <div className="dt-incoming-grid">
+                      {outgoingHumanOffers.map((o) => (
+                        <div key={o.id} className="dt-incoming-card">
+                          <div className="dt-row-between">
+                            <strong>{o.playerName}</strong>
+                            <Badge variant="default">€{o.fee.toFixed(1)}M</Badge>
+                          </div>
+                          <p className="dt-muted" style={{ fontSize: '0.84rem' }}>
+                            Enviada a {o.toClubName}
+                          </p>
+                          <Button
+                            variant="secondary"
+                            size="sm"
+                            onClick={() => onAction('cancel_human_transfer', { offerId: o.id })}
+                          >
+                            Cancelar oferta
+                          </Button>
+                        </div>
+                      ))}
+                    </div>
+                  </>
+                )}
+              </div>
+            )}
           </CardBody>
         </Card>
       )}

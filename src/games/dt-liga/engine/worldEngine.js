@@ -1008,3 +1008,40 @@ export function computeWorldClubRanking(career) {
     };
   });
 }
+
+export function applyTransfersOverlayToCountryData(career, countryCode, rawCountryData) {
+  if (!rawCountryData || !career?.transfers?.length) return rawCountryData;
+  const data = structuredClone(rawCountryData);
+  const allClubs = [...(data.tier1?.clubs || []), ...(data.tier2?.clubs || [])];
+  if (allClubs.length === 0) return data;
+
+  // Recorrer del más antiguo al más reciente para reflejar el último club de cada jugador
+  const chronological = [...career.transfers].reverse();
+  for (const tr of chronological) {
+    if (tr.seasonYear !== career.seasonYear && tr.type === 'loan_in') continue;
+
+    if (tr.fromCountryCode === countryCode && tr.fromClubId) {
+      const seller = allClubs.find(
+        (c) => c.id === tr.fromClubId || c.name === tr.fromClubName
+      );
+      if (seller && seller.players.length > 12) {
+        const idx = seller.players.findIndex((p) => p.name === tr.playerName);
+        if (idx !== -1) {
+          const [removed] = seller.players.splice(idx, 1);
+          if (tr.toCountryCode === countryCode && tr.toClubId) {
+            const buyer = allClubs.find(
+              (c) => c.id === tr.toClubId || c.name === tr.toClubName
+            );
+            if (buyer && !buyer.players.some((p) => p.name === removed.name)) {
+              buyer.players.push({
+                ...removed,
+                id: `${buyer.id}-ov-${tr.id}`,
+              });
+            }
+          }
+        }
+      }
+    }
+  }
+  return data;
+}

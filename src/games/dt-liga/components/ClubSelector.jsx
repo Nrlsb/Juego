@@ -552,7 +552,7 @@ export function ClubSelector({
       >
         <div className="dt-modal-prose">
           <p>
-            El juego ya incluye <strong>12 países (24 ligas: 1ª y 2ª División)</strong> de
+            El juego ya incluye <strong>13 países (26 ligas: 1ª y 2ª División)</strong> de
             América y Europa listos para jugar. Si querés ampliar los planteles con los{' '}
             <strong>18.000+ jugadores reales completos</strong> de EA FC 25/26 y Transfermarkt:
           </p>

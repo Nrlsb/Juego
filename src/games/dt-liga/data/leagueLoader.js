@@ -94,6 +94,15 @@ export function compactCareerForStorage(career) {
     tier1: compactDiv(career.tier1),
     tier2: compactDiv(career.tier2),
     transfers: Array.isArray(career.transfers) ? career.transfers.slice(0, 250) : [],
+    news: Array.isArray(career.news) ? career.news.slice(0, 30) : [],
+    finances: career.finances
+      ? {
+          ...career.finances,
+          ledger: Array.isArray(career.finances.ledger)
+            ? career.finances.ledger.slice(0, 30)
+            : [],
+        }
+      : career.finances,
     updatedAt: Date.now(),
   };
 }
@@ -210,14 +219,32 @@ function readLegacyLocalStorage() {
 }
 
 // --- API de servidor / Supabase ---
+async function resolveCurrentOwnerId() {
+  if (!isSupabaseConfigured || !supabase) return 'public';
+  try {
+    const { data } = await supabase.auth.getUser();
+    return data?.user?.id || 'public';
+  } catch {
+    return 'public';
+  }
+}
+
 async function fetchServerSavesList() {
   if (isSupabaseConfigured && supabase) {
     try {
-      const { data, error } = await supabase
+      const ownerId = await resolveCurrentOwnerId();
+      let query = supabase
         .from('futbol_saves')
-        .select('id, meta, updated_at')
-        .eq('owner_id', 'public')
+        .select('id, owner_id, meta, updated_at')
         .order('updated_at', { ascending: false });
+
+      if (ownerId !== 'public') {
+        query = query.or(`owner_id.eq.${ownerId},owner_id.eq.public`);
+      } else {
+        query = query.eq('owner_id', 'public');
+      }
+
+      const { data, error } = await query;
 
       if (!error && Array.isArray(data)) {
         return data
@@ -226,6 +253,7 @@ async function fetchServerSavesList() {
             return {
               ...row.meta,
               id: row.id,
+              isPrivate: row.owner_id !== 'public',
               updatedAt:
                 Number(row.meta.updatedAt) ||
                 Date.parse(row.updated_at) ||
@@ -280,11 +308,12 @@ async function fetchServerCareer(id) {
 async function pushServerCareer(career) {
   if (isSupabaseConfigured && supabase) {
     try {
+      const ownerId = await resolveCurrentOwnerId();
       const meta = extractCareerSummary(career, 'server');
       const { error } = await supabase.from('futbol_saves').upsert(
         {
           id: career.id,
-          owner_id: 'public',
+          owner_id: ownerId,
           meta,
           career,
           updated_at: new Date(career.updatedAt || Date.now()).toISOString(),

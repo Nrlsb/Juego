@@ -147,6 +147,8 @@ export function normalizePlayer(raw, clubId, idx, defaultNat = 'INT') {
     suspendedRounds: Number(raw.suspendedRounds || 0),
     injuredRounds: Number(raw.injuredRounds || 0),
     isYouth: Boolean(raw.isYouth),
+    loanInfo: raw.loanInfo || null,
+    youthXp: Number(raw.youthXp || 0),
     seasonStats: raw.seasonStats || {
       apps: 0,
       goals: 0,

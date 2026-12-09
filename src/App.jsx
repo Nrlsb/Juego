@@ -1,19 +1,24 @@
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { AppHeader } from './components/Layout/AppHeader';
+import { AuthModal } from './components/Auth/AuthModal';
 import { Modal } from './components/ui/Modal';
 import { Button } from './components/ui/Button';
 import { HubHome } from './hub/HubHome';
 import { GAME_REGISTRY } from './hub/gameRegistry';
 import { OnlineRoomContainer } from './online/OnlineRoomContainer';
 import { isSoundMuted, toggleSoundMuted } from './lib/sound';
+import { getCurrentAuthState, subscribeAuth } from './lib/authClient';
 import {
   clearStoredOnlineSession,
   createOnlineRoom,
   fetchOnlineRoomState,
   joinOnlineRoom,
   leaveOnlineRoom,
+  listSavedOnlineRooms,
   readStoredOnlineSession,
+  rejoinSavedOnlineRoom,
   returnOnlineRoomToLobby,
+  saveOnlineRoom,
   sendOnlineGameAction,
   startOnlineRoomGame,
   subscribeToOnlineRoom,
@@ -31,11 +36,19 @@ function readRoomCodeFromUrl() {
 export function App() {
   const [activeGameId, setActiveGameId] = useState(null);
   const [isRulesOpen, setIsRulesOpen] = useState(false);
+  const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
   const [muted, setMuted] = useState(() => isSoundMuted());
+
+  const [authUser, setAuthUser] = useState(null);
+  const [displayName, setDisplayName] = useState('');
+  const [savedRooms, setSavedRooms] = useState([]);
+  const [deferredPrompt, setDeferredPrompt] = useState(null);
 
   const [initialRoomCode] = useState(() => readRoomCodeFromUrl());
   const [onlineRoom, setOnlineRoom] = useState(null);
   const [myPlayerId, setMyPlayerId] = useState('');
+  const [onlinePlayerIds, setOnlinePlayerIds] = useState([]);
+  const [reactions, setReactions] = useState([]);
   const [onlineError, setOnlineError] = useState('');
   const [roomNotice, setRoomNotice] = useState('');
   const [isConnectingOnline, setIsConnectingOnline] = useState(false);
@@ -43,6 +56,54 @@ export function App() {
   const sessionRef = useRef(null);
   const lastVersionRef = useRef(0);
   const isFetchingStateRef = useRef(false);
+  const sendReactionRef = useRef(null);
+
+  const refreshSavedRooms = useCallback(async () => {
+    const list = await listSavedOnlineRooms();
+    setSavedRooms(list);
+  }, []);
+
+  // Auth de Supabase y salas guardadas
+  useEffect(() => {
+    getCurrentAuthState().then(({ user, displayName: nick }) => {
+      setAuthUser(user);
+      setDisplayName(nick || '');
+      if (user) void refreshSavedRooms();
+    });
+
+    return subscribeAuth(({ user, displayName: nick }) => {
+      setAuthUser(user);
+      setDisplayName(nick || '');
+      if (user) {
+        void refreshSavedRooms();
+      } else {
+        setSavedRooms([]);
+      }
+    });
+  }, [refreshSavedRooms]);
+
+  // Evento PWA de instalación
+  useEffect(() => {
+    const onBeforeInstall = (event) => {
+      event.preventDefault();
+      setDeferredPrompt(event);
+    };
+    const onAppInstalled = () => setDeferredPrompt(null);
+
+    window.addEventListener('beforeinstallprompt', onBeforeInstall);
+    window.addEventListener('appinstalled', onAppInstalled);
+    return () => {
+      window.removeEventListener('beforeinstallprompt', onBeforeInstall);
+      window.removeEventListener('appinstalled', onAppInstalled);
+    };
+  }, []);
+
+  const handleInstallPwa = async () => {
+    if (!deferredPrompt) return;
+    deferredPrompt.prompt();
+    await deferredPrompt.userChoice.catch(() => {});
+    setDeferredPrompt(null);
+  };
 
   const applyServerRoom = useCallback((nextRoom, explicitNotice) => {
     if (!nextRoom) return;
@@ -103,12 +164,26 @@ export function App() {
     void syncLatestRoomState({ silent: true });
   }, [initialRoomCode, syncLatestRoomState]);
 
-  // Suscripción Realtime a cambios de la sala
   const currentRoomCode = onlineRoom?.code || '';
-  useEffect(() => {
-    if (!currentRoomCode) return undefined;
+  const myPlayerName = useMemo(
+    () =>
+      onlineRoom?.players?.find((p) => p.id === myPlayerId)?.name ||
+      displayName ||
+      'Jugador',
+    [onlineRoom, myPlayerId, displayName]
+  );
 
-    return subscribeToOnlineRoom(currentRoomCode, {
+  // Suscripción Realtime (cambios de sala + Presence + Reacciones)
+  useEffect(() => {
+    if (!currentRoomCode) {
+      setOnlinePlayerIds([]);
+      sendReactionRef.current = null;
+      return undefined;
+    }
+
+    const sub = subscribeToOnlineRoom(currentRoomCode, {
+      playerId: myPlayerId,
+      playerName: myPlayerName,
       onSignal: (signal) => {
         const incomingVersion = Number(signal?.version) || 0;
         if (incomingVersion > lastVersionRef.current) {
@@ -126,8 +201,23 @@ export function App() {
       onPoll: () => {
         void syncLatestRoomState({ silent: true });
       },
+      onPresence: (ids) => {
+        setOnlinePlayerIds(ids);
+      },
+      onReaction: (payload) => {
+        setReactions((prev) => [...prev.slice(-4), payload]);
+        window.setTimeout(() => {
+          setReactions((prev) => prev.filter((r) => r.id !== payload.id));
+        }, 2400);
+      },
     });
-  }, [currentRoomCode, syncLatestRoomState]);
+
+    sendReactionRef.current = sub.sendReaction;
+    return () => {
+      sendReactionRef.current = null;
+      sub.unsubscribe();
+    };
+  }, [currentRoomCode, myPlayerId, myPlayerName, syncLatestRoomState]);
 
   const activeGame = useMemo(() => {
     const targetId =
@@ -167,7 +257,12 @@ export function App() {
     setRoomNotice('');
     setIsConnectingOnline(true);
     try {
-      const res = await joinOnlineRoom({ code, playerName });
+      const res = await rejoinSavedOnlineRoom({ code, playerName }).catch(
+        (err) => {
+          if (err?.status === 409) throw err;
+          return joinOnlineRoom({ code, playerName });
+        }
+      );
       sessionRef.current = {
         code: res.code,
         playerId: res.playerId,
@@ -183,6 +278,39 @@ export function App() {
     }
   };
 
+  const handleRejoinSavedRoom = async ({ code, playerName }) => {
+    setOnlineError('');
+    setRoomNotice('');
+    setIsConnectingOnline(true);
+    try {
+      const res = await rejoinSavedOnlineRoom({ code, playerName });
+      sessionRef.current = {
+        code: res.code,
+        playerId: res.playerId,
+        playerToken: res.playerToken,
+      };
+      lastVersionRef.current = Number(res.room?.version) || 1;
+      setMyPlayerId(res.playerId);
+      applyServerRoom(res.room, '');
+    } catch (err) {
+      setOnlineError(err?.message || 'No se pudo retomar la sala guardada.');
+    } finally {
+      setIsConnectingOnline(false);
+    }
+  };
+
+  const handleSaveOnlineRoom = async () => {
+    const session = sessionRef.current;
+    if (!session) return;
+    try {
+      const res = await saveOnlineRoom(session);
+      if (res?.room) applyServerRoom(res.room);
+      if (authUser) void refreshSavedRooms();
+    } catch (err) {
+      setRoomNotice(err?.message || 'No se pudo guardar la sala.');
+    }
+  };
+
   const handleLeaveOnlineRoom = async () => {
     const session = sessionRef.current;
     sessionRef.current = null;
@@ -192,6 +320,7 @@ export function App() {
     setRoomNotice('');
     setIsRulesOpen(false);
     await leaveOnlineRoom(session);
+    if (authUser) void refreshSavedRooms();
   };
 
   const handleBackToHub = () => {
@@ -268,6 +397,11 @@ export function App() {
         onOpenRules={() => setIsRulesOpen(true)}
         isMuted={muted}
         onToggleMute={handleToggleMute}
+        authUser={authUser}
+        displayName={displayName}
+        onOpenAuth={() => setIsAuthModalOpen(true)}
+        canInstallPwa={Boolean(deferredPrompt)}
+        onInstallPwa={handleInstallPwa}
       />
 
       <main className="app-main">
@@ -275,27 +409,56 @@ export function App() {
           <OnlineRoomContainer
             room={onlineRoom}
             myPlayerId={myPlayerId}
+            onlinePlayerIds={onlinePlayerIds}
+            reactions={reactions}
             notice={roomNotice}
             onUpdateConfig={handleUpdateRoomConfig}
             onStartGame={handleStartOnlineGame}
             onGameAction={handleOnlineGameAction}
             onReturnLobby={handleReturnLobby}
             onLeaveRoom={handleLeaveOnlineRoom}
+            onSaveRoom={handleSaveOnlineRoom}
+            onSendReaction={(emoji) => sendReactionRef.current?.(emoji)}
           />
         ) : ActiveGameComponent ? (
-          <ActiveGameComponent onBackToHub={handleBackToHub} />
+          <Suspense
+            fallback={
+              <div className="online-loading-box">Cargando juego...</div>
+            }
+          >
+            <ActiveGameComponent
+              onBackToHub={handleBackToHub}
+              authUser={authUser}
+              defaultPlayerName={displayName}
+            />
+          </Suspense>
         ) : (
           <HubHome
             games={GAME_REGISTRY}
             onSelectGame={setActiveGameId}
             initialRoomCode={initialRoomCode}
+            defaultPlayerName={displayName}
+            savedRooms={savedRooms}
             onlineError={onlineError}
             isConnectingOnline={isConnectingOnline}
             onCreateOnlineRoom={handleCreateOnlineRoom}
             onJoinOnlineRoom={handleJoinOnlineRoom}
+            onRejoinSavedRoom={handleRejoinSavedRoom}
           />
         )}
       </main>
+
+      <AuthModal
+        isOpen={isAuthModalOpen}
+        onClose={() => setIsAuthModalOpen(false)}
+        user={authUser}
+        displayName={displayName}
+        onAuthUpdated={({ user, displayName: nick }) => {
+          setAuthUser(user);
+          setDisplayName(nick || '');
+          if (user) void refreshSavedRooms();
+        }}
+      />
 
       <Modal
         isOpen={isRulesOpen && Boolean(activeGame)}

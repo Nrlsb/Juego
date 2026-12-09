@@ -1,3 +1,7 @@
+.online-room-wrapper {
+  position: relative;
+}
+
 .online-room-bar {
   display: flex;
   flex-wrap: wrap;
@@ -19,8 +23,95 @@
   gap: var(--space-2);
 }
 
+.online-room-bar__reactions {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.online-react-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--border-subtle);
+  background: var(--bg-canvas);
+  font-size: 1.05rem;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  transition: transform 120ms ease, border-color 120ms ease;
+}
+
+.online-react-btn:hover {
+  transform: translateY(-2px) scale(1.08);
+  border-color: var(--border-ink);
+}
+
 .online-room-bar__actions {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-2);
+}
+
+.online-reactions-stage {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.online-reaction-bubble {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: var(--bg-surface);
+  border: 2px solid var(--border-ink);
+  box-shadow: var(--shadow-token-sm);
+  animation: reactionFloat 2.4s ease-out forwards;
+}
+
+.online-reaction-emoji {
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+.online-reaction-author {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink-primary);
+}
+
+@keyframes reactionFloat {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.9);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-6px);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+}
+
+.online-loading-box {
+  padding: var(--space-8);
+  text-align: center;
+  border: 2px dashed var(--border-subtle);
+  border-radius: var(--radius-lg);
+  color: var(--ink-secondary);
+  font-weight: 700;
 }

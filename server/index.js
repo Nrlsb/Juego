@@ -33,6 +33,16 @@ import {
   serializeDtLigaForPlayer,
 } from './games/dtLigaRoom.js';
 import {
+  createInitialImpostorState,
+  handleImpostorAction,
+  serializeImpostorForPlayer,
+} from './games/impostorRoom.js';
+import {
+  createInitialFutbolistaState,
+  handleFutbolistaAction,
+  serializeFutbolistaForPlayer,
+} from './games/adivinaFutbolistaRoom.js';
+import {
   deleteServerSave,
   listServerSaves,
   readServerSave,
@@ -78,6 +88,8 @@ const GAME_LIMITS = {
   monopoly: { min: 2, max: 4, label: 'Monopoly — La Gran Ciudad' },
   'adivina-pelicula': { min: 2, max: 8, label: 'Adiviná la Película o Serie' },
   'dt-liga': { min: 2, max: 8, label: 'DT de Liga' },
+  'el-impostor': { min: 3, max: 10, label: 'El Impostor' },
+  'adivina-futbolista': { min: 2, max: 8, label: 'Adiviná el Futbolista' },
 };
 
 const DEFAULT_CONFIGS = {
@@ -129,6 +141,15 @@ const DEFAULT_CONFIGS = {
     tier: 1,
     doubleLeg: true,
   },
+  'el-impostor': {
+    impostorsCount: 1,
+    showCategoryToImpostor: true,
+    categoryIds: ['lugares', 'comidas', 'deportes', 'objetos', 'profesiones', 'cultura'],
+  },
+  'adivina-futbolista': {
+    rounds: 5,
+    region: 'all',
+  },
 };
 
 const CODE_CHARS = 'ABCDEFGHJKLMNPQRSTUVWXYZ';
@@ -161,6 +182,12 @@ function serializeGameForPlayer(room, playerId) {
   }
   if (room.gameState.gameId === 'dt-liga') {
     return serializeDtLigaForPlayer(room.gameState, playerId);
+  }
+  if (room.gameState.gameId === 'el-impostor') {
+    return serializeImpostorForPlayer(room.gameState, playerId);
+  }
+  if (room.gameState.gameId === 'adivina-futbolista') {
+    return serializeFutbolistaForPlayer(room.gameState, playerId);
   }
   return null;
 }
@@ -418,6 +445,10 @@ io.on('connection', (socket) => {
       );
     } else if (room.gameId === 'dt-liga') {
       createInitialDtLigaState(room, room.configs['dt-liga']);
+    } else if (room.gameId === 'el-impostor') {
+      createInitialImpostorState(room, room.configs['el-impostor']);
+    } else if (room.gameId === 'adivina-futbolista') {
+      createInitialFutbolistaState(room, room.configs['adivina-futbolista']);
     }
 
     ack?.({ ok: true });
@@ -453,6 +484,10 @@ io.on('connection', (socket) => {
       );
     } else if (room.gameState.gameId === 'dt-liga') {
       shouldBroadcast = handleDtLigaAction(room, socket.id, action, data);
+    } else if (room.gameState.gameId === 'el-impostor') {
+      shouldBroadcast = handleImpostorAction(room, socket.id, action, data);
+    } else if (room.gameState.gameId === 'adivina-futbolista') {
+      shouldBroadcast = handleFutbolistaAction(room, socket.id, action, data);
     }
 
     if (shouldBroadcast) {

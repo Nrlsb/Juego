@@ -1,7 +1,8 @@
-import { Award, Play, TrendingDown, TrendingUp, Trophy } from 'lucide-react';
+import { Award, Briefcase, Play, TrendingDown, TrendingUp, Trophy } from 'lucide-react';
 import { Card, CardBody, CardHeader, CardSubtitle, CardTitle } from '../../../components/ui/Card';
 import { Badge } from '../../../components/ui/Badge';
 import { Button } from '../../../components/ui/Button';
+import { ClubCrest } from './ClubCrest';
 
 export function SeasonEndModal({
   career,
@@ -9,6 +10,7 @@ export function SeasonEndModal({
   onSimPlayoffStage,
   onFinalizeSeason,
   onStartNextSeason,
+  onAcceptJobOffer,
 }) {
   const playoff = career.playoff;
   const summary = career.seasonSummary;
@@ -143,6 +145,7 @@ export function SeasonEndModal({
             <CardSubtitle>
               Tu posición: #{summary.userPos} ({summary.userPoints} pts) · Premio recibido: +€
               {summary.prizeMoney.toFixed(1)}M
+              {summary.sponsorBonus > 0 ? ` (incluye +€${summary.sponsorBonus.toFixed(1)}M sponsor)` : ''}
             </CardSubtitle>
           </div>
           <Badge variant={summary.objectiveMet ? 'success' : 'warn'}>
@@ -231,10 +234,51 @@ export function SeasonEndModal({
           )}
         </div>
 
+        {summary.jobOffers?.length > 0 && onAcceptJobOffer && (
+          <div className="dt-job-offers-section">
+            <h4 className="dt-subhead">
+              <Briefcase size={14} style={{ verticalAlign: 'middle', marginRight: '6px' }} />
+              Ofertas de otros clubes para tu carrera
+            </h4>
+            <div className="dt-job-offers-grid">
+              {summary.jobOffers.map((offer) => (
+                <div key={offer.id} className="dt-job-offer-card">
+                  <div className="dt-job-offer-card__head">
+                    <ClubCrest
+                      logo={offer.clubLogo}
+                      colors={offer.clubColors}
+                      shortName={offer.clubShort}
+                      size={36}
+                    />
+                    <div>
+                      <strong>{offer.clubName}</strong>
+                      <span>
+                        {offer.countryFlag} {offer.leagueName}
+                      </span>
+                    </div>
+                  </div>
+                  <div className="dt-job-offer-card__meta mono-num">
+                    <span>OVR {offer.clubOvr}</span>
+                    <span>Caja €{Number(offer.clubBudget || 0).toFixed(1)}M</span>
+                  </div>
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    fullWidth
+                    onClick={() => onAcceptJobOffer(offer)}
+                  >
+                    Asumir en este club
+                  </Button>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
         <div className="dt-playoff-actions">
           <Button variant="primary" size="lg" onClick={onStartNextSeason}>
             <Play size={18} />
-            <span>Iniciar Temporada {career.seasonYear + 1}</span>
+            <span>Seguir e Iniciar Temporada {career.seasonYear + 1}</span>
           </Button>
         </div>
       </CardBody>
